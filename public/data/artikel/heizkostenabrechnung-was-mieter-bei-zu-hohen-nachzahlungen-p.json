@@ -1,0 +1,76 @@
+{
+  "id": "heizkostenabrechnung-was-mieter-bei-zu-hohen-nachzahlungen-p",
+  "category": "politik",
+  "title": "Heizkostenabrechnung: Was Mieter bei zu hohen Nachzahlungen prüfen müssen",
+  "teaser": "Dein Heizkostenabrechnung ist zu kompliziert? Wir erklären, wie du prüfen kannst, ob du ungerechtfertigt zu viel zahlen musst.",
+  "tags": [
+    "Miete",
+    "Energiepreise",
+    "Verbraucher",
+    "Wohnen"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Heizkostenabrechnungen sind oft komplex, da sie sowohl den tatsächlichen Verbrauch als auch sogenannte Grundkosten beinhalten.",
+    "Wenn du eine hohe Nachzahlung erhältst, solltest du die Aufteilung der Kosten prüfen, da sich die Berechnungsgrundlagen ändern können.",
+    "Mieter haben Rechte: Sie können Einwände erheben und bei fehlenden Verbrauchsinformationen unter Umständen Heizkosten kürzen lassen."
+  ],
+  "sections": [
+    {
+      "heading": "Die Komplexität der Heizkostenabrechnung",
+      "paragraphs": [
+        "Hast du kürzlich deine Heizkostenabrechnung bekommen und bist überrascht von der Nachzahlung? Du bist damit nicht allein. Viele Mieter empfinden diese Abrechnungen als extrem kompliziert. Sie bestehen oft aus vielen Seiten, die für Laien schwer zu durchdringen sind.",
+        "Das Problem ist, dass die Rechnung nicht nur deinen eigenen Verbrauch abbildet. Es gibt zwei Arten von Kosten: den tatsächlichen Verbrauch und die sogenannten Grundkosten. Diese Grundkosten richten sich nach der Größe deiner Wohnung, unabhängig davon, wie viel du selbst heizt.",
+        "Bei Zentralheizungen wird oft ein Teil der Kosten (zwischen 50 und 70 Prozent) nach deinem Verbrauch abgerechnet. Die restlichen 30 bis 50 Prozent sind die Grundkosten. Wenn sich die Energiepreise ändern oder sich die Berechnungsgrundlagen ändern, kann das die Rechnung stark beeinflussen."
+      ]
+    },
+    {
+      "heading": "Was tun, wenn die Rechnung nicht Sinn ergibt?",
+      "paragraphs": [
+        "Wenn dir die Rechnung zu hoch erscheint, ist der erste Schritt, sie genau zu prüfen. Ein Vergleich mit der Abrechnung des Vorjahres kann helfen, einen ersten Überblick zu gewinnen. Du solltest nachsehen, welche Verbrauchswerte erfasst wurden und wie die Kosten aufgeteilt sind.",
+        "Ein konkretes Beispiel zeigt, dass sich die Berechnung ändern kann. Ein Mieter stellte fest, dass anstelle einer 50-prozentigen Aufteilung auf Eigenverbrauch und Grundkosten nun 100 Prozent als Grundkosten über die Wohnfläche abgerechnet wurden. Zusätzlich fehlten Verbrauchswerte für vier Monate.",
+        "Du hast Rechte, wenn du Zweifel hast. Du kannst beim Vermieter nachfragen und die Rechnungen einsehen lassen, die hinter den Kosten stehen. Nach Erhalt der Abrechnung hast du zwölf Monate Zeit, Einwände zu erheben. Wenn der Vermieter bestimmte Verbrauchsinformationen nicht liefert, gibt es unter Umständen sogar die Möglichkeit, drei Prozent der Heizkosten zu kürzen."
+      ]
+    }
+  ],
+  "whyItMatters": "Da Energiepreise steigen und Wohnen für viele junge Menschen eine große finanzielle Belastung darstellt, ist es wichtig, die eigenen Rechte als Mieter zu kennen. Ein Verständnis für diese Abrechnungen kann dir helfen, unnötige Kosten zu vermeiden und dein Budget besser zu planen.",
+  "glossary": [
+    {
+      "term": "Grundkosten",
+      "definition": "Ein Teil der Heizkosten, der sich nach der Wohnfläche richtet und nicht direkt vom individuellen Verbrauch abhängt."
+    },
+    {
+      "term": "Verbrauchsanteil",
+      "definition": "Der Anteil der Heizkosten, der direkt auf den tatsächlichen Energieverbrauch des Mieters zurückgeführt wird."
+    },
+    {
+      "term": "Einwände erheben",
+      "definition": "Formell Widerspruch gegen eine Kostenabrechnung einlegen, wenn man Fehler oder Unklarheiten feststellt."
+    }
+  ],
+  "quiz": {
+    "question": "Wie lange hat ein Mieter Zeit, Einwände gegen eine Heizkostenabrechnung zu erheben?",
+    "options": [
+      "Zwölf Monate",
+      "Drei Monate",
+      "Sechs Monate"
+    ],
+    "answerIndex": 0,
+    "explanation": "Laut Quelle hast du zwölf Monate Zeit, Einwände zu erheben."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Digitalisierung (z.B. durch KI oder digitale Messgeräte) bei der Transparenz von Nebenkostenabrechnungen? Ist das eine Lösung oder birgt es neue Risiken?",
+    "Wie sollte die Aufteilung zwischen Verbrauchs- und Grundkosten in modernen Wohngebäuden idealerweise aussehen, um Fairness für alle Bewohner zu gewährleisten?"
+  ],
+  "publishedAt": "2026-11-29T11:19:17.365Z",
+  "sources": [
+    {
+      "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

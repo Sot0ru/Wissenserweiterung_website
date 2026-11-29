@@ -1,0 +1,87 @@
+{
+  "id": "kleinplaneten-im-dezember-2026-was-du-am-nachthimmel-sehen-k",
+  "category": "astronomie",
+  "title": "Kleinplaneten im Dezember 2026: Was du am Nachthimmel sehen kannst",
+  "teaser": "Einige Asteroiden und Zwergplaneten bieten im Dezember 2026 besondere Beobachtungsmöglichkeiten. Wir erklären dir, was du mit einem Fernglas sehen könntest.",
+  "tags": [
+    "Weltall",
+    "Himmelskörper",
+    "Planeten",
+    "Beobachtung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Im Dezember 2026 bieten verschiedene Kleinplaneten und Asteroiden wie Ceres, Vesta und Athamantis besondere Sichtungen.",
+    "Mit Teleskopen ab sechs Zentimetern Öffnung sind einige dieser Himmelskörper zu beobachten, besonders wenn sie nah an hellen Sternen vorbeiziehen.",
+    "Die Beobachtungen erfordern spezifische Zeitpunkte und die Kenntnis der Himmelsrichtungen, da die Helligkeit und Position ständig wechselt."
+  ],
+  "sections": [
+    {
+      "heading": "Himmelskörper im Rampenlicht: Was sind Kleinplaneten?",
+      "paragraphs": [
+        "Wenn wir von Kleinplaneten sprechen, meinen wir meist Asteroiden oder Zwergplaneten. Diese Objekte sind viel kleiner als die großen Planeten wie Jupiter oder Saturn. Sie bewegen sich um unsere Sonne, genau wie die Planeten.",
+        "Die Beobachtung dieser Himmelskörper ist eine Aufgabe für Amateurastronomen. Je nach Helligkeit und Größe brauchst du unterschiedliche Ausrüstung. Für einige lichtschwächere Objekte wird ein Teleskop mit zehn Zentimetern Durchmesser empfohlen, während für hellere Objekte auch kleinere Teleskope ausreichen können."
+      ]
+    },
+    {
+      "heading": "Die Highlights des Dezembers 2026",
+      "paragraphs": [
+        "Der Dezember 2026 verspricht einige interessante Begegnungen. Zum Beispiel ist der Zwergplanet Ceres im Sternbild Zwillinge zu beobachten. Er bewegt sich rückläufig und nähert sich seiner Opposition zur Sonne am 7. Januar. Im Dezember selbst kann er bereits mit einem Fernglas leicht gesehen werden.",
+        "Ein besonderes Ereignis ist die Nähe von Euterpe zum Riesenplaneten Jupiter. In der Nacht vom 25. auf den 26. Dezember befindet sich Euterpe nur knapp 20 Bogenminuten nördlich von Jupiter. Ebenso nähert sich Athamantis am 6. Dezember der Sonne gegenüber und bewegt sich in der Nähe des Sterns Aldebaran.",
+        "Diese Begegnungen mit hellen Sternen machen die Objekte leichter identifizierbar. Manchmal passieren sie Sterne in sehr geringen Abständen, was für Beobachter besonders spannend ist."
+      ]
+    }
+  ],
+  "whyItMatters": "Das Verständnis von Himmelskörpern hilft dir, die riesige und komplexe Struktur unseres Sonnensystems besser zu erfassen. Astronomie zeigt uns, wie sich Objekte im Kosmos bewegen und welche physikalischen Gesetze dabei wirken.",
+  "glossary": [
+    {
+      "term": "Kleinplanet",
+      "definition": "Ein Himmelskörper, der kleiner als die großen Planeten ist und um die Sonne kreist (z. B. Asteroiden oder Zwergplaneten)."
+    },
+    {
+      "term": "Opposition",
+      "definition": "Der Zeitpunkt, an dem ein Himmelskörper (wie ein Planet oder Asteroid) von der Erde aus gesehen direkt hinter der Sonne steht, was ihn am hellsten erscheinen lässt."
+    },
+    {
+      "term": "Bogenminute",
+      "definition": "Eine Einheit im Winkelmaß, die sehr kleine Abstände am Himmel beschreibt. Ein Bogengrad besteht aus 60 Bogenminuten."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Objekt wird im Dezember 2026 besonders leicht beobachtet, da es nur knapp 20 Bogenminuten nördlich von Jupiter steht?",
+    "options": [
+      "Pallas",
+      "Euterpe",
+      "Ceres"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut Quelle befindet sich Euterpe in der Nacht vom 25. auf den 26. Dezember knapp 20 Bogenminuten nördlich von Jupiter."
+  },
+  "discussion": [
+    "Wie beeinflusst die Größe und die Umlaufbahn eines Himmelskörpers (z. B. die Exzentrizität) die Helligkeit, mit der wir ihn von der Erde aus sehen?",
+    "Welche Rolle spielen Amateurastronomen bei der Entdeckung und Beobachtung von Objekten im Sonnensystem, und wie unterscheiden sich ihre Methoden von professionellen Teleskopen?"
+  ],
+  "publishedAt": "2026-11-29T10:50:05.642Z",
+  "sources": [
+    {
+      "title": "Kleinplaneten im Dezember 2026: Vier Begegnungen an einem Tag",
+      "url": "https://www.spektrum.de/news/kleinplaneten-im-dezember-2026-vier-begegnungen-an-einem-tag/2335132",
+      "publisher": "Sterne und Weltraum"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/kleinplaneten-im-dezember-2026-was-du-am-nachthimmel-sehen-k.jpg",
+    "width": 960,
+    "height": 1116,
+    "alt": "Montage kleiner Planeten und größerer Monde des Sonnensystems im Maßstab",
+    "credit": {
+      "title": "Planets and Moons (4089958068).jpg",
+      "author": "Lunar and Planetary Institute from Houston, TX, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planets_and_Moons_(4089958068).jpg"
+    }
+  }
+}

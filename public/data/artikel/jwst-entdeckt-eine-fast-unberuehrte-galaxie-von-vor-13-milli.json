@@ -1,0 +1,98 @@
+{
+  "id": "jwst-entdeckt-eine-fast-unberuehrte-galaxie-von-vor-13-milli",
+  "category": "astronomie",
+  "title": "JWST entdeckt eine fast unberührte Galaxie von vor 13 Milliarden Jahren",
+  "teaser": "Das James Webb Teleskop hat eine winzige Galaxie gefunden, die uns einen Blick auf die frühesten Momente des Universums schenkt. Was sagt ihr über die chemische Zusammensetzung dieser kosmischen Urform heraus?",
+  "tags": [
+    "Kosmologie",
+    "Weltraum",
+    "Galaxien",
+    "Erste Sterne",
+    "Urknall"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Mit dem James Webb Space Telescope wurde eine extrem primitive Galaxie namens LAP1-B entdeckt, die nur 800 Millionen Jahre nach dem Urknall existierte.",
+    "Diese Galaxie ist chemisch sehr einfach, da sie kaum schwere Elemente wie Sauerstoff enthält, was auf die Zeit kurz nach der Entstehung des Universums hindeutet.",
+    "Die Beobachtungen helfen Astronomen zu verstehen, wie sich die chemischen Bausteine für Leben im Kosmos verteilt haben."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Blick auf die kosmische Frühgeschichte",
+      "paragraphs": [
+        "Astronomen haben mit dem James Webb Space Telescope (JWST) eine außergewöhnlich primitive Galaxie aus vor 13 Milliarden Jahren entdeckt. Diese Entdeckung ist wichtig, weil sie möglicherweise die chemischen Spuren der allerersten Sterne des Universums enthält. Sie könnte zudem ein langjähriges Rätsel über die ältesten und schwächsten Galaxien in der Nähe unserer Milchstraße lösen."
+      ]
+    },
+    {
+      "heading": "Die Chemie der Urgalaxie LAP1-B",
+      "paragraphs": [
+        "Das internationale Forschungsteam untersuchte die winzige Galaxie LAP1-B. Diese existierte nur 800 Millionen Jahre nach dem Urknall. Die Forscher stellten fest, dass diese Galaxie eine Sauerstoffkonzentration von etwa einem Zwei-hundertvierzigstel der Menge der Sonne hat. Das macht sie zur chemisch primitivsten Sternenbildungsgalaxie, die bisher gefunden wurde.",
+        "Nach dem Urknall bestand das Universum fast nur aus leichten Elementen wie Wasserstoff und Helium. Schwerere Elemente, wie Kohlenstoff und Sauerstoff – die für Leben wichtig sind – entstanden erst in den allerersten Sternen. Diese ersten Sterne, genannt Population III Sterne, bildeten sich aus fast unberührtem Gas ohne schwere Elemente.",
+        "Als diese massiven frühen Sterne explodierten, verteilten sie die neu entstandenen Elemente. Über viele Generationen hinweg sammelten sich diese Materialien in Galaxien an. LAP1-B bietet Astronomen einen seltenen Einblick in diese frühe Phase, da sie kaum chemisch angereichert ist."
+      ]
+    },
+    {
+      "heading": "Wie konnte das Teleskop so weit sehen?",
+      "paragraphs": [
+        "Normalerweise sind diese frühen Galaxien so klein, schwach und weit entfernt, dass ihre chemische Zusammensetzung kaum messbar ist. Das JWST, das 2021 gestartet wurde, ist das größte Infrarot-Weltraumteleskop und kann diese schwachen Objekte untersuchen. Um die Beobachtung noch zu verstärken, nutzten die Forscher einen Effekt namens Gravitationslinsenwirkung. Dieser Effekt tritt auf, wenn die Schwerkraft eines massiven Vordergrund-Galaxienhaufens das Licht von weiter entfernten Objekten bündelt und vergrößert. Der Haufen wirkt quasi wie eine gigantische natürliche Lupe im Weltraum.",
+        "Durch Spektroskopie – also die Zerlegung des Lichts in seine einzelnen Wellenlängen, wie ein Prisma ein Regenbogen erzeugt – konnten die Forscher die chemischen „Barcodes“ der Galaxie analysieren. Die Ergebnisse zeigen, dass LAP1-B nicht nur wenig Sauerstoff hat, sondern auch einen überproportional großen Anteil an Kohlenstoff im Verhältnis zu Sauerstoff. Dies passt gut zu theoretischen Vorhersagen für die Elemente, die von den ersten Sternen freigesetzt wurden."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Wissen ist relevant, weil es uns hilft zu verstehen, woher die Grundbausteine des Lebens stammen. Ohne diese ersten chemischen Prozesse gäbe es keine Planeten oder Lebewesen wie uns. Es zeigt, wie sich das Universum von einem einfachen Gas zu einem komplexen Ort wurde.",
+  "glossary": [
+    {
+      "term": "JWST",
+      "definition": "James Webb Space Telescope; ein sehr leistungsstarkes Infrarot-Weltraumteleskop, das sehr schwache und weit entfernte Objekte beobachten kann."
+    },
+    {
+      "term": "Gravitationslinsenwirkung",
+      "definition": "Ein Phänomen, bei dem die Schwerkraft eines massiven Objekts das Licht von Objekten hinter sich bündelt und vergrößert."
+    },
+    {
+      "term": "Spektroskopie",
+      "definition": "Die Analyse von Licht, indem es in seine einzelnen Wellenlängen zerlegt wird, um die chemische Zusammensetzung eines Objekts zu bestimmen."
+    },
+    {
+      "term": "Urknall",
+      "definition": "Der wissenschaftliche Begriff für den Beginn des Universums vor etwa 13,8 Milliarden Jahren."
+    }
+  ],
+  "quiz": {
+    "question": "Welche chemische Eigenschaft macht LAP1-B zur primitivsten Sternenbildungsgalaxie, die bisher gefunden wurde?",
+    "options": [
+      "Sie hat eine Sauerstoffkonzentration von nur etwa einem Zwei-hundertvierzigstel der Sonnenmenge.",
+      "Sie ist extrem groß und enthält viele schwere Elemente.",
+      "Sie besteht hauptsächlich aus Dunkler Materie."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Messungen zeigten, dass der Sauerstoffgehalt von LAP1-B nur 0,42% des Sonnenwertes beträgt, was sie chemisch extrem primitiv macht."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Dunkle Materie in der Entstehung von Galaxien? Ist sie nur ein „Anker“ oder ein aktiver Baustein?",
+    "Wie verändert die Fähigkeit von Teleskopen wie dem JWST unser Verständnis von den frühesten Perioden der Geschichte?"
+  ],
+  "publishedAt": "2026-11-29T10:57:36.004Z",
+  "sources": [
+    {
+      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/jwst-entdeckt-eine-fast-unberuehrte-galaxie-von-vor-13-milli.jpg",
+    "width": 960,
+    "height": 975,
+    "alt": "JWST-Aufnahme des Galaxienhaufens WHL0137-08, der die Sunrise Arc zeigt.",
+    "credit": {
+      "title": "Galaxy cluster WHL0137-08 (sunrisearc1).jpg",
+      "author": "NASA, ESA, CSA, D. Coe (AURA/STScI for ESA), Z. Levay",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galaxy_cluster_WHL0137-08_(sunrisearc1).jpg"
+    }
+  }
+}

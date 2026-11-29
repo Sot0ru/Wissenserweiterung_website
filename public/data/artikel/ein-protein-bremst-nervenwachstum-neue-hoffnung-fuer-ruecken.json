@@ -1,0 +1,87 @@
+{
+  "id": "ein-protein-bremst-nervenwachstum-neue-hoffnung-fuer-ruecken",
+  "category": "wissenschaft",
+  "title": "Ein Protein bremst Nervenwachstum: Neue Hoffnung für Rückenmarksverletzungen",
+  "teaser": "Wissen, warum sich beschädigte Nerven kaum regenerieren können, ist ein großes Rätsel. Wissenschaftler haben einen molekularen „Bremser“ identifiziert, der diesen Prozess blockiert.",
+  "tags": [
+    "Nervensystem",
+    "Regeneration",
+    "Biologie",
+    "Neurologie"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Forscher haben ein Protein namens Aryl-Hydrocarbon-Rezeptor (AHR) entdeckt, das das Wachstum beschädigter Nervenfasern hemmt.",
+    "Durch das Blockieren dieses Proteins konnten in Mausexperimenten die Regeneration von Nerven und die Erholung von Bewegung und Gefühl verbessert werden.",
+    "Die Entdeckung zeigt, dass Neuronen einen molekularen „Schalter“ nutzen, um zwischen Stressbewältigung und Reparatur zu wählen."
+  ],
+  "sections": [
+    {
+      "heading": "Der molekulare Bremsmechanismus im Nervensystem",
+      "paragraphs": [
+        "Stell dir das Nervensystem vor: Es besteht aus Neuronen, also Nervenzellen. Diese Zellen kommunizieren über lange, dünne Fasern, die sogenannten Axone. Wenn diese Axone durch Verletzungen – zum Beispiel bei Rückenmarksverletzungen – beschädigt werden, ist die Kommunikation gestört und die Funktion kann dauerhaft verloren gehen. In erwachsenen Säugetieren ist die Fähigkeit der Neuronen, diese Verbindungen selbst zu reparieren, leider stark eingeschränkt.",
+        "Wissenschaftler vom Mount Sinai haben nun einen wichtigen Grund für diese Begrenzung gefunden. Sie identifizierten ein Protein namens Aryl-Hydrocarbon-Rezeptor (AHR). Dieses Protein wirkt wie ein molekularer Bremsmechanismus. Es verhindert, dass beschädigte Nervenzellen ihre Verbindungen wieder aufbauen können."
+      ]
+    },
+    {
+      "heading": "Von Überleben zur Reparatur: Wie der AHR-Schalter funktioniert",
+      "paragraphs": [
+        "Nach einer Verletzung müssen Neuronen zwei Dinge gleichzeitig erledigen: Sie müssen den Stress der Schädigung bewältigen und gleichzeitig versuchen, ihre Axone nachwachsen zu lassen. Der AHR sorgt dafür, dass die Zelle sich primär auf das Überleben konzentriert, anstatt auf die Reparatur. Er aktiviert Schutzmechanismen, die Proteine ordentlich halten, was wichtig ist, aber gleichzeitig die Produktion neuer Proteine – die für den Wiederaufbau nötig sind – einschränkt.",
+        "Die Forschung zeigte, dass, wenn man die Aktivität des AHR blockiert oder das Protein genetisch entfernt, die beschädigten Nervenfasern viel effektiver nachwachsen konnten. Bei Mäusen mit Verletzungen im Rückenmark oder in den peripheren Nerven verbesserte die Hemmung des AHR nicht nur das Nachwachsen der Fasern, sondern auch die Erholung von Bewegung und Gefühl.",
+        "Diese Entdeckung ist ein wichtiger Schritt, denn es zeigt, dass Neuronen einen Schalter nutzen, um zu entscheiden: Soll ich mich schützen oder soll ich mich reparieren? Durch das „Loslassen des Bremser“ kann man die Zellen dazu bewegen, sich in einen Reparaturmodus zu versetzen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist für dich relevant, weil es direkt mit deiner körperlichen Gesundheit und deiner Fähigkeit zur Erholung zusammenhängt. Wenn wir verstehen, wie unser Körper sich heilt, können wir hoffentlich Wege finden, um Verletzungen besser zu behandeln. Es zeigt, dass selbst auf zellulärer Ebene komplexe Entscheidungsprozesse ablaufen.",
+  "glossary": [
+    {
+      "term": "Neuron",
+      "definition": "Eine Nervenzelle, die elektrische Signale durch lange Fasern (Axone) an andere Zellen weiterleitet."
+    },
+    {
+      "term": "Axon",
+      "definition": "Die lange, dünne Faser einer Nervenzelle, die Informationen von der Zelle zu anderen Teilen des Nervensystems transportiert."
+    },
+    {
+      "term": "AHR (Aryl-Hydrocarbon-Rezeptor)",
+      "definition": "Ein Protein, das in den Nervenzellen als molekularer „Bremser“ fungiert und die Fähigkeit zur Nervenregeneration einschränkt."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Funktion erfüllt das Protein AHR laut der Forschung?",
+    "options": [
+      "Es fördert aktiv das Wachstum beschädigter Nervenfasern.",
+      "Es hilft Neuronen, sich an niedrige Sauerstoffkonzentrationen anzupassen.",
+      "Es wirkt wie ein molekularer Bremsmechanismus, der die Regeneration hemmt."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Quelle besagt, dass AHR wie ein Bremsmechanismus wirkt und die Fähigkeit der Nervenzellen, sich zu reparieren, unterdrückt."
+  },
+  "discussion": [
+    "Wie könnte die Erkenntnis über den AHR-Schalter helfen, die Behandlung von chronischen neurologischen Erkrankungen zu verbessern, die nicht direkt durch akute Verletzungen entstehen?",
+    "Wenn wir molekulare Prozesse so stark beeinflussen können, wie die Zellreparatur, welche ethischen Grenzen müssten wir als Gesellschaft im Umgang mit solchen Therapien ziehen?"
+  ],
+  "publishedAt": "2026-11-29T10:24:52.956Z",
+  "sources": [
+    {
+      "title": "Why damaged nerves struggle to heal may come down to a single protein",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ein-protein-bremst-nervenwachstum-neue-hoffnung-fuer-ruecken.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Schematische Darstellung eines Neurons mit beschrifteten Teilen, um die Struktur des Nervensystems zu zeigen.",
+    "credit": {
+      "title": "Axon of a neuron.jpg",
+      "author": "Dr. Roshan Nasimudeen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axon_of_a_neuron.jpg"
+    }
+  }
+}
