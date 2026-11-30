@@ -1,0 +1,74 @@
+{
+  "id": "angriffe-auf-journalisten-im-westjordanland-ein-blick-auf-di",
+  "category": "politik",
+  "title": "Angriffe auf Journalisten im Westjordanland: Ein Blick auf die Pressefreiheit",
+  "teaser": "Journalisten, die im Westjordanland berichten, werden immer wieder angegriffen. Was bedeutet das für die freie Berichterstattung?",
+  "tags": [
+    "Konflikt",
+    "Pressefreiheit",
+    "Nahost",
+    "Menschenrechte"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Journalisten deutscher Medien wurden im Westjordanland von israelischen Siedlern angegriffen und verletzt.",
+    "Der Auslandspresseverband äußert große Sorge, dass Täter davonkommen und die Pressefreiheit dadurch eingeschränkt wird.",
+    "Die Polizei hat Ermittlungen aufgenommen, doch die Situation mit Angriffen auf Medienvertreter nimmt laut Berichten zu."
+  ],
+  "sections": [
+    {
+      "heading": "Gewalt gegen Reporter: Was passiert im Westjordanland?",
+      "paragraphs": [
+        "Im Westjordanland kommt es wiederholt zu Angriffen auf Journalisten. Jüngst wurden zwei Reporter deutscher Medien angegriffen. Leonardo Kahn, der für das Handelsblatt arbeitet, wurde mit einem gummibeschichteten Stock auf Kopf und Hand geschlagen. Er war gemeinsam mit der Spiegel-Journalistin Muriel Kalisch unterwegs, als zwei Männer aus einem Fahrzeug auf sie losgingen.",
+        "Die Angreifer, von denen einer maskiert war, führten körperliche Gewalt aus. Kahn erlitt einen Schlag ins Gesicht, und Kalisch wurde auf dem Rücken getroffen. Zudem wurde Kahns Kamera gestohlen. Die beiden akkreditierten Korrespondenten recherchierten an einer Schule in Ras Ein al-Auja, nordwestlich von Jericho."
+      ]
+    },
+    {
+      "heading": "Sorge um die Berichterstattung und Strafverfolgung",
+      "paragraphs": [
+        "Die Vorfälle werfen ernste Fragen bezüglich der Pressefreiheit auf. Der Auslandspresseverband (FPA) äußerte die Befürchtung, dass die Täter der Angriffe möglicherweise ungestraft davonkommen. Der Verband forderte, dass Journalisten in der Lage sein müssen, sicher und frei zu berichten, und die Gewalt sowie Einschüchterung müsse aufhören.",
+        "Die Polizei hat nach Anzeigen wegen Körperverletzung und Diebstahls von Ausrüstung Ermittlungen aufgenommen. Das israelische Außenministerium verurteilte die Gewalt als „inakzeptabel“ und „nicht tolerierbar“. Allerdings berichten Quellen auch, dass die Gewalt radikaler Siedler gegen Palästinenser im Gebiet zugenommen hat."
+      ]
+    }
+  ],
+  "whyItMatters": "Pressefreiheit ist ein Grundpfeiler jeder Demokratie. Wenn Journalisten nicht sicher berichten können, fehlt der Öffentlichkeit wichtige Informationen über die Realität vor Ort. Das betrifft nicht nur internationale Berichterstattung, sondern auch das Verständnis komplexer globaler Zusammenhänge.",
+  "glossary": [
+    {
+      "term": "Westjordanland",
+      "definition": "Ein Gebiet im Nahen Osten, das von Israel besetzt ist und Gegenstand politischer Konflikte ist."
+    },
+    {
+      "term": "Auslandspresseverband (FPA)",
+      "definition": "Eine Organisation, die sich für die Rechte und die Sicherheit von Journalisten einsetzt, die im Ausland arbeiten."
+    },
+    {
+      "term": "Akkreditierter Korrespondent",
+      "definition": "Ein Journalist, der offiziell von einer Organisation oder einem Land autorisiert wurde, um in einem bestimmten Gebiet zu berichten."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Gewalt wurde den Journalisten laut Bericht im Westjordanland entgegengeworfen?",
+    "options": [
+      "Nur verbale Beleidigungen",
+      "Öffentliche Proteste",
+      "Körperliche Angriffe und Diebstahl"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Berichte schreiben, dass Kahn mit einem Stock geschlagen wurde und die Kamera gestohlen wurde."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Sicherheit von Journalisten bei der Wahrung der Pressefreiheit in Konfliktzonen?",
+    "Wie beeinflussen politische Spannungen die Fähigkeit von Medien, unabhängig und objektiv zu berichten?"
+  ],
+  "publishedAt": "2026-11-30T12:06:55.819Z",
+  "sources": [
+    {
+      "title": "Israelische Siedler greifen Journalisten im Westjordanland an",
+      "url": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

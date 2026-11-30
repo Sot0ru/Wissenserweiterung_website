@@ -1,0 +1,80 @@
+{
+  "id": "boellerverbot-was-die-abstimmung-in-der-schweiz-zeigt",
+  "category": "politik",
+  "title": "Böllerverbot: Was die Abstimmung in der Schweiz zeigt",
+  "teaser": "Ein landesweites Verbot von Feuerwerk wird in der Schweiz durchgesetzt. Aber geht es nur um laute Böller oder steckt mehr dahinter?",
+  "tags": [
+    "Umweltschutz",
+    "Lärmbelästigung",
+    "Gesetzgebung",
+    "Volksabstimmung"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "In der Schweiz hat eine Volksabstimmung ein weitreichendes Verbot von Feuerwerkskörpern beschlossen, das Lärm erzeugt.",
+    "Die Bürgerinitiative führte das Verbot mit dem Argument des Stresses und der Panik bei Tieren an.",
+    "Die Debatte zeigt, wie gesellschaftliche Interessen (Tradition vs. Schutz) in die Gesetzgebung einfließen."
+  ],
+  "sections": [
+    {
+      "heading": "Mehr als nur Böller: Was das Verbot umfasst",
+      "paragraphs": [
+        "Die Schweiz hat kürzlich durch eine Volksabstimmung ein umfassendes Verbot für Feuerwerkskörper erlassen, die Lärm erzeugen. Dieses Verbot gilt für alle Privatpersonen und soll in den nächsten zwei Jahren umgesetzt werden. Die Bürgerinitiative, die hinter dem Vorschlag stand, argumentierte dabei mit dem Stress und der Panik, die lautes Feuerwerk bei Haus- und Wildtieren auslöst.",
+        "Das Verbot ist dabei viel breiter gefasst als nur für klassische Böller. Es umfasst jegliche Feuerwerkskörper, die einen lauten Knall erzeugen können. Dazu zählen nicht nur Böller selbst, sondern auch große Feuerwerksraketen oder Feuerwerksbatterien mit mehreren Abschussrohren. Die genauen Lärmgrenzwerte müssen die Gesetzgeber noch festlegen."
+      ]
+    },
+    {
+      "heading": "Politik trifft auf Tradition und Gesundheit",
+      "paragraphs": [
+        "Ursprünglich hatten die Schweizer Regierung und das Parlament den Vorstoß abgelehnt. Sie argumentierten, dass Feuerwerk für viele Menschen ein Ausdruck von Freude und Tradition sei und die Belastung nur an wenigen Tagen im Jahr auftrete. Auch Umsatzeinbußen in der Feuerwerkbranche wurden genannt.",
+        "Doch die Forderung nach mehr Regulierung kommt auch aus anderen Ländern. In Deutschland fordern zahlreiche Verbände, wie die Bundesärztekammer, ein generelles Verbot. Sie befürchten, dass Tausende Menschen jährlich durch Silvesterfeuerwerk verletzt werden könnten. Auch in anderen Ländern wie Irland oder den Niederlanden gibt es bereits Verbote."
+      ]
+    },
+    {
+      "heading": "Grenzen ziehen: Was bleibt erlaubt?",
+      "paragraphs": [
+        "Es ist wichtig zu wissen, dass das Verbot nicht alles betrifft. Öffentliches Feuerwerk bei festlichen Anlässen oder zum Nationalfeiertag bleibt erlaubt. Zudem sind bestimmte Feuerzeuge, die keinen Lärm verursachen, von dem Verbot ausgenommen. Beispielsweise dürfen Sprühkerzen, die keine Geräusche machen, nicht mehr in öffentlichen Innenräumen wie Bars oder Hotels gezündet werden, nachdem es dort zu schweren Bränden gekommen war."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie Konflikte zwischen individueller Freiheit (das Recht, Feuerwerk zu zünden) und dem Schutz der Umwelt sowie der Gesundheit anderer gelöst werden müssen. Es ist ein Beispiel dafür, wie Bürger direkt Einfluss auf Gesetze nehmen können.",
+  "glossary": [
+    {
+      "term": "Volksabstimmung",
+      "definition": "Eine Abstimmung, bei der die Bürger direkt über eine Gesetzesvorlage oder einen Vorschlag entscheiden."
+    },
+    {
+      "term": "Feuerwerkskörper",
+      "definition": "Ein Sammelbegriff für alle Arten von Feuerwerk, das bei der Entzündung Lärm oder Licht erzeugt."
+    },
+    {
+      "term": "Bürgerinitiative",
+      "definition": "Eine Gruppe von Bürgern, die einen politischen Vorschlag oder eine Änderung in der Gesellschaft vorantreibt."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist das Hauptargument, das die Bürgerinitiative für das Böllerverbot in der Schweiz angeführt hat?",
+    "options": [
+      "Der Stress und die Panik bei Haus- und Wildtieren.",
+      "Die hohen Umsatzeinbußen in der Feuerwerkbranche.",
+      "Die Gefahr von Bränden in Innenräumen."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Bürgerinitiative warb mit Plakaten, die Hunde, Katzen und Kühe zeigten, die vermeintlich die Ohren zuhalten, um auf Stress und Panik hinzuweisen."
+  },
+  "discussion": [
+    "Wo sollte die Grenze zwischen individueller Freiheit und dem Schutz der öffentlichen Ordnung gezogen werden, wenn es um Lärmbelästigung geht?",
+    "Wie können politische Prozesse so gestaltet werden, dass sie sowohl Traditionen respektieren als auch moderne Umwelt- und Gesundheitsschutzaspekte berücksichtigen?"
+  ],
+  "publishedAt": "2026-11-30T11:35:23.087Z",
+  "sources": [
+    {
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+      "url": "https://www.aerzteblatt.de/news/schweizer-beschliessen-per-volksabstimmung-bollerverbot-92fe4042-4aff-4429-b458-b3393c39e8a5",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

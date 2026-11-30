@@ -1,0 +1,87 @@
+{
+  "id": "wenn-der-mond-sterne-verdeckt-was-sternbedeckungen-bedeuten",
+  "category": "astronomie",
+  "title": "Wenn der Mond Sterne verdeckt: Was Sternbedeckungen bedeuten",
+  "teaser": "Manchmal scheint es, als würde der Mond Sterne einfach verschwinden lassen. Das ist kein Trick, sondern ein astronomisches Phänomen. Wir erklären dir, wie das funktioniert.",
+  "tags": [
+    "Himmel",
+    "Mond",
+    "Sterne",
+    "Beobachtung",
+    "Kosmos"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Sternbedeckungen treten auf, wenn der Mond vor einem Stern oder einem Sternhaufen vorbeizieht und ihn optisch verdeckt.",
+    "Die Sichtbarkeit hängt stark davon ab, ob der Mond beleuchtet oder unbeleuchtet ist und wo du dich befindest.",
+    "Für Beobachter mit Teleskop sind diese Ereignisse spannend, da man den Stern am Mondrand verfolgen kann."
+  ],
+  "sections": [
+    {
+      "heading": "Was passiert, wenn der Mond einen Stern",
+      "paragraphs": [
+        "Hast du schon einmal gesehen, wie ein Stern plötzlich hinter dem Mond verschwindet? Das ist ein Phänomen, das man als Sternbedeckung bezeichnet. Es ist kein magisches Ereignis, sondern ein rein mechanischer Prozess: Der Mond blockiert das Licht eines Sterns, weil er sich direkt zwischen dich und den Stern schiebt. Stell dir vor, der Mond wäre ein riesiger, beweglicher Schild im Weltall.",
+        "Diese Ereignisse sind besonders faszinierend, weil sie uns zeigen, wie präzise die Umlaufbahnen von Mond und Sternen sind. Die Sichtbarkeit ist aber kein Allheilmittel. Sie hängt von vielen Faktoren ab, darunter der genaue Standort des Beobachters und wie hell der Mond zu diesem Zeitpunkt ist."
+      ]
+    },
+    {
+      "heading": "Die Sichtbarkeit: Licht und Schatten",
+      "paragraphs": [
+        "Die Beobachtung ist nicht überall gleich gut. Wenn der Mond stark beleuchtet ist, überstrahlt er die Sterne oft komplett. Das macht das bloße Auge unbrauchbar. Deshalb brauchen Astronomen und begeisterte Beobachter oft ein Fernglas oder ein Teleskop.",
+        "Bei einer sogenannten streifenden Bedeckung, wie sie zum Beispiel mit den Plejaden auftritt, kann man den Stern am schmalen, unbeleuchteten Rand des Mondes verfolgen. Das ist ein beeindruckender Anblick. Die genauen Zeiten, wann Sterne wie 19 Tauri oder Maia von den Plejaden bedeckt werden, müssen für jeden Beobachtungsort einzeln berechnet werden, da die Erdrotation und der Standort eine Rolle spielen."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Beobachtungen helfen uns, die Bewegung von Himmelskörpern besser zu verstehen. Für dich bedeutet es, dass du nicht nur passiv Himmelsbilder anschaust, sondern aktiv lernst, wie die Physik des Weltraums funktioniert. Es ist eine tolle Möglichkeit, Astronomie direkt am Nachthimmel zu erleben.",
+  "glossary": [
+    {
+      "term": "Sternbedeckung",
+      "definition": "Ein astronomisches Ereignis, bei dem ein Himmelskörper (wie der Mond) vor einem Stern oder einem Sternhaufen vorbeizieht und ihn optisch verdeckt."
+    },
+    {
+      "term": "Plejaden",
+      "definition": "Ein bekannter Sternhaufen im Sternbild Stier, der durch seine Helligkeit und Dichte leicht zu beobachten ist."
+    },
+    {
+      "term": "Mag",
+      "definition": "Eine Einheit, die die Helligkeit eines Sterns angibt. Je kleiner die Zahl, desto heller ist der Stern (z.B. 3,9 mag ist heller als 5,9 mag)."
+    }
+  ],
+  "quiz": {
+    "question": "Was macht eine Sternbedeckung für das bloße Auge oft schwer sichtbar?",
+    "options": [
+      "Der Mond überstrahlt die Sterne, wenn er beleuchtet ist.",
+      "Die Erdrotation verdeckt die Sichtlinie.",
+      "Die Sterne sind zu weit entfernt."
+    ],
+    "answerIndex": 0,
+    "explanation": "Wenn der Mond stark beleuchtet ist, überstrahlt er die Sterne, was das bloße Auge unbrauchbar macht."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Technik (wie Teleskope) bei der Beobachtung astronomischer Phänomene, die man mit bloßem Auge nicht sehen kann?",
+    "Wie kann das Verständnis von Umlaufbahnen und Bedeckungen helfen, unsere Vorstellung von der Größe und Distanz von Objekten im Universum zu verbessern?"
+  ],
+  "publishedAt": "2026-11-30T11:53:08.607Z",
+  "sources": [
+    {
+      "title": "Beobachtungstipp: Sternbedeckungen durch den Mond im Dezember 2026",
+      "url": "https://www.spektrum.de/news/beobachtungstipp-sternbedeckungen-durch-den-mond-im-dezember-2026/2335129",
+      "publisher": "Sterne und Weltraum"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wenn-der-mond-sterne-verdeckt-was-sternbedeckungen-bedeuten.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": "Der Mond verdeckt den Sternhaufen M45 (Plejaden) während einer Mondbedeckung.",
+    "credit": {
+      "title": "Thomas Bresson - Lune+M45 (by).jpg",
+      "author": "Thomas Bresson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Bresson_-_Lune%2BM45_(by).jpg"
+    }
+  }
+}

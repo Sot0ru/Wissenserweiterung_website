@@ -1,0 +1,81 @@
+{
+  "id": "protest-in-sachsen-anhalt-warum-parteien-gegen-eine-moeglich",
+  "category": "politik",
+  "title": "Protest in Sachsen-Anhalt: Warum Parteien gegen eine mögliche AfD-Ministerpräsidenten-Wahl demonstrieren",
+  "teaser": "Die politische Landschaft in Sachsen-Anhalt steht vor einem möglichen Wendepunkt. Mehrere Parteien planen Proteste gegen die mögliche Wahl eines Ministerpräsidenten aus der AfD.",
+  "tags": [
+    "Landespolitik",
+    "Demokratie",
+    "Parteien",
+    "Sachsen-Anhalt"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "In Sachsen-Anhalt könnte am 8. Dezember ein Ministerpräsident aus der AfD gewählt werden, was zu Protesten der SPD, Grünen und Linken führt.",
+    "Diese Parteien zeigen damit ihre Unterstützung für die Demokratie und eine offene Gesellschaft vor Ort in Magdeburg.",
+    "Gleichzeitig gibt es Bemühungen, einen überparteilichen Kandidaten zu finden, was jedoch bisher erfolglos blieb."
+  ],
+  "sections": [
+    {
+      "heading": "Was steckt hinter dem Protest?",
+      "paragraphs": [
+        "In Sachsen-Anhalt steht die politische Zukunft vor einer großen Entscheidung. Es könnte sein, dass am 8. Dezember ein Ministerpräsident aus der AfD gewählt wird. Dieser mögliche Schritt löst starke Reaktionen aus. Die Bundestagsfraktionen von SPD, Grünen und Linken planen deshalb Proteste in Magdeburg.",
+        "Die Parteien möchten damit deutlich machen, dass sie an der Seite der Bürger stehen, die sich für eine offene Demokratie einsetzen. Die Grünen-Fraktionsvorsitzende Britta Haßelmann erklärte, dass es ihnen wichtig sei, an diesem Tag in Sachsen-Anhalt präsent zu sein, um Solidarität zu zeigen."
+      ]
+    },
+    {
+      "heading": "Die Suche nach einer Alternative",
+      "paragraphs": [
+        "Die AfD hat die Landtagswahl im September gewonnen. Sie strebt an, am 8. Dezember den Ministerpräsidenten zu wählen. Da die AfD im Landtag keine eigene Mehrheit und keinen Koalitionspartner hat, hofft sie auf Stimmen anderer Parteien für ihren Spitzenkandidaten Ulrich Siegmund.",
+        "Die Linke hat eine eigene Spitzenkandidatin, Eva von Angern, nominiert. Sie hofft jedoch ebenfalls auf eine Mehrheit. Eva von Angern äußerte, dass sie zugunsten eines überparteilichen Kandidaten zurücktreten würde. Sie kritisiert, dass die Idee eines solchen Kandidaten von anderen Parteien bisher nicht ernst genommen wurde."
+      ]
+    },
+    {
+      "heading": "Die Positionen der Akteure",
+      "paragraphs": [
+        "Die SPD-Fraktionschefs kündigten an, dass ihre gesamte Fraktion mit Sonderbussen nach Magdeburg fahren werde, da viele Menschen in Sachsen-Anhalt Angst haben. Die Parteien haben versucht, einen gemeinsamen, überparteilichen Gegenkandidaten zu finden, aber bisher ohne Erfolg. Auch die CDU hat Gesprächen zu diesem Thema abgesagt.",
+        "Der BSW-Fraktionschef Thomas Schulze bekräftigte den Plan seiner Fraktion, sich bei einem möglichen dritten Wahlgang zu enthalten. Er präferiert ebenfalls einen überparteilichen Ministerpräsidenten, nennt aber bisher keinen Namen. Die stellvertretende BSW-Fraktionsvorsitzende Claudia Wittig verteidigte das Vorgehen, da sie verhindern wolle, dass ein „eindeutig abgewählter“ Ministerpräsident weiter im Amt bleibt."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Entscheidungen auf Landesebene beeinflussen deinen Alltag direkt – von Infrastruktur bis zu sozialen Leistungen. Es ist wichtig zu verstehen, wie sich Machtstrukturen bilden und welche Alternativen diskutiert werden.",
+  "glossary": [
+    {
+      "term": "Ministerpräsident",
+      "definition": "Der Regierungschef eines Bundeslandes, der die Landesregierung leitet."
+    },
+    {
+      "term": "Bundestagsfraktion",
+      "definition": "Die Gruppe von Abgeordneten einer Partei im Deutschen Bundestag."
+    },
+    {
+      "term": "Überparteilich",
+      "definition": "Bezieht sich auf eine Lösung oder Person, die nicht einer bestimmten politischen Partei zugeordnet ist."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Partei hat im September die Landtagswahl in Sachsen-Anhalt gewonnen?",
+    "options": [
+      "SPD",
+      "AfD",
+      "CDU"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die AfD hat im September die Landtagswahl gewonnen."
+  },
+  "discussion": [
+    "Inwiefern ist die Suche nach einem überparteilichen Kandidaten in der Landespolitik ein Zeichen für eine gesunde Demokratie?",
+    "Welche Rolle spielt das Vertrauen der Bürger in die politischen Institutionen, wenn sie Angst vor bestimmten politischen Entwicklungen haben?"
+  ],
+  "publishedAt": "2026-11-30T12:11:48.656Z",
+  "sources": [
+    {
+      "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+      "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
