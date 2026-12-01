@@ -1,0 +1,76 @@
+{
+  "id": "vier-farben-satz-neue-algorithmen-fuer-ein-174-jahre-altes-m",
+  "category": "wissenschaft",
+  "title": "Vier-Farben-Satz: Neue Algorithmen für ein 174 Jahre altes Mathe-Problem",
+  "teaser": "Man sagt, vier Farben reichen, um jede Karte einzufärben, ohne dass benachbarte Regionen gleich sind. Dieses einfache Problem war über Jahrhunderte eine mathematische Herausforderung.",
+  "tags": [
+    "Mathematik",
+    "Informatik",
+    "Theorie",
+    "Algorithmus"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Vier-Farben-Satz besagt, dass jede Karte mit vier Farben gefärbt werden kann, sodass keine angrenzenden Regionen dieselbe Farbe haben.",
+    "Forschende haben einen neuen, sehr effizienten Algorithmus entwickelt, um diese Färbung konkret zu berechnen.",
+    "Dieser Fortschritt ist wichtig, weil Färbungsprobleme in der Praxis bei Funkfrequenzen oder Stundenplänen eine Rolle spielen."
+  ],
+  "sections": [
+    {
+      "heading": "Das Rätsel der vier Farben",
+      "paragraphs": [
+        "Stell dir eine Karte vor, auf der verschiedene Regionen liegen. Wenn zwei Regionen direkt aneinandergrenzen, dürfen sie nicht dieselbe Farbe haben. Der Vier-Farben-Satz besagt: Es reichen immer nur vier Farben aus, um jede beliebige Karte so einzufärben, dass diese Regel gilt. Klingt das einfach? Das war es nicht.",
+        "Dieses Problem beschäftigt Mathematikerinnen und Mathematiker seit über 170 Jahren. Obwohl die Möglichkeit eines Beweises lange bekannt war, war es extrem schwierig, einen konkreten Weg zu finden, wie diese Färbung aussieht. Die frühesten Überlegungen kamen bereits 1852 von einem Studenten, der die Grafschaften Englands färben wollte."
+      ]
+    },
+    {
+      "heading": "Von der Theorie zur praktischen Berechnung",
+      "paragraphs": [
+        "Um das Problem mathematisch zu lösen, wird eine Karte in einen sogenannten Graphen umgewandelt. Dabei werden die Regionen zu Punkten und die angrenzenden Regionen durch Linien (Kanten) verbunden. Die Aufgabe wird dann zur Färbung dieses Graphen.",
+        "Frühere Beweise zeigten, dass vier Farben ausreichen, aber sie waren nicht gut darin, die tatsächlichen Farben für jede einzelne Region festzulegen. Die Rechenleistung damals war dafür einfach nicht stark genug. Erst 1976 konnten Kenneth Appel und Wolfgang Haken mithilfe leistungsstarker Computer einen Beweis liefern, indem sie 1482 verschiedene Konfigurationen von Graphen prüften.",
+        "Dieses Ergebnis war revolutionär, aber es gab Kritik. Viele Fachleute wollten eine elegantere Argumentation, die nicht nur aus dem Abarbeiten tausender Fälle bestand. Zudem war der Algorithmus, der eine Färbung lieferte, sehr langsam.",
+        "Jüngst hat ein Team um Mikkel Thorup von der Universität Kopenhagen einen großen Schritt gemacht. Sie haben den bisher effizientesten Algorithmus entwickelt, der eine konkrete Färbung liefert. Anstatt riesige Gebiete einzeln zu prüfen, nutzt der neue Ansatz eine Besonderheit der Graphen: Er findet gleichzeitig viele kleinere, unabhängige Strukturen. Dadurch wächst der Rechenaufwand fast linear mit der Größe des Problems. Das bedeutet: Wenn die Karte zehnmal größer wird, dauert die Berechnung nur etwa zehnmal länger."
+      ]
+    }
+  ],
+  "whyItMatters": "Auch wenn es ein altes mathematisches Problem ist, hat es direkte Anwendungen. Färbungsprobleme sind in der Praxis relevant, zum Beispiel bei der Vergabe von Funkfrequenzen oder bei der Erstellung komplexer Stundenpläne. Es zeigt, wie Fortschritte in der Informatik unser Verständnis komplexer Systeme verändern können.",
+  "glossary": [
+    {
+      "term": "Graphen",
+      "definition": "In der Mathematik ist ein Graph eine Struktur, die Punkte (Knoten) und Linien (Kanten) enthält, um Beziehungen zwischen diesen Punkten darzustellen."
+    },
+    {
+      "term": "Algorithmus",
+      "definition": "Ein Algorithmus ist eine präzise Schritt-für-Schritt-Anleitung zur Lösung eines Problems oder zur Erfüllung einer Aufgabe."
+    },
+    {
+      "term": "Planarer Graph",
+      "definition": "Ein planarer Graph ist ein Graph, den man so zeichnen kann, dass sich keine Linien kreuzen."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Hauptleistung des neuen Algorithmus, der von Mikkel Thorup entwickelt wurde?",
+    "options": [
+      "Er beweist, dass man für jede Karte mehr als vier Farben benötigt.",
+      "Er ist der bisher effizienteste Algorithmus, der eine konkrete Färbung ausgibt.",
+      "Er liefert einen Beweis, der eleganter ist als der von Appel und Haken."
+    ],
+    "answerIndex": 1,
+    "explanation": "Der neue Algorithmus ist effizienter und liefert eine konkrete Färbung, was die Hauptleistung der Studie ist."
+  },
+  "discussion": [
+    "Wie beeinflussen Algorithmen wie dieser, die komplexe Probleme lösen, die menschliche Kreativität in Bereichen wie der Routenplanung oder dem Design?",
+    "Welche ethischen Fragen entstehen, wenn wichtige gesellschaftliche Entscheidungen (z.B. Funkfrequenzverteilung) von hochkomplexen, computergestützten Algorithmen getroffen werden?"
+  ],
+  "publishedAt": "2026-12-01T19:27:34.426Z",
+  "sources": [
+    {
+      "title": "174 Jahre altes Mathematikproblem: Durchbruch beim umstrittensten Beweis der Mathematik",
+      "url": "https://www.spektrum.de/news/fast-optimale-faerbung-neuer-durchbruch-beim-vier-farben-satz/2356907",
+      "publisher": "Spektrum der Wissenschaft"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ueberlebende-sterne-ein-mysterioeser-supernova-ueberrest-aus",
+  "category": "astronomie",
+  "title": "Überlebende Sterne: Ein mysteriöser Supernova-Überrest aus der Vergangenheit",
+  "teaser": "Ein vor fast 850 Jahren stattgefundenes Sternenereignis hinterließ einen einzigartigen Überrest. Was ist mit dem Stern passiert, der explodierte, und warum überlebte er?",
+  "tags": [
+    "Sternenentwicklung",
+    "Weltall",
+    "Kosmologie",
+    "Explosion"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Astronomen haben den Überrest einer Supernova namens Pa 30 untersucht, die vor etwa 850 Jahren stattfand.",
+    "Der Überrest zeigt ungewöhnliche, perlenartige Gasstrukturen und einen zentralen, überlebenden Stern, genannt „Zombie-Stern“.",
+    "Diese Beobachtungen helfen Wissenschaftlern, ein seltenes Ereignis, die Typ-Iax-Supernova, besser zu verstehen."
+  ],
+  "sections": [
+    {
+      "heading": "Ein kosmisches Feuerwerk mit Überlebenden",
+      "paragraphs": [
+        "Stell dir vor, ein Stern explodiert – eine Supernova. Normalerweise wird der Stern dabei komplett vernichtet. Doch bei Pa 30 ist etwas ganz Besonderes passiert. Dieser Überrest, der vor fast 850 Jahren in unserer Milchstraße sichtbar wurde, zeigt ein faszinierendes Phänomen: einen überlebenden Stern inmitten des Trümmerfeldes.",
+        "Ein internationales Team von Astronomen nutzte das Gemini North Teleskop, um Pa 30 extrem detailliert zu untersuchen. Das Ergebnis ist atemberaubend: Die scheinbar glatten Streifen des Nebels bestehen tatsächlich aus riesigen Gasknötchen. Diese Strukturen ähneln Perlen auf einer Kette und sind so groß, dass man in jedes einzelne Knötchen die gesamte Planetenregion unseres Sonnensystems hineinpassen könnte."
+      ]
+    },
+    {
+      "heading": "Das Rätsel des „Zombie-Sterns“",
+      "paragraphs": [
+        "Was Pa 30 so einzigartig macht, ist der Stern, der fast perfekt in der Mitte des Nebels sitzt – der sogenannte „Zombie-Stern“. Dieser Stern wurde von der gewaltigen Explosion nicht vollständig zerstört. Die Explosion selbst wird als eine seltene Art von Sternenzerfall bezeichnet, die als Typ-Iax-Supernova gilt.",
+        "Man vermutet, dass diese seltenen Ereignisse durch eine Kollision von zwei weißen Zwergen entstehen. Weiße Zwerge sind extrem dichte Überreste von Sternen, nachdem diese ihren Kernbrennstoff verbraucht haben. Im Gegensatz zu anderen Supernovae, die den Stern komplett wegwerfen, lässt dieser Typ eine Kernstruktur zurück.",
+        "Die zentrale Lage des Zombie-Sterns ist ein weiterer wichtiger Hinweis. Wenn eine Explosion ungleichmäßig ist, kann sie den verbliebenen Stern wegstoßen. Da der Stern jedoch fast exakt in der Mitte verharrt, deutet dies darauf hin, dass die Explosion sehr symmetrisch verlief und der Stern kaum einen „Ruck“ erhielt."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie Astronomen mit hochpräzisen Teleskopen kosmische Rätsel lösen können. Es hilft uns zu verstehen, wie Sterne am Ende ihres Lebens vergehen und welche Prozesse im Universum ablaufen.",
+  "glossary": [
+    {
+      "term": "Supernova-Überrest",
+      "definition": "Der verbleibende Nebel und das Material nach einer massiven Sternenexplosion."
+    },
+    {
+      "term": "Weißer Zwerg",
+      "definition": "Ein extrem dichter Sternenrest, der entsteht, wenn ein Stern seinen Brennstoff verbraucht hat."
+    },
+    {
+      "term": "Typ-Iax-Supernova",
+      "definition": "Eine seltene Art von Sternenexplosion, die einen Kern übrig lässt, anstatt den Stern vollständig zu vernichten."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Stern ist in der Mitte des Supernova-Überrests Pa 30 zu sehen, der nicht komplett zerstört wurde?",
+    "options": [
+      "Der Hauptstern der Milchstraße",
+      "Ein Zombie-Stern",
+      "Ein Neutronenstern"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut der Quelle sitzt ein überlebender Stern, der als „Zombie-Stern“ bezeichnet wird, fast perfekt im Zentrum des Nebels."
+  },
+  "discussion": [
+    "Welche Rolle spielen historische Aufzeichnungen (wie die aus dem Jahr 1181) bei der modernen Astronomie, wenn es um die Identifizierung kosmischer Ereignisse geht?",
+    "Wie beeinflusst die Fähigkeit, Objekte wie Pa 30 durch Teleskope zu beobachten, unser Verständnis von physikalischen Gesetzen im Universum?"
+  ],
+  "publishedAt": "2026-12-01T19:32:08.825Z",
+  "sources": [
+    {
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ueberlebende-sterne-ein-mysterioeser-supernova-ueberrest-aus.jpg",
+    "width": 960,
+    "height": 575,
+    "alt": "Hubble-Aufnahme des Supernova-Überrests 1E 0102.2-7219, dem Überrest eines explodierten Sterns.",
+    "credit": {
+      "title": "Hubble Pinpoints Supernova Blast.jpg",
+      "author": "NASA, ESA, and J. Banovetz and D. Milisavljevic (Purdue University)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubble_Pinpoints_Supernova_Blast.jpg"
+    }
+  }
+}

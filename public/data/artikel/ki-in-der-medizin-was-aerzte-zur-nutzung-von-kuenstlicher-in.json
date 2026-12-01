@@ -1,0 +1,92 @@
+{
+  "id": "ki-in-der-medizin-was-aerzte-zur-nutzung-von-kuenstlicher-in",
+  "category": "medizin",
+  "title": "KI in der Medizin: Was Ärzte zur Nutzung von Künstlicher Intelligenz sagen",
+  "teaser": "Generative KI verspricht enorme Potenziale in der Patientenversorgung. Doch Experten warnen eindringlich vor zu schnellem Einsatz.",
+  "tags": [
+    "Gesundheit",
+    "Technologie",
+    "Digitalisierung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Deutsche Gesellschaft für Innere Medizin (DGIM) fordert einen sehr vorsichtigen Umgang mit Künstlicher Intelligenz (KI) in der Patientenversorgung.",
+    "KI kann bereits heute bei der Dokumentation und der Zusammenfassung von Befunden helfen, was Zeit spart.",
+    "Autonome Entscheidungen oder der Einsatz in Notaufnahmen sind noch zu riskant, da das Verständnis für die KI-Funktionsweise fehlt."
+  ],
+  "sections": [
+    {
+      "heading": "Wo KI schon helfen kann: Der Verwaltungs-Turbo",
+      "paragraphs": [
+        "Generative Künstliche Intelligenz (KI) bietet im Gesundheitswesen große Chancen. Die Deutsche Gesellschaft für Innere Medizin (DGIM) betont, dass KI enorme Potenziale hat, insbesondere bei der Dokumentation. Das bedeutet, KI kann helfen, Informationen zu strukturieren und zusammenzufassen.",
+        "Stell dir vor, KI erstellt automatisch Arztbriefe oder fasst lange Befundberichte zusammen. Oder sie recherchiert schnell aktuelle medizinische Leitlinien. Solche Aufgaben können bereits heute sinnvoll erledigt werden, um dem medizinischen Personal Zeit zu verschaffen."
+      ]
+    },
+    {
+      "heading": "Die roten Linien: Wann KI nur ein Assistent sein darf",
+      "paragraphs": [
+        "Doch Vorsicht ist geboten, wenn es um kritische Entscheidungen geht. Die DGIM warnt davor, dass KI allein zur Hilfe bei der Feststellung von Krankheiten (Differenzialdiagnosen) oder bei der Therapieplanung eingesetzt werden darf.",
+        "Hier darf KI nur eine zusätzliche Einschätzung liefern. Diese Einschätzung muss immer von einem Arzt geprüft und bestätigt werden. Es reicht nicht, nur auf die Trefferquote in Tests zu schauen; der Einsatz muss nachweislich die Behandlung verbessern und Fehler vermeiden."
+      ]
+    },
+    {
+      "heading": "Das größte Problem: Fehlendes Verständnis der Technologie",
+      "paragraphs": [
+        "Ein größeres Problem als die Befürchtung, dass Ärzte durch KI Fähigkeiten verlieren (sogenanntes De-Skilling), sieht die DGIM in mangelndem Verständnis der Funktionsweise von KI. Experten befürchten, dass Ärzte, die mit sehr fortschrittlichen KI-Systemen arbeiten, künftig mehr über die Technik wissen müssen als heute.",
+        "Die DGIM fordert daher zeitnah bessere Konzepte und sieht die Notwendigkeit, KI-Kenntnisse breit in die Ärztliche Ausbildung zu integrieren. Zudem wird der spezifische Einsatz in der Geriatrie – der Behandlung älterer Patienten mit vielen gesundheitlichen Problemen – als besonders vielversprechend, aber auch noch als Forschungsgebiet genannt."
+      ]
+    }
+  ],
+  "whyItMatters": "Da KI immer präsenter wird, ist es wichtig zu verstehen, wo die Technologie helfen kann und wo sie Grenzen hat. Dieses Wissen hilft dir, kritisch über Gesundheitsinnovationen zu diskutieren und zu beurteilen, welche Entwicklungen wirklich sinnvoll sind.",
+  "glossary": [
+    {
+      "term": "Generative KI",
+      "definition": "Eine Art von Künstlicher Intelligenz, die neue Inhalte wie Texte, Bilder oder Zusammenfassungen erstellen kann."
+    },
+    {
+      "term": "Differenzialdiagnose",
+      "definition": "Der Prozess, bei dem Ärzte verschiedene mögliche Krankheiten abwägen, um die richtige Diagnose zu finden."
+    },
+    {
+      "term": "De-Skilling",
+      "definition": "Der Verlust von beruflichen Fähigkeiten oder Kompetenzen durch die regelmäßige und automatisierte Nutzung von Werkzeugen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Funktion der KI wird von der DGIM bereits heute als sinnvoll einsetzbar angesehen?",
+    "options": [
+      "Die Erstellung von Arztbriefen und Befundzusammenfassungen",
+      "Autonome Entscheidungsfindung in der Notaufnahme",
+      "Die alleinige Feststellung von Krankheiten bei älteren Patienten"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die DGIM sieht Potenzial bei der Strukturierung und Zusammenfassung von Informationen, wie der Erstellung von Arztbriefen."
+  },
+  "discussion": [
+    "Welche ethischen Grenzen sollte man bei der Nutzung von KI in der medizinischen Diagnostik ziehen, damit die menschliche Verantwortung nicht verloren geht?",
+    "Wie kann die medizinische Ausbildung angepasst werden, um sicherzustellen, dass Ärzte die Funktionsweise komplexer KI-Systeme verstehen, anstatt nur die Ergebnisse zu nutzen?"
+  ],
+  "publishedAt": "2026-12-01T19:16:22.299Z",
+  "sources": [
+    {
+      "title": "DGIM mahnt zu besonnenem Einsatz von Künstlicher Intelligenz",
+      "url": "https://www.aerzteblatt.de/news/dgim-mahnt-zu-besonnenem-einsatz-von-kunstlicher-intelligenz-df10f8c9-4d87-43a2-a508-8b0b27871e56",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ki-in-der-medizin-was-aerzte-zur-nutzung-von-kuenstlicher-in.jpg",
+    "width": 960,
+    "height": 960,
+    "alt": "Roboter-Scribe, der KI zur Dokumentation in der Medizin unterstützt.",
+    "credit": {
+      "title": "S10 Robot Medical Scribe.jpg",
+      "author": "Shanthi.1930",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S10_Robot_Medical_Scribe.jpg"
+    }
+  }
+}

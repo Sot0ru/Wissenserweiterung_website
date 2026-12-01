@@ -1,0 +1,83 @@
+{
+  "id": "spd-thesenpapier-moegliche-kursaenderung-nach-links",
+  "category": "politik",
+  "title": "SPD-Thesenpapier: Mögliche Kursänderung nach links?",
+  "teaser": "Die SPD hat ein umfangreiches Papier mit 111 Thesen vorgelegt. Was bedeutet das für die zukünftige Ausrichtung der Partei?",
+  "tags": [
+    "Sozialpolitik",
+    "Wirtschaft",
+    "Parteien",
+    "Europäische Union"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die SPD hat ein 156-seitiges Thesenpapier mit 111 Punkten vorgestellt, das eine Debatte über die zukünftige Ausrichtung der Partei anstoßen soll.",
+    "Viele dieser Thesen deuten auf eine Abkehr von marktliberalen Kursen hin, etwa durch Forderungen nach mehr öffentlichem oder genossenschaftlichem Eigentum.",
+    "Zusätzlich thematisiert das Papier europäische Zusammenarbeit und die Regulierung von Künstlicher Intelligenz."
+  ],
+  "sections": [
+    {
+      "heading": "Von Marktliberalismus zu staatlicher Präsenz?",
+      "paragraphs": [
+        "Die Sozialdemokratische Partei Deutschlands (SPD) hat ein umfangreiches Thesenpapier mit 111 Punkten vorgelegt. Dieses Dokument soll eine wichtige Debatte über die künftige Ausrichtung der Partei auslösen, die möglicherweise zu einer stärkeren Linksbewegung führen könnte.",
+        "Das Papier, betitelt „Wem gehört die Zukunft?“, zeigt eine Tendenz weg von einem rein marktliberalen Kurs. Beispielsweise wird argumentiert, dass marktwirtschaftliche Mechanismen allein auf dem Wohnungsmarkt nicht ausreichen.",
+        "Daraus resultiert die Forderung nach einer Rückführung von Wohnungen in städtische oder genossenschaftliche Hand. Auch Grund und Boden soll größtenteils in öffentliches Eigentum überführt werden. Hinzu kommen Vorschläge, die Vererbung großer Betriebsvermögen einzuschränken und Milliardenvermögen höher zu besteuern."
+      ]
+    },
+    {
+      "heading": "Digitale Zukunft und europäische Ambitionen",
+      "paragraphs": [
+        "Neben wirtschaftlichen Fragen beschäftigt sich das Papier auch mit der digitalen Welt. Die Verfasser warnen vor möglichen autoritären Ideologien oder einem sogenannten „Techno-Faschismus“ durch große Plattformkonzerne.",
+        "Als Antwort darauf schlagen sie eine „Digitale Soziale Marktwirtschaft“ vor. Ein weiterer wichtiger Punkt ist die Regulierung von Künstlicher Intelligenz (KI): In Verwaltung, Medizin, Wissenschaft und Militär müsse der Mensch jederzeit die letzte Entscheidungshoheit behalten und KI-Systeme abschalten können.",
+        "Auch die internationale Ausrichtung gewinnt an Bedeutung. Die SPD sieht künftig eine stärkere Rolle auf europäischer Ebene und spricht vom Ziel der „Vereinigten Staaten von Europa“. Hinzu kommt der Vorschlag für einheitliche Sozialversicherungen, die die Trennung zwischen gesetzlicher und privater Krankenversicherung aufheben sollen."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für die Partei?",
+      "paragraphs": [
+        "Generalsekretär Tim Klüssendorf hat betont, dass dieses Dokument noch nicht das endgültige Grundsatzprogramm sei. Es dient vielmehr dazu, eine Diskussion über eine mögliche neue politische Orientierung in der Partei zu starten.",
+        "Das 156-seitige Dokument wurde von über 100 Parteimitgliedern erarbeitet. Die Entscheidung über das finale Grundsatzprogramm soll Ende 2027 fallen. Die Thesen sind somit ein Orientierungspunkt für die kommenden Debatten."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Programme zeigen, welche Werte eine Partei vertritt. Wenn sich eine Partei in ihren Grundsätzen stark verändert, betrifft das alle Bereiche deines Alltags – von der Miete bis zur digitalen Sicherheit.",
+  "glossary": [
+    {
+      "term": "Marktliberalismus",
+      "definition": "Eine Wirtschaftstheorie, die einen freien Markt ohne starke staatliche Eingriffe befürwortet."
+    },
+    {
+      "term": "Genossenschaftliches Eigentum",
+      "definition": "Eine Form des Eigentums, bei der Mitglieder gemeinsam etwas besitzen und nutzen, oft unabhängig von reinem Profitstreben."
+    },
+    {
+      "term": "Digitale Soziale Marktwirtschaft",
+      "definition": "Ein Konzept, das versucht, die Vorteile des freien Marktes mit sozialen Sicherungssystemen und staatlicher Regulierung in der digitalen Ära zu verbinden."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Eigentum wird laut dem Thesenpapier für Grund und Boden stark gefördert?",
+    "options": [
+      "Kapitalistisches Eigentum",
+      "Öffentliches Eigentum",
+      "Privateigentum"
+    ],
+    "answerIndex": 1,
+    "explanation": "Das Papier spricht davon, dass Grund und Boden zum großen Teil in öffentliches Eigentum überführt werden sollen."
+  },
+  "discussion": [
+    "Wie balanciert man in einer modernen Gesellschaft das Recht auf Privateigentum mit dem Bedürfnis nach öffentlicher Kontrolle, beispielsweise bei Wohnraum?",
+    "Inwiefern sollte der Staat bei der Regulierung von Künstlicher Intelligenz eingreifen, um autoritäre Tendenzen zu verhindern, ohne Innovation zu bremsen?"
+  ],
+  "publishedAt": "2026-12-01T20:03:48.991Z",
+  "sources": [
+    {
+      "title": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?",
+      "url": "https://www.tagesschau.de/inland/spd-111-thesen-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

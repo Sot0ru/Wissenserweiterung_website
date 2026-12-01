@@ -1,0 +1,97 @@
+{
+  "id": "wie-ein-stern-explodierte-und-trotzdem-ueberlebte",
+  "category": "astronomie",
+  "title": "Wie ein Stern explodierte und trotzdem überlebte",
+  "teaser": "Ein riesiges Gaswolke ist fast 850 Jahre nach einer Sterneexplosion entdeckt worden. Was macht diesen kosmischen Überrest so besonders?",
+  "tags": [
+    "Weltall",
+    "Sterne",
+    "Kosmologie",
+    "Explosion",
+    "Himmelsbeobachtung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Forscher haben den Überrest einer seltenen Sterneexplosion namens Typ Iax Supernova entdeckt, die vor fast 850 Jahren stattfand.",
+    "Das Besondere ist, dass ein Sternenrest, eine sogenannte „Zombie-Stern“, nicht vollständig zerstört wurde und im Zentrum der Gaswolke verblieben ist.",
+    "Neue Aufnahmen zeigen, dass die Wolke aus riesigen, gleichförmigen Gasknoten besteht, die Zehnmal breiter sind als die Umlaufbahn Neptuns."
+  ],
+  "sections": [
+    {
+      "heading": "Ein kosmischer Feuerwerk-Überrest",
+      "paragraphs": [
+        "Stell dir vor, ein Stern explodiert – eine Supernova. Normalerweise wird der Stern dabei komplett zerstört. Doch Astronominnen und Astronomen haben einen extrem seltenen Fall entdeckt: Pa 30. Dieser Überrest einer Sterneexplosion wurde vor fast 850 Jahren beobachtet und ist einzigartig in unserer Milchstraße.",
+        "Mit dem Gemini North Teleskop gelang es einem internationalen Team, diesen „dandelion-artigen“ (wie ein Löwenzahn) Wolkenhaufen unglaublich detailliert zu untersuchen. Die Wolke ist keine glatte Struktur; sie besteht aus riesigen Gasknoten, die wie „kosmische Perlen an einer Kette“ aussehen.",
+        "Diese Knoten sind gewaltig. Jeder einzelne ist über zehnmal breiter als die Umlaufbahn von Neptun, dem äußersten Planeten unseres Sonnensystems. Diese Beobachtungen helfen dabei, die physikalischen Prozesse zu verstehen, die nach einer solchen gewaltigen Entladung ablaufen."
+      ]
+    },
+    {
+      "heading": "Der Überlebende in der Mitte",
+      "paragraphs": [
+        "Was Pa 30 wirklich spannend macht, ist der Stern, der mitten in dieser Wolke überlebt hat – man nennt ihn einen „Zombie-Stern“. Bei einer normalen Supernova würde der Stern dabei komplett vernichtet. Die Explosion, die Pa 30 erzeugte, ist eine seltene Art, die als Typ Iax Supernova bezeichnet wird.",
+        "Eine Theorie besagt, dass diese Explosion durch eine Kollision zweier extrem dichter Sternenreste, sogenannte Weiße Zwerge, ausgelöst wurde. Weiße Zwerge entstehen, wenn Sterne ihren Kernbrennstoff verbrauchen und ihre äußeren Schichten abgeben.",
+        "Außerdem ist die Position des Zombie-Sterns bemerkenswert. Wenn eine Explosion ungleichmäßig ist, kann sie einen „Rückstoß“ (Kick) auf den verbliebenen Stern ausüben und ihn von seinem Ursprungsort wegschleudern. Da der Stern von Pa 30 fast exakt im Zentrum der Wolke verblieben ist, vermuten die Forscher, dass die Explosion sehr symmetrisch war und kaum Rückstoß erzeugt hat."
+      ]
+    },
+    {
+      "heading": "Warum diese Entdeckung wichtig ist",
+      "paragraphs": [
+        "Pa 30 liegt zwar astronomisch gesehen immer noch sehr weit entfernt – etwa 7.500 Lichtjahre von uns entfernt. Aber gerade diese Nähe macht ihn zu einem so wertvollen Forschungsobjekt.",
+        "Die Entdeckung löste ein jahrhundertelanges Rätsel, da die Explosion von Pa 30 bereits in historischen Aufzeichnungen aus Japan, China und Arabien dokumentiert war, lange bevor Teleskope existierten. Die neuen, hochauflösenden Bilder helfen Astronomen, diese Art von seltenen Ereignissen besser zu katalogisieren und zu verstehen, wie Sterne am Ende ihres Lebens funktionieren.",
+        "Die Wissenschaftler hoffen, dass Pa 30 ein Beispiel für viele ähnliche, bisher unbekannte Überreste in unserer Galaxie sein könnte."
+      ]
+    }
+  ],
+  "whyItMatters": "Das Verständnis von Sternenentwicklungen ist fundamental, um die Entstehung und Struktur des Universums zu verstehen. Diese extremen Ereignisse geben uns Einblicke in die Physik unter den härtesten Bedingungen, die es gibt.",
+  "glossary": [
+    {
+      "term": "Supernova",
+      "definition": "Eine gewaltige und plötzliche Explosion eines Sterns, bei der ein großer Teil seiner Materie ins Weltall geschleudert wird."
+    },
+    {
+      "term": "Weiße Zwerge",
+      "definition": "Extrem dichte Sternenreste, die entstehen, nachdem Sterne ihren Kernbrennstoff verbraucht haben und ihre äußeren Schichten abgestoßen haben."
+    },
+    {
+      "term": "Zombie-Stern",
+      "definition": "Ein Sternenrest, der nach einer gewaltigen Explosion nicht vollständig zerstört wurde und weiter existiert."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Sterneexplosion hat Pa 30 erzeugt, die es ermöglichte, dass ein Sternenrest überlebte?",
+    "options": [
+      "Eine Typ Iax Supernova.",
+      "Eine Kollision von Planeten.",
+      "Eine normale Supernova, die immer den Stern zerstört."
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Artikel nennt die Explosion als eine seltene Art, die als Typ Iax Supernova bezeichnet wird und nicht immer den Stern vollständig zerstört."
+  },
+  "discussion": [
+    "Wie beeinflussen extremere kosmische Ereignisse wie Supernovae unser Verständnis von chemischen Elementen im Universum?",
+    "Welche Rolle spielen historische Aufzeichnungen in der modernen Wissenschaft, wenn sie helfen, ein wissenschaftliches Phänomen zu belegen?"
+  ],
+  "publishedAt": "2026-12-01T19:38:07.290Z",
+  "sources": [
+    {
+      "title": "A star exploded nearly 850 years ago but somehow survived",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wie-ein-stern-explodierte-und-trotzdem-ueberlebte.jpg",
+    "width": 960,
+    "height": 575,
+    "alt": "Hubble-Aufnahme des Supernova-Überrests 1E 0102.2-7219, der von einer Sterneexplosion stammt.",
+    "credit": {
+      "title": "Hubble Pinpoints Supernova Blast.jpg",
+      "author": "NASA, ESA, and J. Banovetz and D. Milisavljevic (Purdue University)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubble_Pinpoints_Supernova_Blast.jpg"
+    }
+  }
+}

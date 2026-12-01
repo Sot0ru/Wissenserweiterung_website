@@ -1,0 +1,88 @@
+{
+  "id": "jupiter-im-dezember-2026-einblicke-in-planetenbeobachtungen",
+  "category": "astronomie",
+  "title": "Jupiter im Dezember 2026: Einblicke in Planetenbeobachtungen",
+  "teaser": "Planeten und Monde bieten im Dezember 2026 spektakuläre Sichtungen. Wir zeigen dir, was du am Himmel erwarten kannst.",
+  "tags": [
+    "Himmelskörper",
+    "Planeten",
+    "Weltall",
+    "Beobachtung",
+    "Jupiter"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Im Dezember 2026 sind verschiedene Planeten wie Jupiter, Mars und Venus gut beobachtbar, besonders am Abendhimmel.",
+    "Besonders Jupiter bietet spektakuläre Ereignisse mit seinen vier großen Monden, wie Bedeckungen und Verfinsterungen.",
+    "Diese Sichtungen sind ideal für Amateurastronomen, die den Himmel beobachten möchten."
+  ],
+  "sections": [
+    {
+      "heading": "Was dich im Dezember am Himmel erwartet",
+      "paragraphs": [
+        "Der Dezember 2026 verspricht spannende Beobachtungen am Nachthimmel. Mehrere Planeten sind zu dieser Zeit gut sichtbar. Merkur, der schnell um die Sonne kreist, verabschiedet sich Ende Dezember von der Morgendämmerung. Venus, ein heller Morgenplanet, wandert in das Sternbild Waage und bleibt ein attraktives Ziel für Beobachter.",
+        "Mars ist in der zweiten Nachthälfte zu sehen und nähert sich seiner Oppositionsstellung. Jupiter, der Riese unter den Planeten, dominiert die zweite Nachthälfte. Er wird in diesem Monat eine besondere Rolle spielen, da er eine Oppositionsschleife beginnt und rückläufig am Himmel wandert."
+      ]
+    },
+    {
+      "heading": "Das Spektakel um Jupiter und seine Monde",
+      "paragraphs": [
+        "Jupiter ist nicht nur wegen seiner Helligkeit beeindruckend, sondern auch wegen seiner vier großen Monde: Io, Europa, Ganymed und Kallisto. Im Dezember 2026 findet eine intensive Periode an Mondereignissen statt. Zum Beispiel bedeckt Europa den Mond Ganymed mehrmals. Eine partielle Bedeckung findet beispielsweise am 6. Dezember statt und dauert 75 Minuten.",
+        "Auch Ganymed verdeckt Io. Am 31. Dezember verfinstert Ganymed den kleineren Io zweimal. Die zweite Verfinsterung ist nahezu total: 98 Prozent der Mondscheibe Ios treten in den Schatten Ganymeds. Während dieser 14-minütigen Phase verliert Io etwa 4,3 Magnituden an Helligkeit.",
+        "Darüber hinaus gibt es seltene Mehrfachereignisse. Am 11. Dezember kommt es beispielsweise zu einem Dreifachdurchgang von Io, Europa und Kallisto vor der Jupiterscheibe, begleitet von einem Schattenwurf durch Io auf die Atmosphäre des Gasplaneten."
+      ]
+    }
+  ],
+  "whyItMatters": "Astronomie hilft dir zu verstehen, wie unser Sonnensystem funktioniert. Die Beobachtung dieser Planeten und Monde zeigt dir, dass selbst ferne Himmelskörper komplexe Bewegungen und Wechselwirkungen haben.",
+  "glossary": [
+    {
+      "term": "Opposition",
+      "definition": "Wenn ein Planet von der Erde aus gesehen direkt hinter der Sonne steht. Dies ist oft eine Zeit besonders heller Sichtbarkeit."
+    },
+    {
+      "term": "Bogensekunde",
+      "definition": "Eine extrem kleine Einheit, die Winkelmaße beschreibt; sie wird verwendet, um den scheinbaren Durchmesser von Planeten zu messen."
+    },
+    {
+      "term": "Mag",
+      "definition": "Eine Einheit zur Messung der scheinbaren Helligkeit von Himmelskörpern; je kleiner die Zahl, desto heller ist das Objekt."
+    }
+  ],
+  "quiz": {
+    "question": "Wie hoch ist die prozentuale Bedeckung von Io durch Ganymed während der zweiten Verfinsterung am 31. Dezember?",
+    "options": [
+      "75 Prozent",
+      "98 Prozent",
+      "4,3 Prozent"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die zweite Verfinsterung am 31. Dezember ist nahezu total, was bedeutet, dass 98 Prozent der Mondscheibe Ios in den Schatten Ganymeds treten."
+  },
+  "discussion": [
+    "Welche Rolle spielen Teleskope und Beobachtungshilfen, um solche detaillierten Ereignisse wie die Mondbedeckungen bei Jupiter überhaupt wahrnehmen zu können?",
+    "Wenn wir die Umlaufbahnen von Planeten und Monden beobachten, wie kann uns das helfen, unser Wissen über die Entstehung des Sonnensystems zu erweitern?"
+  ],
+  "publishedAt": "2026-12-01T19:42:54.193Z",
+  "sources": [
+    {
+      "title": "Planetenlauf im Dezember 2026: Viel los bei Jupiter",
+      "url": "https://www.spektrum.de/news/planetenlauf-im-dezember-2026-viel-los-bei-jupiter/2335131",
+      "publisher": "Sterne und Weltraum"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/jupiter-im-dezember-2026-einblicke-in-planetenbeobachtungen.jpg",
+    "width": 960,
+    "height": 962,
+    "alt": "Drei Monde ziehen über die Oberfläche des Planeten Jupiter, aufgenommen mit dem Hubble-Weltraumteleskop.",
+    "credit": {
+      "title": "Three moons and their shadows parade across Jupiter.jpg",
+      "author": "NASA, ESA, Hubble Heritage Team",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_moons_and_their_shadows_parade_across_Jupiter.jpg"
+    }
+  }
+}

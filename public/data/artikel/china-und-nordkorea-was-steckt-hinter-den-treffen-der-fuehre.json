@@ -1,0 +1,80 @@
+{
+  "id": "china-und-nordkorea-was-steckt-hinter-den-treffen-der-fuehre",
+  "category": "politik",
+  "title": "China und Nordkorea: Was steckt hinter den Treffen der Führer?",
+  "teaser": "Ein hochrangiger Besuch in Peking zeigt: Was ist für China wichtiger als die Atomwaffen-Debatte? Wir erklären die Dynamik zwischen Peking und Pjöngjang.",
+  "tags": [
+    "Ostasien",
+    "Diplomatie",
+    "Internationale Beziehungen"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der offizielle Staatsbesuch Kim Jong Uns in Peking unterstreicht die strategische Partnerschaft zwischen China und Nordkorea.",
+    "Peking priorisiert aktuell den strategischen Einfluss und die Stabilität der Lage auf der koreanischen Halbinsel über die Forderung nach Atomwaffen-Abrüstung.",
+    "Die beiden Länder nutzen die Kommunikation, um ihre jeweiligen Interessen im regionalen Machtgefüge zu sichern."
+  ],
+  "sections": [
+    {
+      "heading": "Ein diplomatischer Höhepunkt",
+      "paragraphs": [
+        "Kürzlich wurde Kim Jong Un in Peking mit militärischen Ehren empfangen. Dieser Besuch wird von der chinesischen Seite als der erste offizielle Staatsbesuch eines nordkoreanischen Machthabers seit über 40 Jahren gewertet. Für Nordkorea ist dies ein klarer diplomatischer Erfolg.",
+        "Hinter verschlossenen Türen in der großen Halle des Volkes tauschen sich die Führer Xi Jinping und Kim Jong Un aus. Staatsmedien berichten, dass Xi seine Unterstützung für Kim, der die „sozialistische Sache“ in Nordkorea anführe, zugesichert hat und dass Handel sowie Reisen zwischen den Ländern ausgebaut werden sollen."
+      ]
+    },
+    {
+      "heading": "Pekings strategische Prioritäten",
+      "paragraphs": [
+        "China betrachtet Nordkorea als seinen wichtigsten strategischen Partner. Während Nordkorea militärische Drohgebärden äußert, sind solche Aktionen nicht im Interesse Pekings. Ein Treffen der Führer wird als lebenswichtiges diplomatisches Mittel gesehen, um die Kommunikation zwischen den beiden Seiten aufrechtzuerhalten.",
+        "Besonders auffällig ist, dass China aktuell keine atomare Abrüstung von Nordkorea mehr fordert. Analysten sehen darin einen klaren Hinweis auf Pekings Prioritäten. Für China ist es derzeit weitaus wichtiger, einen strategischen Einfluss auf Nordkorea zu haben und die Lage dort stabil zu halten, als eine Denuklearisierung zu erzwingen."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für die Region?",
+      "paragraphs": [
+        "Kim Jong Un versucht durch solche Treffen, seine Verbindungen zu größeren Partnern auszubalancieren. Er hat in der Vergangenheit beispielsweise die Beziehungen zu Russland gestärkt. Die Unterstützung durch China signalisiert, dass Pjöngjang weiterhin eine wichtige politische Achse nutzen kann.",
+        "Experten betonen, dass Xi Jinping deutlich gemacht hat, dass China wieder ein zentraler Akteur bei den Entwicklungen auf der koreanischen Halbinsel ist. Die diplomatischen Gespräche dienen beiden Seiten dazu, ihre jeweiligen Interessen im komplexen regionalen Machtgefüge zu sichern."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Gespräche zeigen, wie große Mächte versuchen, ihren Einfluss in politisch instabilen Regionen zu sichern. Für dich ist es wichtig zu wissen, dass internationale Beziehungen selten nur um ein einziges Thema kreisen, sondern um ein komplexes Netz von gegenseitigen Abhängigkeiten und Machtspielen.",
+  "glossary": [
+    {
+      "term": "Staatsbesuch",
+      "definition": "Ein offizieller Besuch eines Staatsoberhauptes in einem anderen Land, der ein Zeichen diplomatischer Beziehungen ist."
+    },
+    {
+      "term": "Strategischer Partner",
+      "definition": "Ein Land, mit dem man enge politische und wirtschaftliche Beziehungen pflegt, um gemeinsame Interessen zu verfolgen."
+    },
+    {
+      "term": "Denuklearisierung",
+      "definition": "Der Prozess, bei dem ein Land seine Atomwaffen aufgibt und die nuklearen Fähigkeiten abbaut."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist laut der Quelle für China wichtiger als eine Denuklearisierung von Nordkorea?",
+    "options": [
+      "Einen strategischen Einfluss auf Nordkorea zu haben und die Lage stabil zu halten",
+      "Den Handel mit den USA auszubauen",
+      "Die militärische Unterstützung für Russland"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Quelle besagt: \"Einen strategischen Einfluss auf Nordkorea zu haben, zu wissen, dass die Lage dort stabil ist, das ist für China am Ende weitaus wichtiger als eine Denuklearisierung.\""
+  },
+  "discussion": [
+    "Inwiefern kann eine starke wirtschaftliche Abhängigkeit zwischen zwei Ländern ihre politischen Konflikte mildern oder verschärfen?",
+    "Welche Rolle spielen regionale Mächte wie China, wenn es um internationale Krisen auf der Halbinsel spielt?"
+  ],
+  "publishedAt": "2026-12-01T19:58:27.948Z",
+  "sources": [
+    {
+      "title": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
+      "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
