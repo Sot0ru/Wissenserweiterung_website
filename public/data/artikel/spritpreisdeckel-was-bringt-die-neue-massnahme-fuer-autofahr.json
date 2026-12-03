@@ -1,0 +1,81 @@
+{
+  "id": "spritpreisdeckel-was-bringt-die-neue-massnahme-fuer-autofahr",
+  "category": "politik",
+  "title": "Spritpreisdeckel: Was bringt die neue Maßnahme für Autofahrer?",
+  "teaser": "Die Bundesregierung hat einen Spritpreisdeckel eingeführt. Aber reicht dieser Schritt wirklich aus, um die hohen Tankkosten zu senken?",
+  "tags": [
+    "Energie",
+    "Wirtschaft",
+    "Preise",
+    "Umwelt",
+    "Haushalt"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der neue Spritpreisdeckel der Bundesregierung soll die Tankpreise begrenzen, wird aber laut Berechnungen des RWI nur minimale Entlastung bringen.",
+    "Experten schätzen die mögliche Ersparnis für einen durchschnittlichen Autofahrer auf etwa 10 bis 15 Euro pro Jahr.",
+    "Zusätzlich steigen die Preise am Jahreswechsel durch den Auslaufen des Tankrabatts und die THG-Quote voraussichtlich um 20–30 Cent pro Liter."
+  ],
+  "sections": [
+    {
+      "heading": "Die Idee hinter dem Preisdeckel",
+      "paragraphs": [
+        "Die Bundesregierung hat einen Spritpreisdeckel eingeführt. Das bedeutet, dass der Staat ab Januar einen gesetzlichen Höchstpreis für Benzin und Diesel festlegt, den Tankstellen nicht überschritten werden darf. Das Ziel war, die hohen Kosten für Autofahrer abzufedern und die Preise zu stabilisieren.",
+        "Das Wirtschaftsforschungsinstitut RWI hat nun Berechnungen dazu veröffentlicht. Diese zeigen allerdings, dass die tatsächliche Entlastung für Autofahrer sehr gering ausfallen wird. Man spricht hier von einer „marginalen Verbilligung“ des Sprits."
+      ]
+    },
+    {
+      "heading": "Wie viel spare ich wirklich?",
+      "paragraphs": [
+        "Laut Manuel Frondel vom RWI würde die Maßnahme im Schnitt nur einen Cent pro Liter sparen. Das bedeutet konkret, dass ein durchschnittlicher Autofahrer im Jahr etwa 10 bis 15 Euro weniger ausgeben müsste. Dieser geringe Betrag wird als kaum spürbar beschrieben.",
+        "Ein Grund für die geringe Wirkung ist, dass der Deckel voraussichtlich nur selten greifen wird. Da Tankstellen ihre Preise meist erst um 12 Uhr mittags anpassen dürfen, begrenzt der Deckel die Preise hauptsächlich zu dieser Zeit. Bei den normalen Preissenkungen danach hat der Deckel keine Wirkung mehr."
+      ]
+    },
+    {
+      "heading": "Was kommt noch dazu? Die Preis-Falle am Jahresende",
+      "paragraphs": [
+        "Hinzu kommt, dass die Preise am Jahreswechsel wahrscheinlich trotzdem stark steigen werden. Der bisherige „Tankrabatt“ läuft aus. Gleichzeitig erhöht sich die sogenannte THG-Quote, eine Umweltabgabe. Experten rechnen deshalb mit Preissteigerungen von rund 20 bis 30 Cent pro Liter. Diese Anstiege können durch den neuen Spritpreisdeckel nicht kompensiert werden."
+      ]
+    }
+  ],
+  "whyItMatters": "Da viele junge Menschen auf das Auto angewiesen sind, beeinflussen Spritpreise direkt den Geldbeutel. Es ist wichtig zu verstehen, welche politischen Maßnahmen wirklich helfen und welche nur minimale Wirkung zeigen.",
+  "glossary": [
+    {
+      "term": "Spritpreisdeckel",
+      "definition": "Ein gesetzlich festgelegter Höchstpreis für Kraftstoffe, den Tankstellen nicht überschritten werden dürfen."
+    },
+    {
+      "term": "THG-Quote",
+      "definition": "Eine Umweltabgabe, die in Deutschland erhoben wird und die Kosten für Treibstoffe erhöht."
+    },
+    {
+      "term": "Marginale Verbilligung",
+      "definition": "Eine sehr kleine oder kaum merkbare Preissenkung."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Ersparnis pro Liter wird laut RWI durch den neuen Spritpreisdeckel geschätzt?",
+    "options": [
+      "20 bis 30 Cent",
+      "etwa einen Cent",
+      "0,2 bis 0,6 Cent"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut Manuel Frondel des RWI würde die Maßnahme im Schnitt etwa einen Cent pro Liter sparen."
+  },
+  "discussion": [
+    "Wie wirkt sich die Abhängigkeit von Benzin- oder Dieselautos auf die finanzielle Planung junger Menschen aus?",
+    "Welche anderen Maßnahmen könnten die Energiekosten für Privatpersonen stärker senken als ein Preisdeckel?"
+  ],
+  "publishedAt": "2026-12-03T01:09:59.084Z",
+  "sources": [
+    {
+      "title": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

@@ -1,0 +1,88 @@
+{
+  "id": "drohnenangriff-nahe-deutscher-botschaft-in-kiew",
+  "category": "politik",
+  "title": "Drohnenangriff nahe deutscher Botschaft in Kiew",
+  "teaser": "Russland führt die Angriffe auf die Ukraine fort. Was bedeutet ein Einschlag nahe der deutschen Botschaft für die internationale Lage?",
+  "tags": [
+    "Konflikt",
+    "Internationales Recht",
+    "Europapolitik",
+    "Krieg"
+  ],
+  "readingMinutes": 5,
+  "tldr": [
+    "Russland führte eine neue Welle schwerer Drohnenangriffe in die ukrainische Hauptstadt Kiew durch, bei der mindestens acht Menschen getötet wurden.",
+    "Eine Drohne schlug etwa 30 Meter von der deutschen Botschaft in Kiew ein und beschädigte das Gebäude.",
+    "Die Attacke wird von der Ukraine als gezielter Akt des staatlichen Terrorismus gewertet, während die NATO über weitere Reaktionen beraten muss."
+  ],
+  "sections": [
+    {
+      "heading": "Was geschah in Kiew?",
+      "paragraphs": [
+        "Die Ukraine wurde von Russland mit einer neuen, schweren Welle von Drohnenangriffen bombardiert. In der Hauptstadt Kiew wurden laut Präsident Wolodymyr Selenskyj mindestens acht Menschen getötet. Auch in anderen Teilen des Landes kamen Menschen ums Leben.",
+        "Ein besonders bemerkenswerter Vorfall ereignete sich nahe der deutschen Botschaft. Eine Drohne schlug in der Nähe des historischen Zentrums ein. Der deutsche Botschafter bestätigte, dass das Gebäude beschädigt wurde, aber alle Mitarbeiter seien sicher, da sie zum Zeitpunkt des Einschlags im Keller waren.",
+        "Laut ukrainischen Behörden wurden zusätzlich etwa 50 Personen verletzt. Die Angriffe führten zu einem mehrmonatigen Drohnenalarm in der Stadt."
+      ]
+    },
+    {
+      "heading": "Internationale Reaktionen und politische Bedeutung",
+      "paragraphs": [
+        "Die Attacke löste internationale Reaktionen aus. Der ukrainische Außenminister erklärte, dass der Angriff ein „gezielter Akt staatlichen Terrorismus und der Einschüchterung“ sei. Er drückte gleichzeitig Solidarität mit den deutschen Kollegen aus.",
+        "Der deutsche Politiker Johann Wadephul äußerte sich ebenfalls kritisch und betonte, dass Russland mit dieser Vorgehensweise seine „Ruchlosigkeit“ zeige. Er versicherte, dass Deutschland die Unterstützung für die Ukraine nicht stoppen werde.",
+        "Die NATO-Außenminister berieten zeitgleich über das weitere Vorgehen gegenüber Russland angesichts der zunehmenden Provokationen. Die Vorfälle zeigen, dass Russland die Gefahr in Kauf nimmt, diplomatische Vertretungen zu treffen."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Ereignisse zeigen, wie Krieg und geopolitische Konflikte das Leben von Menschen direkt beeinflussen. Du lernst, warum internationale Verträge und die Reaktion von Staaten in solchen Krisen wichtig sind.",
+  "glossary": [
+    {
+      "term": "Drohnenangriff",
+      "definition": "Ein Angriff, der mittels unbemannter Flugobjekte (Drohnen) durchgeführt wird."
+    },
+    {
+      "term": "Diplomatische Vertretungen",
+      "definition": "Die Botschaften und Konsulate von ausländischen Staaten, die ihre Interessen im Gastland vertreten."
+    },
+    {
+      "term": "NATO",
+      "definition": "Ein militärischer Pakt zwischen vielen europäischen Ländern zur gegenseitigen Verteidigung."
+    }
+  ],
+  "quiz": {
+    "question": "Wie wurde der Angriff auf die deutsche Botschaft von der Ukraine bewertet?",
+    "options": [
+      "Als gezielter Akt staatlichen Terrorismus",
+      "Als eine Nebenwirkung des Kampfes in anderen Stadtbezirken",
+      "Als ein Unfall bei den Luftangriffen"
+    ],
+    "answerIndex": 0,
+    "explanation": "Der ukrainische Außenminister Sybiha bezeichnete die Attacke als einen „gezielten Akt staatlichen Terrorismus“."
+  },
+  "discussion": [
+    "Wie beeinflusst die Bedrohung diplomatischer Vertretungen das Völkerrecht und die internationale Diplomatie?",
+    "Welche Rolle spielt die internationale Unterstützung für Länder, die in Konflikten verwickelt sind?"
+  ],
+  "publishedAt": "2026-12-03T01:04:57.696Z",
+  "sources": [
+    {
+      "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/drohnenangriff-nahe-deutscher-botschaft-in-kiew.jpg",
+    "width": 960,
+    "height": 642,
+    "alt": "Zerstörung in Kyiv nach russischem Drohnenangriff im März 2023.",
+    "credit": {
+      "title": "Kyiv after Russian drone attack, 2023-03-28 (02).jpg",
+      "author": "State Emergency Service of Ukraine",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyiv_after_Russian_drone_attack,_2023-03-28_(02).jpg"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "sternschnuppen-alarm-was-dich-im-dezember-2026-erwartet",
+  "category": "astronomie",
+  "title": "Sternschnuppen-Alarm: Was dich im Dezember 2026 erwartet",
+  "teaser": "Meteore sind faszinierend, aber wann und wo sie am besten zu sehen sind, ist entscheidend. Wir erklären dir die wichtigsten Dezember-Sternschnuppen.",
+  "tags": [
+    "Himmel",
+    "Raumfahrt",
+    "Beobachtung",
+    "Naturphänomen"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Im Dezember 2026 gibt es mehrere Meteorströme, wobei die Geminiden mit potenziell bis zu 150 Meteoren pro Stunde am 14. Dezember das größte Ereignis versprechen.",
+    "Für eine optimale Sicht sind klare Nächte und die Phase des Neumonds ideal, da der Mond die Sicht stark stören kann.",
+    "Neben den Geminiden kannst du auch die Ursiden und die Monocerotiden beobachten, je nach Datum und Wetterlage."
+  ],
+  "sections": [
+    {
+      "heading": "Die großen Sternschnuppen im Dezember",
+      "paragraphs": [
+        "Meteore, oder Sternschnuppen, sind eigentlich kleine Geschosse aus Staub, die mit hoher Geschwindigkeit auf die Erdatmosphäre treffen. Sie brennen dabei auf und erzeugen das leuchtende Licht. Im Dezember gibt es verschiedene dieser Ereignisse, die du beobachten kannst.",
+        "Der bekannteste Strom ist die Geminiden-Familie. Diese startet am 4. Dezember und erreicht ihr Maximum am 14. Dezember. Unter idealen Bedingungen könnten Beobachter eine stündliche Fallrate von bis zu 150 Meteoren sehen. Die Geminiden stammen dabei nicht von einem Kometen, sondern vom Asteroiden (3200) Phaethon.",
+        "Um die besten Bedingungen zu nutzen, solltest du wissen, dass die tatsächliche Anzahl sichtbarer Meteore meist viel geringer ist als die berechnete stündliche Fallrate (ZHR). Die ZHR gibt an, wie viele Meteore man unter perfekten Bedingungen sehen würde, wenn der Ausstrahlungspunkt genau am Zenit (dem höchsten Punkt am Himmel) stünde."
+      ]
+    },
+    {
+      "heading": "Neben den Geminiden: Weitere Beobachtungstipps",
+      "paragraphs": [
+        "Auch andere, weniger bekannte Ströme lohnen sich. Die Monocerotiden haben ihr Maximum am 9. Dezember. Da an diesem Tag Neumond ist, sind die Beobachtungsbedingungen gut. Hier sind etwa zwei bis drei Meteore pro Stunde zu erwarten.",
+        "Die Ursiden beginnen am 17. Dezember und bleiben bis zum 26. Dezember aktiv. Ihr Maximum wird gegen 23:00 Uhr am 22. Dezember erreicht. Die Quadrantiden, ein weiterer Strom, können bereits gegen Ende Dezember beobachtet werden und stammen aus dem nördlichen Teil des Sternbilds Bärenhüter.",
+        "Wichtig für alle Beobachter ist der Mond. Da er sehr hell ist, kann er die Sicht auf schwächere Meteore stark stören. Die Nächte, in denen der Mond untergeht oder sich in einer dunkleren Phase befindet, sind daher die besten Gelegenheiten."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Menschen, die oft draußen sind oder sich für Naturphänomene interessieren, bietet die Beobachtung von Meteoren einen direkten Einblick in die Dynamik unseres Sonnensystems. Es ist ein faszinierendes, einmaliges Schauspiel, das man nicht einfach im Fernsehen sieht.",
+  "glossary": [
+    {
+      "term": "Meteor",
+      "definition": "Ein kleiner Staubpartikel aus dem Weltraum, der bei Eintritt in die Erdatmosphäre durch Reibung aufglüht und als Sternschnuppe sichtbar wird."
+    },
+    {
+      "term": "Radiant (Ausstrahlungspunkt)",
+      "definition": "Der scheinbare Punkt am Himmel, von dem aus die Meteore zu kommen scheinen. Er ist nach dem jeweiligen Sternbild benannt."
+    },
+    {
+      "term": "ZHR (Zenithal Hourly Rate)",
+      "definition": "Ein Wert, der angibt, wie viele Meteore ein Beobachter unter idealen Bedingungen pro Stunde sehen würde."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Meteorstrom verspricht im Dezember 2026 die höchste stündliche Fallrate unter idealen Bedingungen?",
+    "options": [
+      "Die Geminiden",
+      "Die Ursiden",
+      "Die Monocerotiden"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Geminiden können unter optimalen Bedingungen maximale stündliche Fallraten von bis zu 150 Meteoren pro Stunde erreichen, während die anderen Ströme deutlich geringere Werte haben."
+  },
+  "discussion": [
+    "Wie beeinflusst die Technologie moderner Teleskope die Art und Weise, wie wir Naturphänomene wie Meteorströme beobachten und verstehen?",
+    "Welche ethischen Überlegungen gibt es beim Studium von Asteroiden und deren Staub, der die Meteorströme verursacht?"
+  ],
+  "publishedAt": "2026-12-03T00:54:40.552Z",
+  "sources": [
+    {
+      "title": "Meteore im Dezember 2026: Günstige Bedingungen für den Geminiden-Strom",
+      "url": "https://www.spektrum.de/news/meteore-im-dezember-2026-guenstige-bedingungen-fuer-den-geminiden-strom/2335136",
+      "publisher": "Sterne und Weltraum"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/sternschnuppen-alarm-was-dich-im-dezember-2026-erwartet.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "Himmelsszene mit einem hellen Meteor, der über den Hügeln bei Flagstaff zieht.",
+    "credit": {
+      "title": "Night sky near Flagstaff with meteor.jpg",
+      "author": "Coconino National Forest",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Night_sky_near_Flagstaff_with_meteor.jpg"
+    }
+  }
+}

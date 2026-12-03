@@ -1,0 +1,88 @@
+{
+  "id": "ki-loest-ein-jahrhundertproblem-der-mathematik-was-bedeutet-",
+  "category": "wissenschaft",
+  "title": "KI löst ein Jahrhundertproblem der Mathematik – was bedeutet das für Forschende?",
+  "teaser": "Ein KI-Agent hat einen Beweis für die Riemannsche Vermutung vorgelegt, ein Problem, das 167 Jahre lang ungelöst war. Aber was bedeutet dieser Durchbruch für die Zukunft der Mathematik?",
+  "tags": [
+    "Künstliche Intelligenz",
+    "Mathematik",
+    "Wissenschaftlicher Fortschritt",
+    "Algorithmen"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Ein KI-Modell hat einen Beweis für die Riemannsche Vermutung vorgelegt, ein hochkomplexes Problem der Zahlentheorie, das seit 167 Jahren offen war.",
+    "Obwohl der Beweis von Fachleuten bestätigt wurde, ist seine Komplexität noch nicht vollständig verständlich.",
+    "Die Fachwelt sieht KI als mächtigen Partner, muss sich aber auf eine Zusammenarbeit zwischen Mensch und Maschine einstellen."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Jahrhundertproblem gelöst durch Algorithmen",
+      "paragraphs": [
+        "Die Welt der Mathematik steht vor einem großen Wendepunkt. Ein KI-Agent hat einen Beweis für die Riemannsche Vermutung vorgelegt. Dieses Problem ist eines der bedeutendsten und langwierigsten in der Mathematik und wurde seit 167 Jahren nicht gelöst.",
+        "Der Mathematiker Levent Alpöge, der für das KI-Unternehmen Anthropic in den USA arbeitet, hat diesen Durchbruch mithilfe eines neuen KI-Modells erzielt. Dieser Beweis betrifft die Verteilung von Primzahlen, was ein zentrales Thema der Zahlentheorie ist.",
+        "Die Reaktion der Fachwelt ist gemischt. Während einige Fachleute begeistert sind von diesem Innovationsschub, äußert der Präsident der Deutschen Mathematiker-Vereinigung, Jürg Kramer, eine gewisse Zurückhaltung und Verunsicherung."
+      ]
+    },
+    {
+      "heading": "Mensch und Maschine: Die neue Rolle der Mathematik",
+      "paragraphs": [
+        "Die Entwicklung zeigt, dass KI-Systeme nun in der Lage sind, extrem komplizierte Probleme zu lösen, die bisher außerhalb menschlicher Kompetenzen lagen. Der Mathematiker Christian Hesse betont, dass wir uns daran gewöhnen müssen, dass KI solche komplexen Aufgaben bewältigt.",
+        "Aktuell liegt die Herausforderung nicht nur im Finden des Beweises, sondern auch in seinem Verständnis. Hesse erklärt, dass es nun darum geht, diese komplexen Beweise mithilfe von KI so zu vereinfachen, dass sie von Menschen nachvollzogen werden können.",
+        "Ähnlich wie bei Schachcomputern, die früher schwächer waren als Weltmeister, sehen Experten eine Kooperation statt eines Ersatzes. Die Deutschen Mathematiker-Vereinigung warnt jedoch davor, dass die Forschung zu stark von Technologiekonzernen abhängig wird, und fordert frei zugängliche Systeme."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieser Fortschritt zeigt, wie schnell Technologie wissenschaftliche Grenzen verschieben kann. Für dich bedeutet das, dass Wissen nicht mehr nur durch jahrelanges Studium erlangt wird, sondern auch durch mächtige Werkzeuge. Du lernst, wie moderne Probleme gelöst werden, und verstehst, welche Rolle KI in Zukunft in allen Berufen spielen wird.",
+  "glossary": [
+    {
+      "term": "Riemannsche Vermutung",
+      "definition": "Ein hochkomplexes, seit langer Zeit ungelöstes Problem der Zahlentheorie, das sich mit der Verteilung von Primzahlen beschäftigt."
+    },
+    {
+      "term": "KI-Agent",
+      "definition": "Ein selbstständiges Programm oder System, das mithilfe von Künstlicher Intelligenz Aufgaben lösen und Entscheidungen treffen kann."
+    },
+    {
+      "term": "Primzahlen",
+      "definition": "Natürliche Zahlen, die nur durch 1 und sich selbst teilbar sind (z. B. 2, 3, 5, 7)."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Riemannsche Vermutung laut dem Text?",
+    "options": [
+      "Ein Jahrhundertproblem der Mathematik, das die Verteilung von Primzahlen betrifft.",
+      "Eine Methode, um die Kosten von KI-Modellen zu berechnen.",
+      "Ein Problem, das nur von Schach-Weltmeistern gelöst werden kann."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Riemannsche Vermutung ist ein zentrales Problem der Zahlentheorie, das sich mit der Verteilung von Primzahlen beschäftigt."
+  },
+  "discussion": [
+    "Wie verändert die Möglichkeit, dass KI extrem komplexe wissenschaftliche Probleme löst, die Rolle der menschlichen Kreativität und des Denkens in der Forschung?",
+    "Wenn KI Beweise liefert, die selbst Experten nicht vollständig verstehen, wie stellen wir dann sicher, dass das Wissen sicher und korrekt in die Wissenschaft integriert wird?"
+  ],
+  "publishedAt": "2026-12-03T00:44:44.151Z",
+  "sources": [
+    {
+      "title": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
+      "url": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ki-loest-ein-jahrhundertproblem-der-mathematik-was-bedeutet-.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Junge Innovatoren in Uganda trainieren zur Lösung von Herausforderungen mit KI und Robotik.",
+    "credit": {
+      "title": "Next Generation innovators in Uganda showing talent.jpg",
+      "author": "Kyakwera",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Next_Generation_innovators_in_Uganda_showing_talent.jpg"
+    }
+  }
+}

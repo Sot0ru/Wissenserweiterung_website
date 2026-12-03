@@ -1,0 +1,81 @@
+{
+  "id": "digitale-gesundheitsakte-was-die-epa-in-deutschland-noch-bri",
+  "category": "politik",
+  "title": "Digitale Gesundheitsakte: Was die ePA in Deutschland noch bringen soll",
+  "teaser": "Die elektronische Patientenakte (ePA) soll bald neue Funktionen bekommen. Aber was bedeutet das für dich als Patient und wie sieht die Digitalisierung im Gesundheitswesen aus?",
+  "tags": [
+    "Gesundheitswesen",
+    "Digitalisierung",
+    "Patientenrechte",
+    "Medizin"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die elektronische Patientenakte (ePA) wird nächstes Jahr Volltextsuchfunktionen für alle Nutzer anbieten.",
+    "Zudem wird ein digital gestützter Medikationsprozess (dgMP) bundesweit eingeführt.",
+    "Experten fordern, dass die technische Infrastruktur stabiler wird und die Umstellung gründlicher getestet werden muss."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist die elektronische Patientenakte (ePA)?",
+      "paragraphs": [
+        "Stell dir vor, du hast alle wichtigen medizinischen Unterlagen – Befunde, Medikationspläne, Arztbriefe – digital und zentral an einem Ort. Das ist die Idee hinter der elektronischen Patientenakte (ePA). Sie soll es dir ermöglichen, deine Gesundheitsdaten selbst zu verwalten und Ärzten einfacher zugänglich zu machen.",
+        "Ein wichtiger Schritt in diese Richtung ist die Volltextsuche in der ePA. Das bedeutet, du kannst nicht nur nach einem Dokument suchen, sondern auch nach spezifischen Inhalten innerhalb dieser Dokumente. Diese Funktion soll laut Angaben der Gematik nächstes Jahr für alle Nutzer verfügbar sein."
+      ]
+    },
+    {
+      "heading": "Mehr als nur Daten: Der Medikationsprozess",
+      "paragraphs": [
+        "Neben der Suche wird auch der digitale Medikationsprozess (dgMP) bundesweit ausgerollt. Dieser Prozess soll helfen, sicherzustellen, dass du die richtigen Medikamente in der richtigen Dosierung bekommst und Wechselwirkungen vermieden werden. Die Pilotphase dafür wurde kürzlich abgeschlossen und der bundesweite Start ist für Anfang 2027 geplant.",
+        "Doch die Einführung dieser großen digitalen Systeme ist nicht ohne Kritik. Experten und Vertreter der Kassenärztlichen Vereinigungen (KV) mahnen, dass solche Tests sehr ernst genommen werden müssen. Es wird auch kritisiert, dass die Einbindung aller Beteiligten, wie zum Beispiel der Hersteller von Praxisverwaltungssystemen (PVS), nicht ausreichend war."
+      ]
+    },
+    {
+      "heading": "Stabilität und Zukunft der Gesundheits-IT",
+      "paragraphs": [
+        "Ein zentrales Thema ist die Stabilität der gesamten technischen Infrastruktur, die als Telematikinfrastruktur (TI) bezeichnet wird. Die Gematik selbst gibt zu, dass diese Infrastruktur „nicht so stabil ist, wie man es sich wünscht“, und arbeitet daran, dies in den kommenden Jahren zu verbessern.",
+        "Zusätzlich wird gefordert, dass die Digitalisierung nicht nur in den Arztpraxen, sondern auch in Krankenhäusern und im gesamten Versorgungsalltag stärker vorangetrieben wird. Ziel ist es, dass die technischen Lösungen wirklich den Bedürfnissen derjenigen entsprechen, die sie täglich nutzen."
+      ]
+    }
+  ],
+  "whyItMatters": "Da du als junge Person bald selbst gesundheitliche Entscheidungen treffen musst, ist es wichtig zu wissen, wie deine Daten verwaltet werden. Die ePA kann dir helfen, einen besseren Überblick über deine eigene Gesundheit zu bekommen.",
+  "glossary": [
+    {
+      "term": "ePA",
+      "definition": "Elektronische Patientenakte: Ein digitaler Ordner, in dem medizinische Daten gespeichert werden können."
+    },
+    {
+      "term": "Telematikinfrastruktur (TI)",
+      "definition": "Das technische Netz und die Basis, die alle digitalen Kommunikationssysteme im Gesundheitswesen miteinander verbinden."
+    },
+    {
+      "term": "dgMP",
+      "definition": "Digital gestützter Medikationsprozess: Ein System, das hilft, die Medikamente eines Patienten sicher zu verwalten."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Jahr ist laut der Quelle für den bundesweiten Start des digitalen Medikationsprozesses (dgMP) geplant?",
+    "options": [
+      "2026",
+      "Anfang 2027",
+      "Nächstes Jahr"
+    ],
+    "answerIndex": 1,
+    "explanation": "Der bundesweite Start des dgMP ist für das erste Quartal 2027 geplant."
+  },
+  "discussion": [
+    "Wie denkst du, sollte eine digitale Gesundheitsakte gestaltet sein, damit sie wirklich alle Menschen – egal ob alt oder jung – intuitiv und sicher nutzen können?",
+    "Welche Risiken siehst du bei der zentralen Speicherung persönlicher Gesundheitsdaten, und wie kann das Vertrauen der Bürger in solche Systeme gewährleistet werden?"
+  ],
+  "publishedAt": "2026-12-03T00:29:42.929Z",
+  "sources": [
+    {
+      "title": "Gematik: Volltextsuche in der elektronischen Patientenakte kommendes Jahr für alle verfügbar",
+      "url": "https://www.aerzteblatt.de/news/gematik-volltextsuche-in-der-elektronischen-patientenakte-kommendes-jahr-fur-alle-verfugbar-b4e98981-6f56-4895-8534-9374f9dd0499",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
