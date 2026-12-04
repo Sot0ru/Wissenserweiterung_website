@@ -1,0 +1,94 @@
+{
+  "id": "das-geheimnis-des-stickstoffs-forschende-loesen-ein-50-jahre",
+  "category": "wissenschaft",
+  "title": "Das Geheimnis des Stickstoffs: Forschende lösen ein 50 Jahre altes Strukturrätsel",
+  "teaser": "Stickstoff macht fast 78 Prozent unserer Luft aus. Aber wie ordnen sich seine Atome unter extremen Bedingungen an? Eine jahrzehntelange Debatte ist gelöst.",
+  "tags": [
+    "Physik",
+    "Materialwissenschaft",
+    "Atomstruktur",
+    "Kondensation"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Forschende haben die genaue Kristallstruktur von festem Stickstoff, bekannt als Gamma-Stickstoff ($\\gamma$-N$_2$), nach über 50 Jahren Unsicherheit bestimmt.",
+    "Mittels Hochdruckexperimenten und theoretischer Berechnungen ergab sich eine monokline Struktur, bei der die kleinste Baueinheit zwei Stickstoffmoleküle enthält.",
+    "Die Entdeckung hilft, das Verhalten von Materie unter extremen Bedingungen besser zu verstehen."
+  ],
+  "sections": [
+    {
+      "heading": "Warum ist Stickstoff so wichtig?",
+      "paragraphs": [
+        "Stickstoff ist ein unscheinbarer Gigant. Er macht rund 78 Prozent der Erdatmosphäre aus und ist ein fundamentales Element für Leben und Chemie. Seine Moleküle bestehen aus nur zwei Stickstoffatomen, die durch eine starke chemische Bindung verbunden sind. Das klingt einfach, aber wenn man Stickstoff extremen Temperaturen und Drücken aussetzt, wird er überraschend komplex.",
+        "Wenn Stickstoff unter bestimmten Bedingungen abkühlt oder komprimiert wird, kann er flüssig oder fest werden. Feststofflicher Stickstoff kann verschiedene kristalline Formen annehmen, die Forscher als Phasen bezeichnen. Jede Phase hat eine einzigartige Anordnung der Moleküle. Wissenschaftler nutzen dabei Buchstaben aus dem griechischen Alphabet, um diese verschiedenen Zustände zu benennen."
+      ]
+    },
+    {
+      "heading": "Das Rätsel der Struktur gelöst",
+      "paragraphs": [
+        "Seit über der Hälfte eines Jahrhunderts diskutierten Wissenschaftler, wie genau die Moleküle in der sogenannten Gamma-Stickstoff-Phase ($\\gamma$-N$_2$) angeordnet sind. Trotz vieler Experimente und Berechnungen blieb die Struktur ein ungelöstes Rätsel.",
+        "Ein internationales Forschungsteam, das unter der Leitung von Professor Xiaodi Liu arbeitete, hat dieses Problem nun gelöst. Die Forscher kombinierten Experimente unter hohem Druck mit hochentwickelten theoretischen Berechnungen. Um die innere Struktur zu erkennen, setzten sie Techniken wie die Synchrotron-Röntgenbeugung ein. Diese Methode nutzt extrem helle Röntgenstrahlen, um die Anordnung in kristallinen Materialien sichtbar zu machen.",
+        "Die Ergebnisse zeigten, dass $\\gamma$-N$_2$ eine monokline Kristallstruktur besitzt. Das bedeutet, dass die grundlegende geometrische Einheit des Kristalls drei Achsen unterschiedlicher Länge und einen Winkel hat, der nicht 90 Grad beträgt. Zudem fanden die Forscher heraus, dass jede kleinste sich wiederholende Einheit (die sogenannte Elementarzelle) zwei Stickstoffmoleküle enthält."
+      ]
+    },
+    {
+      "heading": "Mehr als nur eine Struktur",
+      "paragraphs": [
+        "Die Forschung zeigte auch eine enge strukturelle Verbindung zwischen Gamma-Stickstoff und einer anderen Phase, Theta-Stickstoff ($\\theta$-N$_2$). Diese Ähnlichkeit erklärt, warum beide Phasen fast identische Signale in der Raman-Spektroskopie zeigen – diese Signale sind wie molekulare Fingerabdrücke.",
+        "Die Erkenntnisse erweitern unser Verständnis davon, wie Materie unter extremen Bedingungen reagiert. Indem dieses jahrzehntelange Strukturpuzzle gelöst wurde, bekommen wir ein klareres Bild von Gamma-Stickstoff und seinen Beziehungen zu anderen Phasen. Dies hilft der Physik, die fundamentalen Regeln des Materialverhaltens besser zu verstehen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie wichtig Grundlagenforschung ist. Selbst scheinbar einfache Stoffe wie Stickstoff können unter extremen Bedingungen völlig neue Eigenschaften zeigen. Das Verständnis dieser Materiezustände ist entscheidend für die Entwicklung neuer Materialien und Technologien.",
+  "glossary": [
+    {
+      "term": "Kristallstruktur",
+      "definition": "Die geordnete Anordnung von Atomen oder Molekülen in einem festen Stoff."
+    },
+    {
+      "term": "Synchrotron-Röntgenbeugung",
+      "definition": "Eine Technik, die sehr helle Röntgenstrahlen nutzt, um die innere, atomare Struktur von Materialien zu untersuchen."
+    },
+    {
+      "term": "Monoklin",
+      "definition": "Eine spezifische Form der Kristallstruktur, bei der die Basisachsen nicht alle gleich lang sind und die Winkel nicht alle 90 Grad betragen."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die grundlegende Einheit, die die Forscher in der Elementarzelle von $\\gamma$-N$_2$ fanden?",
+    "options": [
+      "Drei verschiedene Stickstoffphasen",
+      "Zwei Stickstoffmoleküle",
+      "Ein einzelnes Stickstoffatom"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Forscher stellten fest, dass jede kleinste sich wiederholende strukturelle Einheit (Elementarzelle) zwei Stickstoffmoleküle enthält."
+  },
+  "discussion": [
+    "Wie könnte das Verständnis der Materie unter extremen Bedingungen (wie bei hohem Druck) zukünftige Technologien wie Batterien oder Hochleistungsmaterialien beeinflussen?",
+    "Welche Rolle spielen theoretische Berechnungen (wie die Dichtefunktionaltheorie) im Vergleich zu physischen Experimenten, wenn es darum geht, Naturgesetze zu entschlüsseln?"
+  ],
+  "publishedAt": "2026-12-04T03:28:14.611Z",
+  "sources": [
+    {
+      "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/das-geheimnis-des-stickstoffs-forschende-loesen-ein-50-jahre.jpg",
+    "width": 960,
+    "height": 455,
+    "alt": "Molekülmodell von Ammoniumnitrit, das die Struktur des Stickstoffs zeigt.",
+    "credit": {
+      "title": "Ammonium Nitrite 3D.JPG",
+      "author": "Smolamj",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ammonium_Nitrite_3D.JPG"
+    }
+  }
+}

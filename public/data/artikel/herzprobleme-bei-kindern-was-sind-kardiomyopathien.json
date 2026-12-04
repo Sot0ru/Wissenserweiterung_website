@@ -1,0 +1,87 @@
+{
+  "id": "herzprobleme-bei-kindern-was-sind-kardiomyopathien",
+  "category": "medizin",
+  "title": "Herzprobleme bei Kindern: Was sind Kardiomyopathien?",
+  "teaser": "Kardiomyopathien sind Herzmuskelerkrankungen, die selten, aber bei jungen Menschen gefährlich auftreten können. Wir erklären dir, was das genau bedeutet.",
+  "tags": [
+    "Herzgesundheit",
+    "Kindergesundheit",
+    "Kardiologie",
+    "Erkrankungen"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Kardiomyopathien sind Erkrankungen des Herzmuskels. Sie treten bei Kindern und Jugendlichen selten auf, aber Säuglinge sind besonders häufig betroffen.",
+    "Die häufigste Form im Kindesalter ist die dilatative Kardiomyopathie (DCM), die zu Herzinsuffizienz führen kann.",
+    "Ärzte nutzen neue Ansätze, die ursprünglich bei Erwachsenen angewendet wurden, um diese Erkrankungen besser zu behandeln."
+  ],
+  "sections": [
+    {
+      "heading": "Was genau ist eine Kardiomyopathie?",
+      "paragraphs": [
+        "Stell dir dein Herz wie eine Pumpe vor. Die Muskeln dieses Organs sorgen dafür, dass Blut durch deinen Körper gepumpt wird. Eine Kardiomyopathie ist eine Erkrankung dieses Herzmuskels. Vereinfacht gesagt, ist es eine Krankheit des Herzmuskels selbst.",
+        "Diese Erkrankungen können das Herz schwächen und seine Pumpleistung beeinträchtigen. Die Kardiomyopathien treten bei Kindern und Jugendlichen relativ selten auf, mit etwa 1,1 Fällen pro 100.000 Personen und Jahr. Allerdings ist Vorsicht geboten: Säuglinge sind hier deutlich häufiger betroffen, nämlich achtmal häufiger als die allgemeine Zahl.",
+        "Die häufigste Form bei Kindern und Jugendlichen ist die dilatative Kardiomyopathie, kurz DCM. Diese Form macht schätzungsweise rund 50 % aller Kardiomyopathien im Kindesalter aus. Wenn das Herz durch diese Erkrankung geschwächt wird, kann es zu Herzinsuffizienz kommen. Das bedeutet, das Herz kann nicht mehr genug Blut pumpen, um den Körper zu versorgen."
+      ]
+    },
+    {
+      "heading": "Neue Wege für die Behandlung im Kindesalter",
+      "paragraphs": [
+        "Die Diagnose und Behandlung von Herzproblemen bei jungen Menschen ist komplex. Ärzte müssen Symptome erkennen, die sich je nach Alter unterschiedlich zeigen. Für die Behandlung gibt es neue Entwicklungen. Forscher und Kliniken setzen nun Ansätze ein, die ursprünglich bei erwachsenen Patienten erfolgreich waren, aber nun auch für Kinder und Jugendliche zugänglich gemacht werden.",
+        "Diese Fortschritte sind wichtig, da eine Herzinsuffizienz bei jungen Menschen schwerwiegende Folgen haben kann. In manchen Fällen ist sogar eine Herztransplantation notwendig, was die Notwendigkeit effektiver Therapien unterstreicht. Die Medizin arbeitet ständig daran, die Behandlungsmethoden für diese speziellen Altersgruppen zu verbessern."
+      ]
+    }
+  ],
+  "whyItMatters": "Herzgesundheit ist ein zentrales Thema, das alle Menschen betrifft. Wenn du weißt, was eine Kardiomyopathie ist, verstehst du besser, warum Ärzte bestimmte Diagnosen stellen und welche Behandlungen notwendig sind. Das Wissen hilft dir, dich informiert zu fühlen, wenn es um die Gesundheit von dir oder deinen Liebsten geht.",
+  "glossary": [
+    {
+      "term": "Kardiomyopathie",
+      "definition": "Eine Erkrankung des Herzmuskels, die dessen Funktion beeinträchtigt."
+    },
+    {
+      "term": "Dilatative Kardiomyopathie (DCM)",
+      "definition": "Die häufigste Form einer Kardiomyopathie im Kindesalter, bei der sich die Herzkammer ausdehnt und schwächt."
+    },
+    {
+      "term": "Herzinsuffizienz",
+      "definition": "Ein Zustand, bei dem das Herz nicht mehr ausreichend Blut pumpen kann, um den Körper zu versorgen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Form der Kardiomyopathie ist im Kindesalter die häufigste?",
+    "options": [
+      "Herztransplantation",
+      "Herzinsuffizienz",
+      "Dilatative Kardiomyopathie (DCM)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die dilatative Kardiomyopathie (DCM) macht etwa 50 % aller Kardiomyopathien im Kindesalter aus."
+  },
+  "discussion": [
+    "Welche Rolle spielt die frühe Diagnose bei Herzproblemen bei Kindern? Wie wichtig ist es, dass Ärzte verschiedene Altersgruppen berücksichtigen?",
+    "Wie kann die medizinische Forschung dazu beitragen, dass Behandlungen, die ursprünglich für Erwachsene entwickelt wurden, auch für Kinder sicher und wirksam werden?"
+  ],
+  "publishedAt": "2026-12-04T03:13:39.402Z",
+  "sources": [
+    {
+      "title": "„Bei Kardiomyopathien im Kindesalter gibt es neue Ansätze, die bisher bei Erwachsenen im Einsatz waren“",
+      "url": "https://www.aerzteblatt.de/news/bei-kardiomyopathien-im-kindesalter-gibt-es-neue-ansatze-die-bisher-bei-erwachsenen-im-einsatz-waren-a7b9e6d8-33de-483b-a303-44f9d30152f6",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/herzprobleme-bei-kindern-was-sind-kardiomyopathien.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Sonografin untersucht ein Kindesherz mittels Echokardiographie.",
+    "credit": {
+      "title": "Sonographer doing pediatric echocardiography.JPG",
+      "author": "unbekannt",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonographer_doing_pediatric_echocardiography.JPG"
+    }
+  }
+}

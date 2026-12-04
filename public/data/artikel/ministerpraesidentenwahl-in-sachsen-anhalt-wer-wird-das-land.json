@@ -1,0 +1,89 @@
+{
+  "id": "ministerpraesidentenwahl-in-sachsen-anhalt-wer-wird-das-land",
+  "category": "politik",
+  "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: Wer wird das Land leiten?",
+  "teaser": "Die politische Zukunft von Sachsen-Anhalt steht an. SPD und Grüne haben sich auf eine Kandidatin geeinigt, die nun gegen andere Kräfte antritt.",
+  "tags": [
+    "Bundespolitik",
+    "Landespolitik",
+    "Wahl",
+    "Parteien",
+    "Regierung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "In Sachsen-Anhalt steht die Wahl des Ministerpräsidenten an, bei der die AfD-Kandidat Ulrich Siegmund antritt.",
+    "SPD und Grüne unterstützen die Kandidatin Petra Grimm-Benne, die derzeit Ministerin für Arbeit, Soziales, Gesundheit und Gleichstellung ist.",
+    "Ein Streit um das Wahlverfahren eskaliert, da die Grünen eine Möglichkeit zur Ablehnung auf dem Stimmzettel fordern und Klage ankündigen."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Rennen um die Führung in Sachsen-Anhalt",
+      "paragraphs": [
+        "Die politische Zukunft des Bundeslandes Sachsen-Anhalt wird in Kürze entschieden. Es geht um die Wahl des Ministerpräsidenten. Die Parteien sind dabei in unterschiedlichen Positionen.",
+        "Die AfD hat mit Ulrich Siegmund einen Kandidaten für das Amt aufgestellt. Andere Parteien wollen diesen Kandidaten verhindern. Hier haben SPD und Grüne eine gemeinsame Linie gefunden: Sie unterstützen die SPD-Politikerin Petra Grimm-Benne.",
+        "Grimm-Benne ist aktuell Ministerin für Arbeit, Soziales, Gesundheit und Gleichstellung in Sachsen-Anhalt. Wichtig ist zu wissen, dass der Regierungschef in Sachsen-Anhalt nicht zwangsläufig ein gewähltes Mitglied des Landtags sein muss."
+      ]
+    },
+    {
+      "heading": "Die Machtbalance und die Wahlverfahrens-Debatte",
+      "paragraphs": [
+        "Die politische Landschaft ist aktuell sehr angespannt. Die AfD-Kandidat Siegmund benötigt zusätzliche Stimmen, um die absolute Mehrheit zu erreichen. Die AfD hat 39 Sitze, während CDU, SPD, Linke und Grüne zusammen ebenfalls 39 Mandate haben.",
+        "Ein weiterer großer Streit dreht sich um das Wahlverfahren selbst. Die Grünen kritisieren den aktuellen Stimmzettel. Sie fordern, dass auch eine „Nein-Stimme“ möglich sein muss. Ohne diese Option könnten theoretisch Kandidaten gewählt werden, die nur sehr wenige Stimmen erhalten.",
+        "Aufgrund dieser Meinungsverschiedenheit kündigte die Grünen-Fraktion an, Klage beim Landesverfassungsgericht einzureichen. Dies zeigt, wie wichtig ihnen die korrekte Ausgestaltung des demokratischen Prozesses ist."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Prozesse wie Ministerpräsidentenwahlen zeigen, wie unterschiedliche Interessen in einer Gesellschaft aufeinandertreffen. Es geht darum, wer Entscheidungen trifft und wie diese Entscheidungen getroffen werden dürfen.",
+  "glossary": [
+    {
+      "term": "Ministerpräsident",
+      "definition": "Der Regierungschef eines Bundeslandes in Deutschland. Er leitet die Landesregierung und ist für die politische Ausrichtung des Bundeslandes verantwortlich."
+    },
+    {
+      "term": "Landtagsmandat",
+      "definition": "Ein Sitz in einem Landtag. Der Landtag ist das Parlament eines Bundeslandes und wählt die Landesregierung."
+    },
+    {
+      "term": "Absolute Mehrheit",
+      "definition": "In einer Abstimmung bedeutet das, dass mehr als die Hälfte aller möglichen Stimmen erreicht werden müssen, um ein Ergebnis zu erzielen."
+    }
+  ],
+  "quiz": {
+    "question": "Wie viele Mandate haben CDU, SPD, Linke und Grüne zusammen in Sachsen-Anhalt?",
+    "options": [
+      "39,5",
+      "39",
+      "42"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut Quelle haben CDU, SPD, Linke und Grüne zusammen 39 Mandate."
+  },
+  "discussion": [
+    "Welche Rolle spielt es in einer Demokratie, dass Bürger nicht nur zustimmen, sondern auch aktiv ablehnen können (also eine Nein-Stimme geben)?",
+    "Wie beeinflussen die unterschiedlichen Fraktionsvorstellungen (z.B. überparteilich vs. parteiintern) den Verlauf einer wichtigen Wahl?"
+  ],
+  "publishedAt": "2026-12-04T04:07:36.250Z",
+  "sources": [
+    {
+      "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ministerpraesidentenwahl-in-sachsen-anhalt-wer-wird-das-land.jpg",
+    "width": 960,
+    "height": 1440,
+    "alt": "Wahlstelle bei der Landtagswahl in Sachsen-Anhalt, zeigt das Wahlverfahren.",
+    "credit": {
+      "title": "120260906 174201 Landtagswahl Sachsen-Anhalt.jpg",
+      "author": "Roy Zuo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:120260906_174201_Landtagswahl_Sachsen-Anhalt.jpg"
+    }
+  }
+}

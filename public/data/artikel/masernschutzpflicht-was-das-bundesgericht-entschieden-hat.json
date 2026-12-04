@@ -1,0 +1,87 @@
+{
+  "id": "masernschutzpflicht-was-das-bundesgericht-entschieden-hat",
+  "category": "medizin",
+  "title": "Masernschutzpflicht: Was das Bundesgericht entschieden hat",
+  "teaser": "Die Pflicht zum Nachweis einer Masernimpfung für Schulkinder ist rechtlich bestätigt. Aber was passiert, wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann?",
+  "tags": [
+    "Gesundheit",
+    "Impfen",
+    "Gesetze",
+    "Krankheit"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Das Bundesverwaltungsgericht hat bestätigt, dass die Masernschutzpflicht für Schulkinder rechtens ist und mit Grundrechten vereinbar ist.",
+    "Eltern müssen einen Nachweis über ausreichenden Masernschutz oder eine medizinisch begründete Ausnahme vorlegen.",
+    "Bei medizinischen Ausnahmen muss das Attest spezifisch erklären, warum das Kind ein höheres Risiko bei einer Impfreaktion hat."
+  ],
+  "sections": [
+    {
+      "heading": "Die Pflicht: Was bedeutet Masernschutz?",
+      "paragraphs": [
+        "Seit 2020 gibt es in Deutschland eine gesetzliche Vorgabe: Schulkinder müssen einen ausreichenden Schutz gegen Masern nachweisen. Das ist keine Empfehlung, sondern eine Pflicht, die die Erziehungsberechtigten gegenüber der Schule und dem Gesundheitsamt erfüllen müssen.",
+        "Das Infektionsschutzgesetz regelt dies. Es geht darum, die Gemeinschaft vor einer potenziell gefährlichen Krankheit zu schützen. Masern sind hoch ansteckend und können ernsthafte Komplikationen verursachen."
+      ]
+    },
+    {
+      "heading": "Gerichtsurteil: Die Regeln für Ausnahmen",
+      "paragraphs": [
+        "Kürzlich bestätigte das Bundesverwaltungsgericht Leipzig die Rechtmäßigkeit dieser Pflicht. Das Gericht stellte klar, dass die Pflicht zum Nachweis des Schutzes mit den Grundrechten vereinbar ist.",
+        "Es gibt jedoch Ausnahmen. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen die Eltern dies belegen. Hier gab es in einem Fall aus Bayern Streit: Das Gesundheitsamt erkannte die vorgelegten ärztlichen Atteste zunächst nicht an.",
+        "Das Gericht präzisierte dann die Anforderungen für diese Ausnahmen. Ein Attest reicht nicht mehr aus, das nur feststellt, dass eine Impfung nicht möglich ist. Es muss den Grund angeben, warum das Kind bei einer Masernimpfung ein höheres Risiko hat als die übliche Impfreaktion."
+      ]
+    }
+  ],
+  "whyItMatters": "Impfpflichten sind oft ein großes Thema in der Gesellschaft. Dieses Urteil zeigt, wie das Gesetz genau funktioniert und welche Hürden es für Eltern gibt, wenn sie medizinische Gründe geltend machen müssen.",
+  "glossary": [
+    {
+      "term": "Masernschutzpflicht",
+      "definition": "Die gesetzliche Verpflichtung, einen ausreichenden Schutz gegen Masern nachzuweisen."
+    },
+    {
+      "term": "Infektionsschutzgesetz",
+      "definition": "Ein Gesetz, das Maßnahmen zum Schutz der Bevölkerung vor übertragbaren Krankheiten festlegt."
+    },
+    {
+      "term": "Attest",
+      "definition": "Ein offizielles ärztliches Dokument, das eine bestimmte gesundheitliche Situation oder eine medizinische Ausnahme bescheinigt."
+    }
+  ],
+  "quiz": {
+    "question": "Was muss ein ärztliches Attest bei einer medizinischen Ausnahme von der Impfpflicht für Masern angeben?",
+    "options": [
+      "Dass das Kind bereits eine natürliche Immunität besitzt.",
+      "Dass die Impfung generell nicht möglich ist.",
+      "Den Grund, warum das Kind bei einer Impfreaktion ein höheres Risiko hat."
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut dem Gerichtsurteil muss das Attest den Grund angeben, warum das Kind bei einer Masernimpfung ein höheres Risiko hat als die übliche Impfreaktion."
+  },
+  "discussion": [
+    "Wie lässt sich in einer Gesellschaft ein Gleichgewicht zwischen dem individuellen Recht auf körperliche Selbstbestimmung und dem Schutz der öffentlichen Gesundheit finden?",
+    "Welche Rolle sollte das Gesundheitsamt bei der Anerkennung medizinischer Ausnahmen spielen, wenn es unterschiedliche Anforderungen an Atteste gibt?"
+  ],
+  "publishedAt": "2026-12-04T03:34:35.095Z",
+  "sources": [
+    {
+      "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
+      "url": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/masernschutzpflicht-was-das-bundesgericht-entschieden-hat.jpg",
+    "width": 960,
+    "height": 682,
+    "alt": "Internationales Impfzertifikat, das den Nachweis der Masernimpfung (MMR) zeigt.",
+    "credit": {
+      "title": "International Certificate of Vaccination or Prophylaxis (Netherlands) - proof of vaccination against DTP and MMR.jpg",
+      "author": "Nederlandse Leeuw",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:International_Certificate_of_Vaccination_or_Prophylaxis_(Netherlands)_-_proof_of_vaccination_against_DTP_and_MMR.jpg"
+    }
+  }
+}
