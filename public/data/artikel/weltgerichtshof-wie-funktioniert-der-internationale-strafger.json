@@ -1,0 +1,92 @@
+{
+  "id": "weltgerichtshof-wie-funktioniert-der-internationale-strafger",
+  "category": "politik",
+  "title": "Weltgerichtshof: Wie funktioniert der Internationale Strafgerichtshof?",
+  "teaser": "Was macht der Internationale Strafgerichtshof (IStGH) eigentlich? Er ist ein Gericht, das schwere Völkerrechtsverbrechen ahndet – aber nicht jedes Land erkennt ihn an.",
+  "tags": [
+    "Völkerrecht",
+    "Justiz",
+    "Internationale Politik",
+    "Recht"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Internationale Strafgerichtshof (IStGH) soll schwere Verstöße gegen das Völkerrecht ahnden, wie Kriegsverbrechen oder Verbrechen gegen die Menschlichkeit.",
+    "Er wird jedoch nicht von allen Ländern anerkannt, darunter die USA, China und Russland.",
+    "Diese fehlende universelle Anerkennung erschwert seine weltweite Durchsetzung und führt zu politischen Spannungen."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist der Internationale Strafgerichtshof (IStGH)?",
+      "paragraphs": [
+        "Stell dir ein Gericht vor, das nicht nur für einzelne Länder zuständig ist, sondern für die ganze Welt. Genau das ist der Internationale Strafgerichtshof (IStGH). Seine Aufgabe ist es, die schwersten Verbrechen zu ahnden, die gegen das Völkerrecht verstoßen. Dazu gehören unter anderem Kriegsverbrechen, Verbrechen gegen die Menschlichkeit und Völkermord.",
+        "Der IStGH soll sicherstellen, dass es für solche Gräueltaten keine Straflosigkeit gibt. Er kommt ins Spiel, wenn nationale Gerichte eines Landes nicht willens oder nicht fähig sind, die Taten zu untersuchen und zu verfolgen. Das nennt man das Prinzip der Komplementarität."
+      ]
+    },
+    {
+      "heading": "Das Problem der weltweiten Akzeptanz",
+      "paragraphs": [
+        "Obwohl der IStGH eine wichtige Idee der internationalen Gerechtigkeit darstellt, ist seine Wirkung begrenzt. Er wird nicht von allen Ländern anerkannt. Einige große Staaten, wie die USA, China und Russland, sind beispielsweise keine Vertragsparteien des Gerichts.",
+        "Diese fehlende universelle Anerkennung ist ein großes Problem. Wenn mächtige Staaten das Gericht nicht anerkennen, kann es schwer sein, sie zur Rechenschaft zu ziehen. Hinzu kommt, dass einige dieser Staaten Sanktionen gegen IStGH-Richter verhängt haben, was die politische Spannung weiter erhöht."
+      ]
+    },
+    {
+      "heading": "Grenzen des Völkerrechts",
+      "paragraphs": [
+        "Die Frage ist daher, was der IStGH erreichen kann, wenn die wichtigsten globalen Akteure nicht an Bord sind. Die Durchsetzung internationaler Rechtsnormen ist oft ein komplexes Feld, das stark von der politischen Unterstützung der Mitgliedsstaaten abhängt. Die Debatte dreht sich darum, wie ein Gericht, das auf dem Konsens internationaler Staaten basiert, seine Autorität gegenüber Staaten ausüben kann, die diese Autorität ablehnen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es zeigt, wie internationale Gesetze funktionieren – und wo sie an ihre Grenzen stoßen. Es geht darum, wie Gerechtigkeit in einer Welt mit unterschiedlichen politischen Systemen möglich ist.",
+  "glossary": [
+    {
+      "term": "Völkerrecht",
+      "definition": "Ein Regelwerk, das die Beziehungen zwischen Staaten und internationalen Organisationen regelt."
+    },
+    {
+      "term": "IStGH",
+      "definition": "Internationaler Strafgerichtshof: Ein Gericht, das die schwersten Verbrechen gegen das Völkerrecht ahndet."
+    },
+    {
+      "term": "Komplementarität",
+      "definition": "Das Prinzip, dass der IStGH nur eingreift, wenn nationale Gerichte eines Landes nicht in der Lage oder nicht willens sind, die Verbrechen zu verfolgen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche der folgenden Staaten wird laut der Quelle nicht von der Anerkennung des IStGH erwähnt?",
+    "options": [
+      "Deutschland",
+      "Frankreich",
+      "China"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Quelle nennt Russland, China und die USA als Staaten, die den IStGH nicht anerkennen."
+  },
+  "discussion": [
+    "Wie kann ein internationales Gericht seine Autorität stärken, wenn einige mächtige Staaten die Gesetze nicht anerkennen?",
+    "Welche Rolle spielen nationale Gerichte im Vergleich zu internationalen Gerichten bei der Verfolgung schwerer Verbrechen?"
+  ],
+  "publishedAt": "2026-12-05T11:28:31.815Z",
+  "sources": [
+    {
+      "title": "Strafgerichtshof: Ein Weltgericht mit weltweiter Wirkung?",
+      "url": "https://www.deutschlandfunk.de/internationaler-strafgerichtshof-icc-istgh-sanktionen-usa-voelkerrecht-100.html",
+      "publisher": "Deutschlandfunk"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/weltgerichtshof-wie-funktioniert-der-internationale-strafger.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Das Gebäude des Internationalen Strafgerichtshofs in Den Haag, Niederlande.",
+    "credit": {
+      "title": "The Hague International Criminal Court building seen from Maurits Kiekpad.jpg",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg"
+    }
+  }
+}
