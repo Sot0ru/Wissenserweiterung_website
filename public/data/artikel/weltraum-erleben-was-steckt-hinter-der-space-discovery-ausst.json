@@ -1,0 +1,81 @@
+{
+  "id": "weltraum-erleben-was-steckt-hinter-der-space-discovery-ausst",
+  "category": "wissenschaft",
+  "title": "Weltraum erleben: Was steckt hinter der „Space Discovery“ Ausstellung?",
+  "teaser": "Eine neue Erlebniswelt in Berlin nimmt Besucher mit auf eine Reise durch das Sonnensystem und die ISS. Aber was genau ist das und was kann man erwarten?",
+  "tags": [
+    "Weltraum",
+    "Erlebnis",
+    "Technik",
+    "Sonnensystem"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die „Space Discovery“ ist keine klassische Ausstellung, sondern eine multimediale Erlebniswelt in Berlin, die Besucher durch verschiedene Räume führt.",
+    "Sie thematisiert Raumfahrtgeschichte, das Leben auf der Internationalen Raumstation (ISS) und Reisen zu Planeten unseres Sonnensystems.",
+    "Die Ausstellung wird von der Astronautin Rabea Rogge begleitet und verbindet Wissenschaft mit Unterhaltung."
+  ],
+  "sections": [
+    {
+      "heading": "Mehr als nur eine Ausstellung",
+      "paragraphs": [
+        "Wenn du von Raumfahrt denkst, stellst du dir vielleicht eine Sammlung alter Raketen oder Modelle vor. Die neue „Space Discovery“ in der Arena Berlin ist aber mehr als das. Es handelt sich um eine „mediale Erlebniswelt“. Das bedeutet: Du wirst nicht durch statische Vitrinen geführt, sondern tauchst in eine Umgebung ein, die dich aktiv mitnimmt.",
+        "Die Besucher werden von Raum zu Raum geleitet. Dort erleben sie mithilfe von großen, immersiven Projektionen Welten aus dem Weltall. Das reicht von der Geschichte der Raumfahrt über das Leben an Bord der Internationalen Raumstation (ISS) bis hin zu fernen Planeten unseres Sonnensystems."
+      ]
+    },
+    {
+      "heading": "Von der ISS zu den Planeten",
+      "paragraphs": [
+        "Die Ausstellung macht komplexe Themen verständlich und emotional erfahrbar. Ein Teil des Erlebnisses simuliert das Leben auf der ISS. Für jüngere Besucher gibt es sogar einen Parkkurs mit Missionslogbuch, der speziell für Kinder konzipiert ist.",
+        "Die Reise nimmt dich buchstäblich über die Grenzen unseres Planeten hinaus. Neben der Darstellung der ISS werden auch die Planeten unseres Sonnensystems beleuchtet. Die Veranstaltung verbindet dabei faszinierende Raumfahrtgeschichte mit interaktiven Entdeckungsangeboten."
+      ]
+    },
+    {
+      "heading": "Wer steckt hinter dieser Mission?",
+      "paragraphs": [
+        "Ein besonderes Highlight ist die Begleitung durch Astronautin Rabea Rogge. Sie ist nicht nur Botschafterin der Ausstellung, sondern bespricht auch den Audio-Guide, der dich auf deiner „Mission ins Universum“ begleitet. Dies verleiht dem Erlebnis einen direkten Bezug zur echten Raumfahrt.",
+        "Obwohl die Veranstaltung stark auf Unterhaltung setzt, basiert sie auf der Raumfahrtgeschichte. Sie nutzt bildgewaltige Installationen, um Wissen über das Sonnensystem und die Technik dahinter zugänglich zu machen."
+      ]
+    }
+  ],
+  "whyItMatters": "Themen wie Raumfahrt und die Erforschung des Sonnensystems sind zentral für unser Verständnis des Universums. Solche Erlebnisse zeigen, wie Wissenschaft und Technologie unser Wissen erweitern und wie wichtig diese Entdeckungen für die Menschheit sind.",
+  "glossary": [
+    {
+      "term": "ISS",
+      "definition": "Die Internationale Raumstation ist ein großes, von mehreren Ländern gemeinsam betriebenes Forschungslabor im Orbit der Erde."
+    },
+    {
+      "term": "Immersiv",
+      "definition": "Bezieht sich auf ein Erlebnis, das dich vollständig in eine Umgebung eintauchen lässt, sodass du dich als Teil davon fühlst."
+    },
+    {
+      "term": "Sonnensystem",
+      "definition": "Das System, das unsere Erde, die Sonne und alle Planeten, Monde und Asteroiden umfasst, die von der Sonne angezogen werden."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Hauptform der „Space Discovery“ in Berlin?",
+    "options": [
+      "Eine mediale Erlebniswelt mit Großprojektionen",
+      "Ein reines astronomisches Observatorium",
+      "Eine klassische Sammlung historischer Raumfahrzeuge"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Quelle beschreibt es als „Mediale Erlebniswelt“ und betont, dass der Begriff „Ausstellung“ nicht ganz passt."
+  },
+  "discussion": [
+    "Wie kann eine Ausstellung wie „Space Discovery“ das Interesse junger Menschen an komplexen wissenschaftlichen Themen wie Astrophysik wecken?",
+    "Welche Rolle spielt die Vermischung von Wissenschaft und Unterhaltung bei der Vermittlung von Wissen in der modernen Gesellschaft?"
+  ],
+  "publishedAt": "2026-12-06T10:50:38.536Z",
+  "sources": [
+    {
+      "title": "SPACE DISCOVERY – Eine Immersive Reise ins Weltall",
+      "url": "https://www.raumfahrer.net/space-discovery_arena_berlin_2026/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

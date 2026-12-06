@@ -1,0 +1,80 @@
+{
+  "id": "neue-regeln-fuer-die-krebsbehandlung-wie-wird-die-qualitaet-",
+  "category": "medizin",
+  "title": "Neue Regeln für die Krebsbehandlung: Wie wird die Qualität von Prostatakarzinom-Therapien geprüft?",
+  "teaser": "Es gibt ein neues Verfahren, das die Behandlung von Prostatakrebs in Deutschland besser kontrollieren soll. Aber was bedeutet das für Patienten und Ärzte?",
+  "tags": [
+    "Krebs",
+    "Gesundheit",
+    "Patientensicherheit"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Ab Anfang 2027 startet ein neues Qualitätssicherungsverfahren (QS Prostata-Ca) für die Versorgung von Patienten mit Prostatakarzinom in Deutschland.",
+    "Dieses Verfahren nutzt Daten aus Krebsregistern und Krankenkassen, um die Behandlungsqualität zu fördern, ohne dass Ärzte einen großen zusätzlichen Dokumentationsaufwand haben.",
+    "Das Ziel ist es, die Behandlungsqualität transparent darzustellen und die Versorgung zu verbessern."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist das neue Qualitätssicherungsverfahren?",
+      "paragraphs": [
+        "In Deutschland wird die Qualität der medizinischen Versorgung ständig überprüft. Wenn es um Prostatakarzinom geht, startet ab dem 1. Januar 2027 ein neues Verfahren namens QS Prostata-Ca. Dieses Verfahren betrifft sowohl Behandlungen in der ambulanten Praxis als auch in Krankenhäusern.",
+        "Die Kassenärztliche Bundesvereinigung (KBV) informiert darüber. Das Ziel ist klar: Die Behandlungsqualität soll gefördert und transparent gemacht werden. Dabei soll der Aufwand für Urologen und Strahlentherapeuten möglichst gering gehalten werden."
+      ]
+    },
+    {
+      "heading": "Wie funktioniert die Datenprüfung?",
+      "paragraphs": [
+        "Das Besondere an diesem Verfahren ist, wie es die Daten nutzt. Es werden Daten verwendet, die Ärzte bereits in klinischen Krebsregistern melden. Es ist keine zusätzliche, fallbezogene Dokumentation für die behandelnden Ärzte vorgesehen. Stattdessen werden auch Sozialdaten genutzt, die bei den Krankenkassen hinterlegt sind.",
+        "Die Krankenkassen liefern quartalsweise und die Krebsregister jährlich pseudonymisierte Daten an das Institut für Qualitätssicherung und Transparenz im Gesundheitswesen (IQTIG). Das IQTIG wertet diese Daten im Auftrag des Gemeinsamen Bundesausschusses (GBA) aus. Die Ergebnisse sollen Ärzten regelmäßig als Rückmeldeberichte zur Verfügung gestellt werden. Erste Auswertungen sind frühestens 2029 zu erwarten."
+      ]
+    },
+    {
+      "heading": "Welche Behandlungen sind betroffen?",
+      "paragraphs": [
+        "Das Verfahren umfasst gesetzlich versicherte Patienten ab 18 Jahren. Es berücksichtigt spezifische Behandlungen wie die transrektale Prostatastanzbiopsie, die radikale Prostatektomie (chirurgischer Tumorentfernung), die perkutane Strahlentherapie oder die aktive Überwachung.",
+        "Obwohl das System getestet wird, müssen Ärzte ihre Patienten über das Verfahren und die damit verbundene Datenverarbeitung informieren. Dafür stellt der GBA eine Informationsbroschüre bereit, die Praxen an ihre Patienten weitergeben können."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Erwachsene, die vielleicht bald selbst krank werden oder Angehörige betreuen, ist es wichtig zu wissen, wie medizinische Standards gesetzt werden. Dieses Verfahren zeigt, dass die Gesundheitsversorgung aktiv überprüft wird, um sicherzustellen, dass die Behandlung qualitativ hochwertig ist.",
+  "glossary": [
+    {
+      "term": "Prostatakarzinom",
+      "definition": "Eine Krebsart, die in der Prostata, einer Drüse beim Mann, entsteht."
+    },
+    {
+      "term": "Ambulant",
+      "definition": "Behandlungen, die ohne Krankenhausaufenthalt stattfinden, wie zum Beispiel in einer Arztpraxis."
+    },
+    {
+      "term": "Pseudonymisiert",
+      "definition": "Daten werden so bearbeitet, dass Rückschlüsse auf die einzelne Person nicht mehr möglich sind, auch wenn die Daten ausgewertet werden."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Organisation ist für die Auswertung der Daten im Rahmen des Qualitätssicherungsverfahrens zuständig?",
+    "options": [
+      "Die Kassenärztliche Bundesvereinigung (KBV)",
+      "Das Institut für Qualitätssicherung und Transparenz im Gesundheitswesen (IQTIG)",
+      "Der Gemeinsame Bundesausschuss (GBA)"
+    ],
+    "answerIndex": 1,
+    "explanation": "Das IQTIG führt die Daten zusammen und wertet sie im Auftrag des GBA aus."
+  },
+  "discussion": [
+    "Wie balanciert man den Wunsch nach hoher medizinischer Qualität mit dem Wunsch nach geringem bürokratischem Aufwand für Ärzte?",
+    "Welche Rolle sollte die Patienteninformation bei der Einführung neuer, datenbasierter Qualitätssicherungsverfahren spielen?"
+  ],
+  "publishedAt": "2026-12-06T10:28:40.808Z",
+  "sources": [
+    {
+      "title": "Neues Qualitätssicherungsverfahren zum Prostatakarzinom startet im Januar",
+      "url": "https://www.aerzteblatt.de/news/neues-qualitatssicherungsverfahren-zum-prostatakarzinom-startet-im-januar-41c67386-733a-46d2-9135-8341e28502ac",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
