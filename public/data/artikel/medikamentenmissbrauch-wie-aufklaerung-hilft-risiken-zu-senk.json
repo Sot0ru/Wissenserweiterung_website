@@ -1,0 +1,93 @@
+{
+  "id": "medikamentenmissbrauch-wie-aufklaerung-hilft-risiken-zu-senk",
+  "category": "medizin",
+  "title": "Medikamentenmissbrauch: Wie Aufklärung hilft, Risiken zu senken",
+  "teaser": "Ein bestimmtes Medikament wird manchmal missbraucht. Wie können Aufklärung und Regeln helfen, das zu verhindern?",
+  "tags": [
+    "Medikamente",
+    "Suchtprävention",
+    "Gesundheit",
+    "Risikoverhalten"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "In Australien zeigen Studien, dass die Verordnungen und Medienberichte über die Risiken von Pregabalin helfen, den Missbrauch dieses Medikaments zu reduzieren.",
+    "Pregabalin wurde ursprünglich gegen Krampfanfälle entwickelt, wird aber heute oft bei Schmerzen oder Angststörungen eingesetzt.",
+    "Die Kombination aus strengeren Regeln und öffentlicher Aufklärung scheint effektiv, um das Risiko des Missbrauchs zu senken."
+  ],
+  "sections": [
+    {
+      "heading": "Worum geht es bei Pregabalin?",
+      "paragraphs": [
+        "Pregabalin gehört zu einer Gruppe von Medikamenten, den sogenannten Gabapentinoiden. Ursprünglich wurden diese Mittel entwickelt, um Krampfanfälle zu behandeln. Heute werden sie jedoch häufiger für andere Beschwerden eingesetzt. Dazu gehören neuropathische Schmerzen (Schmerzen durch Nervenschäden), Fibromyalgie und generalisierte Angststörungen.",
+        "Da diese Medikamente in bestimmten Kreisen missbraucht werden können, gab es weltweit Bedenken hinsichtlich des Missbrauchs. Dies führte zu strengeren Kontrollen und Warnhinweisen."
+      ]
+    },
+    {
+      "heading": "Was hilft, den Missbrauch zu bremsen?",
+      "paragraphs": [
+        "Eine aktuelle Studie aus Australien beleuchtet, wie Maßnahmen gegen den Missbrauch von Pregabalin wirken. Die Ergebnisse zeigen, dass die Zahl der Verordnungen und der Anrufe beim Giftinformationszentrum zurückgehen.",
+        "Dabei wird ein Zusammenhang zwischen verschiedenen Faktoren festgestellt. Dazu gehören die Einführung strengerer Verordnungseinschränkungen sowie öffentliche Medienberichte, die über die Risiken des Medikaments informieren. Auch Warnhinweise in Fachinformationen spielen dabei eine Rolle."
+      ]
+    },
+    {
+      "heading": "Die Bedeutung von Aufklärung und Regeln",
+      "paragraphs": [
+        "Dieses Beispiel zeigt, wie eine Kombination aus regulatorischen Maßnahmen und öffentlicher Information wirken kann. Wenn Menschen über die potenziellen Gefahren eines Medikaments informiert werden und gleichzeitig strengere Regeln gelten, kann das das Risiko des Missbrauchs senken.",
+        "Es ist wichtig zu betonen, dass diese Beobachtung aus einer spezifischen Studie stammt und die Wirksamkeit dieser Maßnahmen in anderen Kontexten weiter untersucht werden muss. Dennoch unterstreicht sie die Wichtigkeit einer kombinierten Strategie aus Gesundheitsaufklärung und strenger Arzneimittelkontrolle."
+      ]
+    }
+  ],
+  "whyItMatters": "Medikamentenmissbrauch ist ein ernstes Thema, das viele junge Menschen betrifft. Dieses Beispiel zeigt, wie Prävention – also die Vermeidung von Problemen – durch Wissen und klare Regeln funktioniert. Es hilft zu verstehen, wie man sich selbst und andere vor gefährlichen Verhaltensweisen schützen kann.",
+  "glossary": [
+    {
+      "term": "Gabapentinoide",
+      "definition": "Eine Klasse von Medikamenten, die ursprünglich gegen Krampfanfälle eingesetzt wurden, aber heute auch für Schmerzen und Angststörungen verwendet werden."
+    },
+    {
+      "term": "Neuropathische Schmerzen",
+      "definition": "Schmerzen, die durch eine Schädigung der Nerven entstehen, nicht durch ein Problem im Muskel oder Knochen."
+    },
+    {
+      "term": "Giftinformationszentrum",
+      "definition": "Eine Einrichtung, die Menschen berät, wenn sie oder jemand anderes eine Überdosis oder eine Vergiftung erlitten hat."
+    }
+  ],
+  "quiz": {
+    "question": "Welche ursprüngliche Anwendung hatten die Medikamente Gabapentin und Pregabalin?",
+    "options": [
+      "Als Schmerzmittel bei Rückenschmerzen",
+      "Als Behandlung von Angststörungen",
+      "Als Arzneimittel gegen Krampfanfälle"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Gabapentinoide wurden ursprünglich als Arzneimittel gegen Krampfanfälle entwickelt."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Medienberichterstattung bei der Prävention von Missbrauchsfahrten bei Medikamenten?",
+    "Wie kann das Gesundheitssystem besser darin werden, Patienten über die tatsächlichen Risiken von verschreibungspflichtigen Medikamenten aufzuklären, ohne sie unnötig zu verängstigen?"
+  ],
+  "publishedAt": "2026-12-07T11:36:24.957Z",
+  "sources": [
+    {
+      "title": "Pregabalin: Weniger Missbrauch durch Medienberichte und Verschreibungsbeschränkungen",
+      "url": "https://www.aerzteblatt.de/news/pregabalin-weniger-missbrauch-durch-medienberichte-und-verschreibungsbeschrankungen-98e02d58-83cb-4614-bb55-babfe8b2c52a",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/medikamentenmissbrauch-wie-aufklaerung-hilft-risiken-zu-senk.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Regale in einer Apotheke, gefüllt mit verschiedenen Medikamenten und Pillendosen.",
+    "credit": {
+      "title": "Former pharmacy, shelves with medicines.jpg",
+      "author": "Zalasem1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_pharmacy,_shelves_with_medicines.jpg"
+    }
+  }
+}

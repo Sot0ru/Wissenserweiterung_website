@@ -1,0 +1,96 @@
+{
+  "id": "stempel-statt-punkte-wie-die-ddr-verkehrsdelikte-anders-erfa",
+  "category": "geschichte",
+  "title": "Stempel statt Punkte: Wie die DDR Verkehrsdelikte anders erfasste",
+  "teaser": "In der DDR gab es keine Flensburger Punkte. Stattdessen wurden Verkehrsverstöße mit Stempeln auf einem speziellen Schein vermerkt. So funktionierte die Kontrolle im Osten.",
+  "tags": [
+    "DDR",
+    "Verkehrsgeschichte",
+    "Gesellschaftsgeschichte",
+    "Ostdeutschland"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die DDR nutzte ein Stempelsystem, um Verkehrsverstöße zu registrieren, anstatt das heutige Punktesystem zu verwenden.",
+    "Ein Fahrverbot drohte, wenn man fünf Stempel auf dem sogenannten „Berechtigungsschein“ sammelte.",
+    "Die Einführung der Wiedervereinigung führte dazu, dass diese Stempelkarten als Makulatur entsorgt wurden und Bürger mit einem sauberen Konto starteten."
+  ],
+  "sections": [
+    {
+      "heading": "Die Stempelkarte als „Visitenkarte“ des Fahrers",
+      "paragraphs": [
+        "Stell dir vor, du hast einen Führerschein, aber anstatt nur deine Daten darauf zu haben, ist er mit Stempeln übersät. Genau so funktionierte die Verkehrskontrolle in der DDR. Das System, das 1949 konzipiert wurde, diente als Art „Visitenkarte“ des Kraftfahrers.",
+        "Im Gegensatz zur Bundesrepublik, die schon 1958 die Flensburger Verkehrssünderkartei einrichtete, nutzte die DDR ein eigenes System. Statt zentraler Punkte wurden Verstöße auf ein Kärtchen im Führerschein gestempelt. Dieses Papier wurde umgangssprachlich als „Stempelschein“ bezeichnet.",
+        "Diese Methode war für die Verkehrspolizei praktisch: Bei einer Kontrolle waren die Verstöße sofort ersichtlich. Die DDR-Behörden wollten mit diesem System auch eine Form der sozialen Kontrolle ausüben."
+      ]
+    },
+    {
+      "heading": "Von Stempeln zu Fahrverboten: Wie das System funktionierte",
+      "paragraphs": [
+        "Die Regeln waren komplex und änderten sich im Laufe der Zeit. Ursprünglich gab es verschiedene farbige Scheine, aber später wurde das System vereinfacht. Bei schwerwiegenden Vergehen konnten Volkspolizisten mehrere Stempel vergeben.",
+        "Wer fünf Stempel „erntete“, riskierte ein Fahrverbot. Ein wichtiger Unterschied zum heutigen System war, dass jeder neue Stempel die Gültigkeit der alten Einträge verlängerte. Das bedeutete, dass alte Vergehen nicht einfach abgelaufen waren, wenn man weiter unterwegs war.",
+        "Ein anderer Unterschied lag im Ermessensspielraum der Polizisten. Während in Westdeutschland die Punktevergabe für bestimmte Verstöße genau festgelegt war, hatten die Volkspolizisten in der DDR größere Entscheidungsspielräume. Historiker bemerken, dass dies oft zu Diskussionen über die richtige „erzieherische Wirkung“ führte."
+      ]
+    },
+    {
+      "heading": "Der Wechsel nach der Wiedervereinigung",
+      "paragraphs": [
+        "Die Verkehrsregeln in der DDR unterschieden sich auch stark von denen im Westen. Zum Beispiel waren die Tempolimits auf Landstraßen früher niedriger als im Westen. Zudem gab es in der DDR eine strikte Null-Promille-Grenze für Alkohol am Steuer.",
+        "Als die Wiedervereinigung kam, begann auf ostdeutschen Straßen zunächst ein Chaos. Die Autorität der Volkspolizei war schwach, und die neuen Westwagen-Besitzer nutzten die Freiheit, die sich durch die Übergangsfristen ergab.",
+        "Die Umstellung war jedoch nicht nahtlos: Die Stempelkarten der DDR wurden nicht in die Flensburger Punktesysteme übernommen. Die DDR-Bürger starteten ins neue System mit einem sauberen Konto. Die alten Stempelkarten wurden anschließend als Makulatur entsorgt."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt dir, wie tiefgreifend politische Systeme den Alltag beeinflussen können. Es ist spannend zu sehen, wie sich Regeln und Kontrollmechanismen in verschiedenen Gesellschaftssystemen unterscheiden.",
+  "glossary": [
+    {
+      "term": "Volkspolizei",
+      "definition": "Die Polizei der Deutschen Demokratischen Republik (DDR)."
+    },
+    {
+      "term": "Berechtigungsschein",
+      "definition": "Der umgangssprachliche Name für das Kärtchen, auf dem Verkehrsverstöße in der DDR gestempelt wurden."
+    },
+    {
+      "term": "Ermessensspielraum",
+      "definition": "Die Freiheit, bei der Anwendung von Regeln eine eigene Entscheidung treffen zu dürfen, anstatt sich strikt an Vorgaben zu halten."
+    }
+  ],
+  "quiz": {
+    "question": "Was geschah mit den Stempelkarten der DDR-Bürger nach der Wiedervereinigung?",
+    "options": [
+      "Sie wurden direkt in das westdeutsche Punktesystem übernommen.",
+      "Sie wurden als Makulatur entsorgt und die Bürger starteten mit einem sauberen Konto.",
+      "Sie wurden als Sammelobjekte für Museen aufbewahrt."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Stempelkarten wurden nicht in das westdeutsche System übernommen, sondern als Makulatur entsorgt."
+  },
+  "discussion": [
+    "Welche Rolle spielt staatliche Kontrolle in einem Verkehrsregelsystem? Ist ein System, das durch Stempel oder Punkte überwacht wird, fair?",
+    "Wie beeinflussen unterschiedliche gesellschaftliche Systeme (wie DDR und BRD) die Regeln und das tägliche Leben ihrer Bürger?"
+  ],
+  "publishedAt": "2026-12-07T12:00:07.036Z",
+  "sources": [
+    {
+      "title": "Verkehrssünder in der DDR: Stempelkarte statt Punkte in Flensburg",
+      "url": "https://www.mdr.de/geschichte/ddr/wirtschaft/verkehr/tempolimit-volkspolizei-punkte-flensburg-verkehrssuender,stempelkarte-100.html",
+      "publisher": "MDR Geschichte"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/stempel-statt-punkte-wie-die-ddr-verkehrsdelikte-anders-erfa.jpg",
+    "width": 960,
+    "height": 681,
+    "alt": "Stempelkarte als Zusatz zum Führerschein in der DDR zur Dokumentation von Verkehrsvergehen.",
+    "credit": {
+      "title": "Stempelkarte Führerschein DDR.jpg",
+      "author": "Mannimann65",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stempelkarte_F%C3%BChrerschein_DDR.jpg"
+    }
+  }
+}

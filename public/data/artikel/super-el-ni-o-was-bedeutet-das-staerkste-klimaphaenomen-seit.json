@@ -1,0 +1,94 @@
+{
+  "id": "super-el-ni-o-was-bedeutet-das-staerkste-klimaphaenomen-seit",
+  "category": "wissenschaft",
+  "title": "Super-El-Niño: Was bedeutet das stärkste Klimaphänomen seit 1950?",
+  "teaser": "Die Weltwetterorganisation meldet einen El Niño, der als der stärkste und längste seit Beginn der Aufzeichnungen gilt. Was kann dieser Super-El-Niño für unser Klima und unser Leben bedeuten?",
+  "tags": [
+    "Klima",
+    "Ozean",
+    "Wetter",
+    "Erdwärmung",
+    "Naturphänomene"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der aktuelle El Niño wird von der Weltwetterorganisation (WMO) als der stärkste und wohl längste seit 1950 eingestuft.",
+    "Dieses Phänomen führt zu einer Erwärmung der Wasseroberfläche im zentralen und östlichen Pazifik und wird bis Mai erwartet.",
+    "Die Folgen können weltweit extreme Hitze und veränderte Niederschläge mit sich bringen und verstärken den menschengemachten Klimawandel."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist El Niño überhaupt?",
+      "paragraphs": [
+        "El Niño ist ein natürliches Klimaphänomen, das große Auswirkungen auf das globale Wetter hat. Kurz gesagt: Es ist eine deutliche Erwärmung der Wasseroberfläche im zentralen und östlichen Pazifik nahe dem Äquator. Dieses Phänomen tritt üblicherweise alle zwei bis sieben Jahre auf und dauert meist neun bis zwölf Monate.",
+        "Wenn sich das Wasser im Pazifik erwärmt, verändert sich dadurch weltweit der Luftdruck und die Windmuster. Das ist der Grund, warum El Niño nicht nur ein lokales Wetterereignis ist, sondern ganze Regionen der Welt betrifft."
+      ]
+    },
+    {
+      "heading": "Der aktuelle Super-El-Niño",
+      "paragraphs": [
+        "Die WMO hat festgestellt, dass das aktuelle Ereignis ein „Super-El-Niño“ ist – sowohl in seiner Stärke als auch in seiner Länge. Die Experten gehen davon aus, dass dieses Phänomen noch bis Mai andauern wird. Die Temperaturen an der Wasseroberfläche im zentralen und östlichen Pazifik dürften im Januar im Schnitt 3,8 Grad Celsius über den normalen Werten liegen.",
+        "Generalsekretär António Guterres bezeichnet diesen Zustand als einen „planetaren Schnellkochtopf“, da die ohnehin schon überhitzte Welt durch das Phänomen noch mehr extreme Hitze und veränderte Regenfälle erleben wird. Die WMO warnt, dass die Auswirkungen auf die Temperaturen, Niederschläge und die Meeresökosysteme noch lange nach dem Höhepunkt spürbar sein werden."
+      ]
+    },
+    {
+      "heading": "Welche Folgen hat das für uns?",
+      "paragraphs": [
+        "Die Auswirkungen sind global und können sehr unterschiedlich ausfallen. Während einige Regionen mit heftigen Regenfällen und Überschwemmungen rechnen müssen – wie bereits in Peru und Ecuador zu beobachten war, wo Überschwemmungen zu Todesfällen führten – drohen andere Regionen Dürren. Die WMO mahnt, dass Staaten diese Entwicklung bei ihrer Planung berücksichtigen müssen, da bereits Schäden in Höhe von mehreren hundert Millionen Dollar entstehen.",
+        "Es ist wichtig zu wissen: El Niño verstärkt den menschengemachten Klimawandel. Die Berichte zeigen, dass die weltweite Durchschnittstemperatur bereits über dem vorindustriellen Niveau liegt. Ein Super-El-Niño trägt somit zu einer weiteren Erwärmung bei. Auch in Deutschland könnten Wetteränderungen auftreten, etwa vermehrt kältere Luftmassen gegen Ende des Winters, obwohl insgesamt ein milder Winter erwartet wird."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Phänomene zeigen dir, wie eng Natur und Klima miteinander verbunden sind. Als junge Person ist es wichtig zu verstehen, wie solche großen Prozesse unsere Lebensgrundlagen, von der Landwirtschaft bis zum Wetter, beeinflussen.",
+  "glossary": [
+    {
+      "term": "El Niño",
+      "definition": "Ein natürliches Klimaphänomen, bei dem sich die Wasseroberfläche im zentralen und östlichen Pazifik stark erwärmt."
+    },
+    {
+      "term": "WMO",
+      "definition": "Die Weltwetterorganisation (World Meteorological Organization), eine internationale Organisation, die sich mit Wetter und Klima beschäftigt."
+    },
+    {
+      "term": "Klimawandel",
+      "definition": "Die langfristige Veränderung von Wetter- und Klimamustern auf der Erde, die stark durch menschliche Aktivitäten beeinflusst wird."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Temperaturdifferenz wird im Januar im Schnitt an der Wasseroberfläche des Pazifiks erwartet?",
+    "options": [
+      "5,0 Grad Celsius",
+      "3,8 Grad Celsius",
+      "1,5 Grad Celsius"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut der WMO dürften die Temperaturen im Januar im Schnitt 3,8 Grad über den Normalwerten liegen."
+  },
+  "discussion": [
+    "Wie kann die globale Gemeinschaft besser auf extreme Wetterereignisse reagieren, wenn diese durch natürliche Phänomene wie El Niño verstärkt werden?",
+    "Welche Rolle spielt das Verständnis von Klimaphänomenen wie El Niño, um langfristig nachhaltige Entscheidungen in unserer Gesellschaft zu treffen?"
+  ],
+  "publishedAt": "2026-12-07T11:43:49.114Z",
+  "sources": [
+    {
+      "title": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
+      "url": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/super-el-ni-o-was-bedeutet-das-staerkste-klimaphaenomen-seit.jpg",
+    "width": 960,
+    "height": 474,
+    "alt": "Satellitenkarten zeigen Meeresspiegeländerungen im Pazifik während El-Niño-Ereignissen.",
+    "credit": {
+      "title": "Comparing Sea Level During El Niño Events (PIA26099).jpg",
+      "author": "NASA Jet Propulsion Laboratory / NASA/JPL-Caltech",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparing_Sea_Level_During_El_Ni%C3%B1o_Events_(PIA26099).jpg"
+    }
+  }
+}

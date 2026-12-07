@@ -1,0 +1,88 @@
+{
+  "id": "das-mysterium-von-mh370-warum-ist-das-verschwundene-flugzeug",
+  "category": "wissenschaft",
+  "title": "Das Mysterium von MH370: Warum ist das verschwundene Flugzeug so rätselhaft?",
+  "teaser": "Ein Flugzeug mit 239 Menschen an Bord verschwand 2014 vom Radar. Was ist passiert und wie wird heute noch gesucht?",
+  "tags": [
+    "Luftfahrt",
+    "Technik",
+    "Mysterium",
+    "Ozean",
+    "Unfall"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Flug MH370 verschwand im März 2014 mit 239 Menschen an Bord vom Radar im Indischen Ozean.",
+    "Trotz intensiver Suchaktionen wurden bisher nur wenige Wrackteile gefunden; der Hauptrumpf fehlt.",
+    "Experten führen eine neue, langwierige Suchaktion durch, um alle Möglichkeiten auszuschöpfen."
+  ],
+  "sections": [
+    {
+      "heading": "Der Tag, an dem MH370 verschwand",
+      "paragraphs": [
+        "Stell dir vor, du bist auf einem Flug, und plötzlich verschwindet das Flugzeug komplett von allen Radarschirmen. Genau das passierte am 8. März 2014 mit Flug MH370. Das Flugzeug der Malaysia Airlines flog von Kuala Lumpur nach Peking und hatte 239 Menschen an Bord.",
+        "Anstatt einfach nur zu landen, wich die Maschine aus unbekannten Gründen vom Kurs ab. Technische Signale zeigten später, dass dies geschah. Man vermutet, dass die Maschine nach stundenlangem Flug mit leerem Tank ins Meer gestürzt ist. Seitdem ist das Verschwinden eines der größten Rätsel der modernen Luftfahrtgeschichte."
+      ]
+    },
+    {
+      "heading": "Die Suche im Indischen Ozean",
+      "paragraphs": [
+        "Seit dem Unglück wird intensiv nach dem Wrack gesucht. Die Spezialfirma Ocean Infinity ist erneut involviert. Sie plant, über mehrere Monate hinweg im südlichen Indischen Ozean ein bestimmtes Gebiet zu durchkämmen, das als wahrscheinlichster Ort für die Maschine gilt.",
+        "Früher wurden bereits Suchaktionen durchgeführt, unter anderem mit autonomen Unterwasserfahrzeugen (AUVs). Diese Roboter untersuchen den Meeresboden in Gebieten mit hoher Wahrscheinlichkeit für Spuren der Boeing 777. Bisher wurden allerdings nur ein paar Dutzend Wrackteile an verschiedenen Küsten angeschwemmt.",
+        "Die Familien der Insassen warten seit mehr als zwölf Jahren auf Antworten. Die anhaltende Suche unterstreicht den Versuch, alle wissenschaftlich möglichen Szenarien zu prüfen, um Gewissheit zu schaffen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Rätsel zeigt, wie komplex moderne Technologie ist. Es geht um die Grenzen unserer Erkundungsmethoden unter extremen Bedingungen wie dem Tiefsee-Ozean. Es verdeutlicht, dass selbst bei hochentwickelter Technik noch große Ungewissheiten bestehen.",
+  "glossary": [
+    {
+      "term": "Radar",
+      "definition": "Ein Gerät, das mithilfe von elektromagnetischen Wellen die Entfernung und Richtung von Objekten erfasst."
+    },
+    {
+      "term": "AUV",
+      "definition": "Autonomes Unterwasserfahrzeug; ein Roboter, der ohne ständige Steuerung von Menschen im Wasser arbeitet und den Meeresboden abtastet."
+    },
+    {
+      "term": "Wrackteile",
+      "definition": "Fragmente oder Teile eines zerstörten Flugzeugs oder Schiffes."
+    }
+  ],
+  "quiz": {
+    "question": "Was war die Hauptursache für das Verschwinden von MH370, wie es später anhand technischer Signale rekonstruiert wurde?",
+    "options": [
+      "Das Flugzeug stürzte aufgrund eines technischen Defekts ab.",
+      "Es wurde von einem anderen Flugzeug abfangen.",
+      "Es wich aus unbekannten Gründen vom Kurs ab."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die technischen Signale zeigten, dass die Maschine aus unbekanntem Grund vom Kurs abgewichen ist."
+  },
+  "discussion": [
+    "Welche Rolle spielen in solchen großen wissenschaftlichen Rätseln die Fortschritte in der Tiefseetechnologie? Welche neuen Methoden könnten helfen, Wracke zu finden?",
+    "Wie beeinflusst die Ungewissheit über ein solches Ereignis die psychische Verfassung der Hinterbliebenen über einen so langen Zeitraum?"
+  ],
+  "publishedAt": "2026-12-07T11:53:15.599Z",
+  "sources": [
+    {
+      "title": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
+      "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/das-mysterium-von-mh370-warum-ist-das-verschwundene-flugzeug.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "US Navy-Mitarbeiter befestigt ein Tiefsee-Kabel am Frachtterminal eines Flughafens.",
+    "credit": {
+      "title": "US Navy 090608-N-3404S-046 Mike King of DNL Cargo ties down a deep-sea cable June 8, 2009, at the Dulles International Airport cargo terminal for transportation to Brazil.jpg",
+      "author": "U.S. Navy photo by Oscar Sosa",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_090608-N-3404S-046_Mike_King_of_DNL_Cargo_ties_down_a_deep-sea_cable_June_8,_2009,_at_the_Dulles_International_Airport_cargo_terminal_for_transportation_to_Brazil.jpg"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "abfallprodukte-als-proteinquelle-was-marigold-blueten-fuer-d",
+  "category": "wissenschaft",
+  "title": "Abfallprodukte als Proteinquelle: Was Marigold-Blüten für die Ernährung leisten",
+  "teaser": "Man wirft sie oft weg, aber diese Blüten könnten eine überraschende Lösung für die Proteindefizite in unserer Ernährung sein. Erfahre, wie Wissenschaftler sie nutzen wollen.",
+  "tags": [
+    "Nachhaltigkeit",
+    "Ernährung",
+    "Pflanzenbasis",
+    "Lebensmittelchemie"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Forscher haben herausgefunden, dass die Blüten des Ringelblume (Marigold) Proteine enthalten, die als nachhaltige pflanzliche Zutat dienen könnten.",
+    "Diese Proteine zeigen hohe Hitzebeständigkeit und können helfen, Öle und Wasser zu stabilisieren, was sie für Lebensmittel wichtig macht.",
+    "Die Nutzung dieser bisher weggeworfenen Pflanzenteile hilft, Lebensmittelabfälle zu reduzieren und die Ernährung zu verbessern."
+  ],
+  "sections": [
+    {
+      "heading": "Warum wir nach neuen Proteinquellen suchen",
+      "paragraphs": [
+        "Die Nachfrage nach pflanzlichen Lebensmitteln steigt rasant. Viele Menschen suchen nach Alternativen zu tierischen Produkten, was den Bedarf an hochwertigen pflanzlichen Proteinen erhöht. Doch viele Lebensmittelproduktionen erzeugen dabei Abfall. Forscher suchen nach Wegen, diesen Abfall sinnvoll zu nutzen.",
+        "In einer aktuellen Studie wurde ein unerwarteter Kandidat untersucht: die Blüten des Ringelblume (*Calendula officinalis*). Diese Blüten werden häufig nach der Blüte als Zierpflanzen weggeworfen oder kompostiert. Die Wissenschaftler wollten prüfen, ob dieser landwirtschaftliche Abfall eine wertvolle, nachhaltige Proteinquelle sein kann."
+      ]
+    },
+    {
+      "heading": "Was die Blüten-Proteine besonders macht",
+      "paragraphs": [
+        "Das Forschungsteam zermahlte die getrockneten Blüten zu einem feinen Pulver und trennte die Proteine mithilfe von vier verschiedenen Extraktionsschritten. Die Labortests zeigten mehrere vielversprechende Eigenschaften. Erstens besitzen einige der extrahierten Proteine Aminosäuren wie Glutaminsäure und Asparaginsäure, die für den herzhaften Umami-Geschmack sorgen können.",
+        "Zweitens zeigen die Proteine eine außergewöhnliche Hitzestabilität. Sie blieben stabil bei Temperaturen von 105 Grad Celsius. Das ist höher als die Hitzetoleranz von Proteinen aus Erbsen oder Kichererbsen. Das bedeutet, sie könnten während der Lebensmittelverarbeitung und beim Kochen ihre Struktur besser behalten.",
+        "Drittens waren zwei der Proteine sehr effektiv bei der Emulgierung. Das heißt, sie konnten Öltröpfchen gleichmäßig in Wasser verteilen. Diese Eigenschaft ist wichtig für Produkte wie Mayonnaise, Salatdressings oder pflanzliche Milchalternativen."
+      ]
+    },
+    {
+      "heading": "Vom Abfall zum wertvollen Lebensmittelzutat",
+      "paragraphs": [
+        "Die Ergebnisse deuten darauf hin, dass Ringelblüten eine Alternative zu herkömmlichen Proteinquellen bieten. Die Proteine können Feuchtigkeit speichern, Mischungen aus Öl und Wasser stabilisieren und sogar antioxidative Wirkungen zeigen. Diese Eigenschaften machen sie ideal, um den Geschmack, die Konsistenz und die Textur von Backwaren und anderen Lebensmitteln zu verbessern.",
+        "Bevor diese Proteine in fertigen Produkten landen, plant das Team weitere Untersuchungen zu ihren potenziellen gesundheitlichen Vorteilen. Erst danach folgen Geschmackstests mit Verbrauchern. Die Entdeckung zeigt, wie Wissenschaft Abfall in wertvolle Ressourcen umwandeln kann, was gerade in Zeiten des Bewusstseins für Lebensmittelverschwendung wichtig ist."
+      ]
+    }
+  ],
+  "whyItMatters": "Für dich und andere junge Menschen ist das Thema relevant, weil es direkt die Zukunft unserer Ernährung betrifft. Wir müssen nachhaltigere Wege finden, um genug hochwertige Nahrungsmittel zu produzieren, ohne dabei unnötig Ressourcen zu verschwenden.",
+  "glossary": [
+    {
+      "term": "Proteine",
+      "definition": "Bausteine von Lebensmitteln, die für den Körper essenziell sind und zum Aufbau von Muskeln und Zellen dienen."
+    },
+    {
+      "term": "Emulgierung",
+      "definition": "Der Prozess, bei dem zwei normalerweise nicht mischbare Stoffe, wie Öl und Wasser, stabil miteinander vermischt werden."
+    },
+    {
+      "term": "Umami",
+      "definition": "Ein fünfter grundlegender Geschmacksgeschmack, der als reichhaltig, herzhaft oder fleischig beschrieben wird."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Temperatur hält die Ringelblume-Proteine laut Studie stabil?",
+    "options": [
+      "221 Grad Celsius",
+      "100 Grad Celsius",
+      "105 Grad Celsius"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Studie stellte fest, dass die Proteine stabil blieben, wenn sie Temperaturen bis zu 221 Grad Fahrenheit (105 Grad Celsius) erreichten."
+  },
+  "discussion": [
+    "Wie kann die Lebensmittelindustrie stärker dazu angeregt werden, landwirtschaftliche Abfälle wie Blüten oder Stängel als wertvolle Inhaltsstoffe zu nutzen?",
+    "Welche Rolle spielt die Nachhaltigkeit bei deiner Entscheidung, welche Lebensmittel du kaufst oder selbst zubereitest?"
+  ],
+  "publishedAt": "2026-12-07T11:33:28.595Z",
+  "sources": [
+    {
+      "title": "Scientists discover a surprising source of protein we’ve been throwing away",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/abfallprodukte-als-proteinquelle-was-marigold-blueten-fuer-d.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Nahaufnahme einer Ringelblume (Calendula officinalis) in voller Blüte.",
+    "credit": {
+      "title": "Ringelblume (Calendula officinalis) Blüte focus stack-20220619-RM-165610.jpg",
+      "author": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringelblume_(Calendula_officinalis)_Bl%C3%BCte_focus_stack-20220619-RM-165610.jpg"
+    }
+  }
+}
