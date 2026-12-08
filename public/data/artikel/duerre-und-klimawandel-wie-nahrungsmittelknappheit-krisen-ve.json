@@ -1,0 +1,87 @@
+{
+  "id": "duerre-und-klimawandel-wie-nahrungsmittelknappheit-krisen-ve",
+  "category": "wissenschaft",
+  "title": "Dürre und Klimawandel: Wie Nahrungsmittelknappheit Krisen verschärft",
+  "teaser": "In Regionen wie Darfur droht die Ernährungssituation durch Dürre und Konflikte dramatisch zu verschlechtern. Wir erklären, wie Klimaphänomene die Lebensgrundlage gefährden.",
+  "tags": [
+    "Klima",
+    "Ernährung",
+    "Klimawandel",
+    "Hunger",
+    "Afrika"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Dürre und Ernteausfälle verschärfen die Ernährungskrise im Sudan, insbesondere in Darfur, was von Hilfsorganisationen befürchtet wird.",
+    "Das Klimaphänomen El Nino könnte die Situation weiter verschärfen, während die Preise für Grundnahrungsmittel stark steigen.",
+    "Die UN stuft die Lage als eine der schwersten humanitären Krisen weltweit ein, was massive internationale Hilfe erfordert."
+  ],
+  "sections": [
+    {
+      "heading": "Was passiert, wenn die Natur versagt?",
+      "paragraphs": [
+        "In Teilen des Sudan, besonders in der Region Darfur, verschlechtert sich die Ernährungslage massiv. Die Ursachen sind eine Kombination aus Dürre und schlechten Ernten. Diese Probleme werden durch Klimaphänomene wie El Nino verstärkt, was die Lage zusätzlich erschwert.",
+        "Die Auswirkungen sind direkt spürbar: Die Zahl der Kinder unter fünf Jahren, die mit schwerer akuter Mangelernährung in medizinischen Einrichtungen aufgenommen werden, ist stark gestiegen. In manchen Kliniken gab es zwischen Januar und Oktober sogar ein Drittel mehr dieser schwer betroffenen Kinder als im Vorjahr."
+      ]
+    },
+    {
+      "heading": "Die Folgen für die Bevölkerung",
+      "paragraphs": [
+        "Die Nahrungsmittelknappheit ist nicht nur eine Frage der Verfügbarkeit, sondern auch der Bezahlbarkeit. Experten warnen, dass die Zeit der Nahrungsmittelknappheit zwischen den Ernten früher beginnen und härter ausfallen könnte. Konkret hat sich der Preis für das Grundnahrungsmittel Sorghumhirse vervielfacht.",
+        "Diese Krise betrifft Millionen von Menschen. Das UN-Welternährungsprogramm (WFP) berichtet, dass mehr als 19 Millionen Menschen im Sudan unter Nahrungsknappheit leiden. Die Situation wird von den Vereinten Nationen als die derzeit schwerste humanitäre Krise der Welt eingestuft, obwohl sie weniger Aufmerksamkeit erhält als andere Konfliktregionen."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Situation zeigt, wie eng Klima, Landwirtschaft und menschliche Gesundheit verbunden sind. Für junge Menschen ist es wichtig zu verstehen, dass Umweltveränderungen globale Auswirkungen auf die Ernährungssicherheit haben und politische Lösungen erfordern.",
+  "glossary": [
+    {
+      "term": "El Nino",
+      "definition": "Ein Klimaphänomen, das zu Veränderungen im globalen Wettermuster führt und oft Dürren oder Überschwemmungen auslösen kann."
+    },
+    {
+      "term": "Mangelernährung",
+      "definition": "Ein Zustand, bei dem der Körper nicht genügend Nährstoffe erhält, um gesund zu bleiben. Schwer akute Mangelernährung ist ein sehr ernster Zustand."
+    },
+    {
+      "term": "Humanitäre Krise",
+      "definition": "Eine Situation, in der eine große Anzahl von Menschen aufgrund von Konflikten, Naturkatastrophen oder anderen Krisen dringend Hilfe (Nahrung, Wasser, Unterkunft) benötigt."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Klimaphänomen wird in dem Artikel als Faktor genannt, der die Ernährungslage im Sudan verschärfen könnte?",
+    "options": [
+      "El Nino",
+      "La Niña",
+      "Monsun"
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Artikel erwähnt explizit, dass die Hilfsorganisation Ärzte ohne Grenzen befürchtet, dass das Klimaphänomen El Nino die Situation noch weiter verschärfen könnte."
+  },
+  "discussion": [
+    "Wie kann Klimawandel-Anpassung in landwirtschaftlich geprägten Regionen wie dem Sudan langfristig zur Ernährungssicherheit beitragen?",
+    "Welche Rolle spielen internationale Hilfsleistungen im Vergleich zu lokalen politischen Entscheidungen bei der Bewältigung von humanitären Krisen?"
+  ],
+  "publishedAt": "2026-12-08T13:14:45.128Z",
+  "sources": [
+    {
+      "title": "Dürre und Ernteausfälle verschärfen Hunger im Sudan",
+      "url": "https://www.aerzteblatt.de/news/durre-und-ernteausfalle-verscharfen-hunger-im-sudan-45f9ad59-ccfd-44ff-ad3b-f479ccab0a5e",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/duerre-und-klimawandel-wie-nahrungsmittelknappheit-krisen-ve.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Langanhaltende Dürre im Horn von Afrika führt zu ernster Lage in Somalia.",
+    "credit": {
+      "title": "Horn of Africa lack of Rainfall.jpg",
+      "author": "NOAA Environmental Vizualization Laboratory",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horn_of_Africa_lack_of_Rainfall.jpg"
+    }
+  }
+}

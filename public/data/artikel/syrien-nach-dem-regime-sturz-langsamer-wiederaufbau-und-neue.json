@@ -1,0 +1,93 @@
+{
+  "id": "syrien-nach-dem-regime-sturz-langsamer-wiederaufbau-und-neue",
+  "category": "politik",
+  "title": "Syrien nach dem Regime-Sturz: Langsamer Wiederaufbau und neue Herausforderungen",
+  "teaser": "Zwei Jahre nach dem Sturz des Assad-Regimes kämpft Syrien mit dem Wiederaufbau. Was braucht das Land, um sich zu erholen?",
+  "tags": [
+    "Nahost",
+    "Wiederaufbau",
+    "Internationale Beziehungen",
+    "Krisenmanagement"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Zwei Jahre nach dem Sturz des Assad-Regimes geht der Wiederaufbau in Syrien nur schleppend voran, obwohl Hoffnungen auf eine bessere Zukunft groß waren.",
+    "Die Bevölkerung versucht, den Wiederaufbau weitgehend selbst in die Hand zu nehmen, aber es fehlen oft die notwendigen Ressourcen wie Strom und Wasser.",
+    "Für eine nachhaltige Erholung braucht Syrien internationale Partner auf Augenhöhe und klare Gesetze für Investitionen."
+  ],
+  "sections": [
+    {
+      "heading": "Der Alltag inmitten von Ruinen",
+      "paragraphs": [
+        "Als das Assad-Regime in Syrien gestürzt wurde, herrschte große Erleichterung. Doch zwei Jahre später zeigt sich, dass der Weg zur Erholung steinig ist. In Städten wie Damaskus kehrt langsam ein Alltag zurück, oft inmitten von Zerstörung.",
+        "Viele Menschen versuchen, ihren Lebensunterhalt selbst zu sichern. Ein Bewohner in Jobar, einem zerstörten Stadtteil, hat seine Wohnung wieder hergerichtet – allerdings ohne fließendes Wasser oder Strom. Er erzählt, dass er sich nun wenigstens in seinen eigenen vier Wänden befindet, obwohl die Infrastruktur noch fehlt."
+      ]
+    },
+    {
+      "heading": "Wie man den Wiederaufbau angehen kann",
+      "paragraphs": [
+        "Architekten und Experten sehen das Potenzial für eine gemeinsame Erholung. Ein deutsch-syrischer Architekt gründete eine Plattform, die den Bedarf im Land erfasst und Investoren mit lokalen Akteuren vernetzt. Er betont dabei: Beim Wiederaufbau darf die lokale Gemeinschaft nicht nur ein „Endkunde“ sein, sondern muss als echter Partner einbezogen werden.",
+        "Er zieht dabei einen Vergleich zu Nachkriegsdeutschland. Er meint, Syrien benötige Partner auf Augenhöhe. Gleichzeitig gibt es große Investitionsmöglichkeiten. Die Türkei und Golfstaaten investieren massiv, da laut syrischem Bauministerium 1,9 Millionen Wohneinheiten dringend benötigt werden. Doch ein Analyst merkt an, dass Investitionen auch klare Gesetze erfordern, die Syrien noch nicht vollständig geschaffen hat."
+      ]
+    },
+    {
+      "heading": "Herausforderungen für die neue Führung",
+      "paragraphs": [
+        "Die Übergangsregierung steht vor riesigen Hürden. Obwohl viele ausländische Sanktionen aufgehoben wurden, funktioniert der Zahlungsverkehr noch nicht rund. Hinzu kommt die instabile Sicherheitslage, was Rückkehrer und Investoren abschreckt.",
+        "Trotz der Bemühungen kämpft die Mehrheit der Bevölkerung täglich mit steigenden Lebensmittelpreisen und hoher Arbeitslosigkeit. Die Regierung hat zudem Energiepreise erhöht, was die Lage weiter belastet. Dennoch zeigen Projekte, die von privaten Geldgebern finanziert werden, dass die Menschen aktiv an der Verbesserung ihrer Lebensbedingungen mitarbeiten."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Entwicklungen in Krisenregionen zeigen, wie komplex Wiederaufbau ist. Es geht nicht nur um Geld, sondern auch um Gerechtigkeit und lokale Beteiligung. Dieses Thema zeigt, dass selbst große Veränderungen Zeit und viele verschiedene Akteure brauchen.",
+  "glossary": [
+    {
+      "term": "Regime",
+      "definition": "Die gesamte politische und administrative Struktur eines Staates, oft verbunden mit einer bestimmten Herrschaftsform."
+    },
+    {
+      "term": "Infrastruktur",
+      "definition": "Die grundlegende technische Ausstattung eines Landes oder einer Stadt, wie Straßen, Wasserleitungen oder Stromnetze."
+    },
+    {
+      "term": "Investitionsgesetz",
+      "definition": "Ein Gesetz, das klare Regeln und Rahmenbedingungen für Unternehmen festlegt, die Kapital in ein Land bringen möchten."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Zahl wird laut Quelle als Bedarf an Wohneinheiten in Syrien genannt?",
+    "options": [
+      "1,9 Millionen",
+      "200 bis 300 Dollar",
+      "10 Prozent"
+    ],
+    "answerIndex": 0,
+    "explanation": "Laut offiziellen Schätzungen des syrischen Bauministeriums werden 1,9 Millionen Wohneinheiten benötigt."
+  },
+  "discussion": [
+    "Welche Rolle spielt die lokale Beteiligung bei großen Wiederaufbauprojekten? Ist es wichtiger, dass Experten von außen helfen, oder dass die Bewohner selbst die Gestaltung übernehmen?",
+    "Wie kann eine Regierung sicherstellen, dass Investitionen aus dem Ausland nicht nur den Wohlhabenden zugutekommen, sondern auch die Lebensbedingungen der breiten Bevölkerung verbessern?"
+  ],
+  "publishedAt": "2026-12-08T13:56:01.087Z",
+  "sources": [
+    {
+      "title": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+      "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/syrien-nach-dem-regime-sturz-langsamer-wiederaufbau-und-neue.jpg",
+    "width": 960,
+    "height": 1279,
+    "alt": "Rekonstruktion des Khan Al-Harir (Seidenkhan) Tors in Aleppo nach der Wiederherstellung.",
+    "credit": {
+      "title": "Khan Al-Harir (Silk Khan) Gate After Reconstruction - Aleppo Oct 2020.jpg",
+      "author": "Anas Badawi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khan_Al-Harir_(Silk_Khan)_Gate_After_Reconstruction_-_Aleppo_Oct_2020.jpg"
+    }
+  }
+}

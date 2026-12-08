@@ -1,0 +1,75 @@
+{
+  "id": "narzissmus-warum-man-verschiedene-typen-dieser-persoenlichke",
+  "category": "psychologie",
+  "title": "Narzissmus: Warum man verschiedene Typen dieser Persönlichkeit kennt",
+  "teaser": "Narzissmus ist nicht gleich Narzissmus. Wir erklären dir, wie sich der überhebige Typ vom zurückhaltenden unterscheiden kann.",
+  "tags": [
+    "Persönlichkeit",
+    "Selbstwertgefühl",
+    "Menschverhalten"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Narzissmus ist ein Persönlichkeitsmerkmal, das in verschiedenen Ausprägungen auftritt, nicht nur als überheblich.",
+    "Es gibt den grandiosen Narzissmus, der sich durch Offenheit und Dominanz zeigt, und den vulnerablen Narzissmus.",
+    "Vulnerable Narzissten wirken oft ängstlich und zurückhaltend, obwohl sie ebenfalls hohe Anspruchshaltungen haben."
+  ],
+  "sections": [
+    {
+      "heading": "Mehr als nur Angeberei: Was ist Narzissmus?",
+      "paragraphs": [
+        "Wenn wir an Narzissmus denken, stellen wir uns oft eine extrem selbstbewusste und großspurige Person vor. Das ist der sogenannte grandiose Narzissmus. In der Persönlichkeitspsychologie wird Narzissmus als ein Merkmal gesehen, das wie Intelligenz in der Bevölkerung verteilt ist – die meisten Menschen liegen im Mittelfeld.",
+        "Drei Hauptmerkmale helfen, diesen Charakter zu erfassen: Ein Autoritätsanspruch, der Wunsch, im Mittelpunkt zu stehen, und ein ausgebeuterisches Verhalten, das bedeutet, dass man andere leicht manipulieren kann. Ein gewisses Maß dieser Eigenschaft kann sogar hilfreich sein; wer selbstbewusst auftritt, kann charmant wirken und beruflich erfolgreich sein.",
+        "Erst wenn die Ausprägung extrem wird und bei der Person oder ihrem Umfeld erhebliches Leid verursacht, spricht man von einer narzisstischen Persönlichkeitsstörung."
+      ]
+    },
+    {
+      "heading": "Die zwei Gesichter des Narzissmus",
+      "paragraphs": [
+        "Doch nicht jeder, der großspurig auftritt, ist gleich. Experten unterscheiden zwischen zwei Haupttypen: dem grandiosen und dem vulnerablen Narzissmus. Der grandiose Typ ist oft kontaktfreudig, aber rücksichtslos. Er ist überzeugt, seine Ziele müsse er problemlos erreichen.",
+        "Der vulnerable Narzissmus sieht anders aus. Diese Menschen haben zwar ebenfalls Größenfantasien und eine hohe Anspruchshaltung, aber sie trauen sich nicht, ihr Lob einzufordern. Sie haben große Angst vor Kritik und Feedback. Stattdessen wirken sie oft ängstlich oder depressiv.",
+        "Während der grandiose Typ offen dominant auftritt, vermeiden vulnerable Narzissten Situationen, in denen sie bewertet werden könnten. Beide Typen teilen jedoch die soziale Unverträglichkeit und die Selbstbezogenheit. Ein wichtiger Punkt ist, dass pathologische Narzissten nicht automatisch sich selbst als besonders wertvoll empfinden. Ihr Selbstwertgefühl schwankt stark und hängt stark von der Anerkennung durch andere ab."
+      ]
+    }
+  ],
+  "whyItMatters": "Verstehen, wie Persönlichkeitsmerkmale funktionieren, hilft dir, dein eigenes Verhalten und das anderer besser einzuordnen. Gerade in sozialen Situationen ist es wichtig, zwischen verschiedenen Verhaltensmustern zu unterscheiden.",
+  "glossary": [
+    {
+      "term": "Narzissmus",
+      "definition": "Ein Persönlichkeitsmerkmal, das sich durch überhöhte Selbstwahrnehmung und Anspruchshaltung auszeichnet, aber in verschiedenen Ausprägungen existiert."
+    },
+    {
+      "term": "Grandioser Narzissmus",
+      "definition": "Eine Ausprägung, die sich durch Offenheit, Dominanz und übertriebene Selbstsicherheit äußert."
+    },
+    {
+      "term": "Vulnerabler Narzissmus",
+      "definition": "Eine Ausprägung, die sich durch innere Unsicherheit, Angst vor Kritik und Zurückhaltung zeigt, obwohl auch hier Ansprüche hoch sind."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Merkmal ist typisch für vulnerable Narzissten, das sie bei der ersten Begegnung oft weniger zeigen als grandiose Narzissten?",
+    "options": [
+      "Offene Dominanz",
+      "Ängstlichkeit und Zurückhaltung",
+      "Hohe Aggressivität"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vulnerable Narzissten wirken oft ängstlich und depressiv und vermeiden es, ihre Ansprüche offen zu zeigen."
+  },
+  "discussion": [
+    "Wie kann man in einer Gruppe feststellen, ob jemand eher grandios oder vulnerabel auftritt, wenn man nur wenig Zeit hat, ihn kennenzulernen?",
+    "Welche Unterschiede gibt es zwischen einem gesunden Selbstbewusstsein und einer narzisstischen Überhöhung der eigenen Person?"
+  ],
+  "publishedAt": "2026-12-08T13:46:01.296Z",
+  "sources": [
+    {
+      "title": "Persönlichkeit: Die übersehenen Narzisstinnen",
+      "url": "https://www.spektrum.de/news/was-weiblichen-narzissmus-auszeichnet/1851124",
+      "publisher": "Gehirn&Geist"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

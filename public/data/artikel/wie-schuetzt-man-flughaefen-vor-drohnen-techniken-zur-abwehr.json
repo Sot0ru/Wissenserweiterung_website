@@ -1,0 +1,93 @@
+{
+  "id": "wie-schuetzt-man-flughaefen-vor-drohnen-techniken-zur-abwehr",
+  "category": "wissenschaft",
+  "title": "Wie schützt man Flughäfen vor Drohnen? Techniken zur Abwehr",
+  "teaser": "Drohnen können von harmlosen Hobbyfliegern bis zu gefährlichen Angriffslasten reichen. Welche Technologien helfen, diese Fluggeräte zu erkennen und zu stoppen?",
+  "tags": [
+    "Technik",
+    "Sicherheit",
+    "Luftraum",
+    "Sensorik"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Zur Abwehr von Drohnen werden verschiedene Technologien wie Radar, Mikrofone und Kameras eingesetzt, um Flugobjekte zu erkennen und zu identifizieren.",
+    "Die Erkennung ist komplex, da Drohnen von harmlosen Kameramodellen bis zu hochentwickelten, verschleierten Angriffsplattformen reichen.",
+    "Abwehrstrategien reichen von der Funkunterbrechung mittels Hochfrequenzempfängern bis hin zur Triangulation des Pilotstandortes."
+  ],
+  "sections": [
+    {
+      "heading": "Die Bedrohung: Von Hobbydrohnen bis Angriffslasten",
+      "paragraphs": [
+        "Stell dir vor, eine Drohne nähert sich deinem Flughafen. Während manche Modelle nur mit 40 Kilometern pro Stunde fliegen, können andere viel schneller sein. Das Problem ist die Vielfalt. Drohnen können von selbstgebauten Geräten aus dem Baumarkt bis hin zu hochentwickelten Modellen reichen, die Sprengsätze tragen könnten.",
+        "Um diese Objekte frühzeitig zu erkennen, kommen mehrere Sensoren zum Einsatz. Ein spezielles Radar kann Fluggeräte registrieren, selbst wenn sie kleiner sind als ein Flugzeug, und zwar schon aus gut 300 Metern Entfernung. Diese erste Erfassung wird durch Mikrofone ergänzt, die die charakteristische Schallsignatur des Fluggeräts analysieren. Ein Vogel würde sich anders anhören."
+      ]
+    },
+    {
+      "heading": "Erkennung und Identifizierung: Was ist das Objekt?",
+      "paragraphs": [
+        "Wenn ein Objekt erkannt wurde, folgt die visuelle Überprüfung. Weitwinkelkameras erfassen das herannahende Gerät als kleinen Punkt. Eine zweite Kamera zoomt heran, um die Umrisse zu klären. Hier kann man feststellen, ob beispielsweise vier Propeller vorhanden sind und ob ein Sprengstoff geladen ist. Mit Hilfe von Software, wie dem von Fraunhofer entwickelten MODEAS-Programm, kann die Wahrscheinlichkeit bestimmt werden, ob es sich um eine handelsübliche Kameradrohne handelt.",
+        "Die Entscheidung, ob die Drohne gehackt, abgefangen oder abgeschossen werden muss, hängt von dieser Analyse ab. Bei vielen gängigen Modellen sind die Steuersignale unverschlüsselt und werden über Frequenzen wie 2,4 Gigahertz übertragen. Sicherheitskräfte können diese Funkverbindung stören oder den Standort des Piloten mithilfe von Triangulation – der Messung des Zeitunterschieds des Signals an verschiedenen Empfängern – genau eingrenzen."
+      ]
+    },
+    {
+      "heading": "Die Herausforderung: Verschleierte und autonome Fluggeräte",
+      "paragraphs": [
+        "Die wahre Schwierigkeit entsteht bei vorbereiteten Angreifern. Eine Drohne mit Sprengsatz kann eine Funksignatur haben, die kaum von einem Smartphone unterscheidbar ist. Hinzu kommt, dass moderne Drohnen nicht mehr nur per Funk gesteuert werden. Einige können über Glasfaserkabel an gesteuert werden, die bis zu 50 Kilometer lang sein können, ohne ein elektromagnetisches Signal abzugeben.",
+        "Die größte technologische Hürde stellen autonome Drohnen dar. Diese können so programmiert werden, dass sie einen Flugplan selbstständig verfolgen. Sie benötigen dabei weder Funk- noch Satelliteninformationen wie GPS. Stattdessen können sie Wegpunkte anhand von Bildern erkennen, was sie extrem schwer zu verfolgen macht."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Technologie ist für dich relevant, weil die Sicherheit kritischer Infrastrukturen – von Flughäfen über Energieanlagen bis hin zu großen Veranstaltungen – immer wichtiger wird. Du lernst, wie Experten versuchen, moderne Bedrohungen mit komplexer Sensorik zu begegnen.",
+  "glossary": [
+    {
+      "term": "Radar",
+      "definition": "Ein Gerät, das elektromagnetische Wellen aussendet und die von Objekten reflektierten Wellen empfängt, um deren Entfernung, Geschwindigkeit und Position zu bestimmen."
+    },
+    {
+      "term": "Triangulation",
+      "definition": "Ein Verfahren zur genauen Bestimmung des Standortes eines Objekts, indem die Zeitunterschiede des Signals an mindestens zwei verschiedenen Empfängern gemessen werden."
+    },
+    {
+      "term": "Funkprotokolle",
+      "definition": "Die festgelegten Regeln und Codes, die genutzt werden, damit Sender und Empfänger miteinander kommunizieren können, um Befehle zu übertragen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Technik wird genutzt, um den Standort des Piloten anhand der Laufzeitunterschiede eines Signals an verschiedenen Empfängern zu bestimmen?",
+    "options": [
+      "Triangulation",
+      "Bildauswertung",
+      "Radar-Scanning"
+    ],
+    "answerIndex": 0,
+    "explanation": "Triangulation ist das Verfahren, das den Standort des Piloten durch die Messung von Zeitunterschieden bei mehreren Empfängern eingrenzt."
+  },
+  "discussion": [
+    "Inwiefern sollte die Verantwortung für die Drohnenabwehr in Deutschland verteilt werden – nur bei Flughäfen oder auch bei allen Betreibern kritischer Infrastruktur wie Windparks?",
+    "Welche ethischen Grenzen gibt es bei der Nutzung von Technologien zur Drohnenabwehr, wenn die Gefahr eines Fehlalarms besteht?"
+  ],
+  "publishedAt": "2026-12-08T13:25:22.273Z",
+  "sources": [
+    {
+      "title": "Kritische Infrastruktur: Wie schützt man einen Flughafen vor Drohnen?",
+      "url": "https://www.spektrum.de/news/flughaefen-im-visier-von-drohnen/2350428",
+      "publisher": "Spektrum der Wissenschaft"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wie-schuetzt-man-flughaefen-vor-drohnen-techniken-zur-abwehr.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Militärpersonal demonstriert bei Übung zur Drohnenerkennung und -abwehr auf einer Basis.",
+    "credit": {
+      "title": "Strengthening Security- U S and local German Law Enforcement Conduct Drone Detection Exercise (8874580).jpg",
+      "author": "U.S. Air Force photo by Airman 1st Class Sydney Franklin",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strengthening_Security-_U_S_and_local_German_Law_Enforcement_Conduct_Drone_Detection_Exercise_(8874580).jpg"
+    }
+  }
+}
