@@ -1,0 +1,94 @@
+{
+  "id": "organspende-was-bedeutet-die-widerspruchsloesung-fuer-patien",
+  "category": "medizin",
+  "title": "Organspende: Was bedeutet die Widerspruchslösung für Patienten?",
+  "teaser": "In Deutschland muss man für eine Organspende aktiv zustimmen. Was wäre, wenn das anders wäre? Wir erklären dir die Debatte um die Widerspruchslösung.",
+  "tags": [
+    "Gesundheit",
+    "Organspende",
+    "Transplantation",
+    "Ethik"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Debatte dreht sich darum, ob in Deutschland für eine Organspende ausreichend ist, dass der potenzielle Spender nicht aktiv widersprochen hat (Widerspruchslösung).",
+    "Aktuell ist eine explizite Zustimmung nötig, doch internationale Vergleichsdaten zeigen, dass Deutschland im Spendenvergleich hinter vielen Ländern zurückliegt.",
+    "Die Diskussion umfasst auch die Frage, ob nur bei Hirnfunktionsausfall Organe entnommen werden dürfen."
+  ],
+  "sections": [
+    {
+      "heading": "Warum ist eine Organspende so wichtig?",
+      "paragraphs": [
+        "Jede Organtransplantation ist eine Lebensrettung. Viele Menschen in Deutschland warten auf ein Spenderorgan – etwa 8.000 schwerkranke Menschen. Diese warten auf lebenswichtige Organe wie Leber, Niere, Herz oder Lunge.",
+        "Die Situation ist angespannt: Laut der Deutschen Stiftung Organtransplantation liegt Deutschland im internationalen Vergleich weit hinter anderen Ländern zurück. Zum Beispiel spendet Spanien pro Million Einwohner mehr als viermal so viele Organe wie Deutschland."
+      ]
+    },
+    {
+      "heading": "Die Debatte: Zustimmen oder nicht widersprechen?",
+      "paragraphs": [
+        "Im Zentrum der aktuellen politischen Debatte steht die sogenannte Widerspruchslösung. Aktuell gilt in Deutschland eine Zustimmungsregelung: Man muss einer Organentnahme nach dem Tod ausdrücklich zustimmen.",
+        "Befürworter der Widerspruchslösung argumentieren, dass es zumutbar sei, sich einmal mit dem Thema auseinanderzusetzen und eine Entscheidung zu treffen. Die Hoffnung dahinter ist, dass dadurch mehr Organe gespendet werden.",
+        "Gegner dieser Lösung betonen, dass bei einer so schweren Entscheidung wie der Entnahme von Organen ein nicht formuliertes Nein nicht als ein Ja gewertet werden dürfe. Die Diskussion ist fraktionsübergreifend umstritten."
+      ]
+    },
+    {
+      "heading": "Mehr als nur die Regelung: Andere Faktoren spielen mit",
+      "paragraphs": [
+        "Experten weisen darauf hin, dass die höhere Spendenrate in Ländern wie Spanien nicht nur auf die Widerspruchslösung zurückzuführen ist. Auch der Aufwand bei der Suche nach Spendern spielt eine Rolle. Transplantationsbeauftragte müssen regelmäßig Intensivstationen aufsuchen, um potenzielle Spender zu identifizieren – das ist ein langwieriger Prozess.",
+        "Ein weiterer medizinischer Unterschied ist das Todeszeichen. In Spanien ist eine Organentnahme auch nach Herz-Kreislauf-Stillstand möglich. In Deutschland gilt aktuell nur der irreversible Hirnfunktionsausfall als sicheres Todeszeichen vor einer Organentnahme. Experten empfehlen, dies ändern zu lassen, was allerdings ethische Fragen aufwirft, da man dann die Frage stellen muss, ob eine Wiederbelebung noch sinnvoll ist."
+      ]
+    }
+  ],
+  "whyItMatters": "Das Thema Organspende betrifft direkt die Gesundheit und das Überleben vieler Menschen. Da du in Zukunft selbst Entscheidungen treffen musst, ist es wichtig zu verstehen, welche ethischen und medizinischen Grundlagen hinter solchen Lebensfragen stehen.",
+  "glossary": [
+    {
+      "term": "Organspende",
+      "definition": "Die freiwillige Spende von Körperorganen (wie Niere oder Leber) nach dem Tod eines Menschen, um sie anderen als Transplantat zu geben."
+    },
+    {
+      "term": "Widerspruchslösung",
+      "definition": "Ein System, bei dem eine Organentnahme automatisch erlaubt ist, es sei denn, die Person hat vorher ausdrücklich Widerspruch eingelegt."
+    },
+    {
+      "term": "Hirnfunktionsausfall",
+      "definition": "Der irreversible und dauerhafte Verlust aller Funktionen des Gehirns, der als sicheres Todeszeichen für eine Organentnahme gilt."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Todeszeichen gilt in Deutschland aktuell als sicheres Zeichen für eine Organentnahme?",
+    "options": [
+      "Irreversible Hirnfunktionsausfall",
+      "Herz-Kreislauf-Stillstand",
+      "Nicht-formuliertes Nein"
+    ],
+    "answerIndex": 0,
+    "explanation": "In Deutschland gilt laut der Quelle nur der irreversible Hirnfunktionsausfall als sicheres Todeszeichen vor einer Organentnahme."
+  },
+  "discussion": [
+    "Wie balancierst du den Wunsch, Leben zu retten, mit dem Recht auf körperliche Selbstbestimmung?",
+    "Welche Rolle sollte die staatliche Organisation spielen, um die Zahl der Spenden zu erhöhen – sollte das System strenger oder einfacher gestaltet werden?"
+  ],
+  "publishedAt": "2026-12-09T15:31:26.763Z",
+  "sources": [
+    {
+      "title": "Organspende: Ist eine Widerspruchsregelung die Lösung?",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/organspende-was-bedeutet-die-widerspruchsloesung-fuer-patien.jpg",
+    "width": 960,
+    "height": 1398,
+    "alt": "Leeres Bauchfell während einer sechsorganigen Transplantation, Aquarell von Roy Calne.",
+    "credit": {
+      "title": "An empty abdomen during a six-organ transplant. Watercolour Wellcome L0024193.jpg",
+      "author": "unbekannt",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_empty_abdomen_during_a_six-organ_transplant._Watercolour_Wellcome_L0024193.jpg"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "das-neue-pflegegesetz-was-aendert-sich-fuer-pflegebeduerftig",
+  "category": "politik",
+  "title": "Das neue Pflegegesetz: Was ändert sich für Pflegebedürftige?",
+  "teaser": "Ein wichtiges Gesetz zur Pflege wird im Bundestag beraten. Wir erklären dir, welche Änderungen es gibt und wo die Kritik sitzt.",
+  "tags": [
+    "Gesetzgebung",
+    "Soziales",
+    "Gesundheitspolitik",
+    "Pflege"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das Pflegeneuordnungsgesetz (PNOG) wurde im Gesundheitsausschuss verabschiedet, wobei Koalitionsfraktionen (Union und SPD) dafür und die Opposition dagegen stimmte.",
+    "Wichtige Änderungen umfassen die Einführung einer Pflegebegleitung ab Juli 2028 und eine Erhöhung des Pflegegeldes in den Pflegegraden 2 bis 5 ab Januar 2028.",
+    "Kritiker bemängeln, dass trotz Rücknahme von Kürzungen an anderer Stelle finanzielle Belastungen für Pflegebedürftige entstehen könnten."
+  ],
+  "sections": [
+    {
+      "heading": "Was steckt hinter dem Pflegeneuordnungsgesetz (PNOG)?",
+      "paragraphs": [
+        "Das Pflegeneuordnungsgesetz (PNOG) ist ein wichtiges Gesetz, das die häusliche Pflege in Deutschland neu ordnet. Es geht darum, die Unterstützung für Menschen, die dauerhaft Hilfe benötigen, zu verbessern. Aktuell wird dieses Gesetz im Bundestag beraten, nachdem es im Gesundheitsausschuss verabschiedet wurde.",
+        "Die politischen Parteien haben sich in den letzten Verhandlungen auf viele Änderungsvorschläge geeinigt. Ein zentraler Punkt ist die Stärkung der häuslichen Pflege. Zum Beispiel soll ab Januar 2028 das Pflegegeld für Menschen in den Pflegegraden 2 bis 5 um jeweils neun Euro erhöht werden."
+      ]
+    },
+    {
+      "heading": "Neue Unterstützungen und digitale Hilfen",
+      "paragraphs": [
+        "Ab Juli 2028 soll die sogenannte Pflegebegleitung eingeführt werden. Diese soll unterstützend und koordinierend bei der häuslichen Pflege helfen. Das Gesetz legt fest, dass Pflegebedürftige, die Pflegegeld beziehen, einmal jährlich diese Begleitung in Anspruch nehmen können.",
+        "Auch die Digitalisierung spielt eine Rolle. Es wird festgelegt, dass die Nutzung des digitalen Pflegecockpits freiwillig bleibt. Zudem sollen Einzelhelfende, also Menschen, die ehrenamtlich helfen, künftig über die Pflegekassen als Nachbarschaftshilfe anerkannt werden."
+      ]
+    },
+    {
+      "heading": "Kritik und die nächsten Schritte",
+      "paragraphs": [
+        "Trotz der Einigung gibt es weiterhin Kritik von der Opposition. Die Grünen-Bundestagsfraktion beispielsweise äußert Bedenken, dass die Koalition zwar Kürzungen bei der Verhinderungspflege zurücknimmt, aber an anderen Stellen die Pflegebedürftigen finanziell belasten könnte.",
+        "Ein weiterer Kritikpunkt betrifft den Entlastungsbetrag. Kritiker fordern, dass dieser Betrag für alle Menschen mit Pflegegrad 1 dauerhaft erhalten bleiben muss. Die endgültige Abstimmung über das Gesetz steht noch bevor, und viele Regelungen sollen bis zum 1. Januar 2027 in Kraft treten."
+      ]
+    }
+  ],
+  "whyItMatters": "Da Pflegebedürftigkeit ein Thema betrifft, das viele Menschen und deren Familien direkt berührt, ist dieses Gesetz entscheidend für die Versorgungssicherheit in Deutschland. Es definiert, wie und mit welcher Unterstützung Menschen im Alter zu Hause betreut werden.",
+  "glossary": [
+    {
+      "term": "Pflegeneuordnungsgesetz (PNOG)",
+      "definition": "Ein Gesetz, das die Regelungen und Leistungen für die häusliche Pflege in Deutschland festlegt."
+    },
+    {
+      "term": "Pflegegrad",
+      "definition": "Ein Stufenmaß, das festlegt, wie stark eine Person Unterstützung im Alltag benötigt."
+    },
+    {
+      "term": "Pflegebegleitung",
+      "definition": "Eine neue Rolle, die ab 2028 bei der häuslichen Pflege unterstützend und koordinierend tätig werden soll."
+    }
+  ],
+  "quiz": {
+    "question": "Ab wann soll die Pflegebegleitung für Pflegegeldbezieher eingeführt werden?",
+    "options": [
+      "Januar 2028",
+      "Januar 2027",
+      "Juli 2028"
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut dem Text soll die Pflegebegleitung zum Juli 2028 eingesetzt werden."
+  },
+  "discussion": [
+    "Wie kann die Digitalisierung im Pflegebereich so gestaltet werden, dass sie wirklich aktivierend wirkt und nicht nur zu einer weiteren Kontrollinstanz wird?",
+    "Welche Rolle sollte das Ehrenamt spielen, wenn es um die Unterstützung pflegebedürftiger Menschen geht, und wie kann es besser anerkannt werden?"
+  ],
+  "publishedAt": "2026-12-09T14:53:11.363Z",
+  "sources": [
+    {
+      "title": "Pflegegesetz von Gesundheitsausschuss beschlossen, Kritik bleibt bestehen",
+      "url": "https://www.aerzteblatt.de/news/pflegegesetz-von-gesundheitsausschuss-beschlossen-kritik-bleibt-bestehen-db84288d-24f7-4221-93da-e97f528948bd",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/das-neue-pflegegesetz-was-aendert-sich-fuer-pflegebeduerftig.jpg",
+    "width": 960,
+    "height": 721,
+    "alt": "Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages, symbolisiert Gesetzgebung.",
+    "credit": {
+      "title": "German Parliament Building 2015 Berlin.jpg",
+      "author": "Jacob Truedson Demitz for Ristesson Ent.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:German_Parliament_Building_2015_Berlin.jpg"
+    }
+  }
+}

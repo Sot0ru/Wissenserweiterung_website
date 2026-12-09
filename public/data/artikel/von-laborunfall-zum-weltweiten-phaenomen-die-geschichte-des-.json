@@ -1,0 +1,86 @@
+{
+  "id": "von-laborunfall-zum-weltweiten-phaenomen-die-geschichte-des-",
+  "category": "medizin",
+  "title": "Von Laborunfall zum weltweiten Phänomen: Die Geschichte des LSD-Trips",
+  "teaser": "Wie ein versehentlicher Laborunfall 1943 einen Stoff hervorbrachte, der die Welt der Psyche verändern sollte. Er erfährst, wie LSD von einem Forschungsobjekt zu einem verbotenen Stoff wurde.",
+  "tags": [
+    "Psychopharmaka",
+    "Chemie",
+    "Geschichte der Medizin",
+    "Psychedelika"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Chemiker Albert Hofmann stieß 1943 versehentlich auf Lysergsäurediethylamid (LSD), nachdem er es im Labor synthetisiert hatte.",
+    "Ursprünglich wurde der Stoff in der Forschung an Mutterkorn-Alkaloiden untersucht, bevor er seine eigene Karriere als psychoaktive Substanz begann.",
+    "Obwohl es viele Tests gab, wurde LSD nie als reguläres Medikament zugelassen und später international verboten."
+  ],
+  "sections": [
+    {
+      "heading": "Der versehentliche Entdecker",
+      "paragraphs": [
+        "Stell dir vor, du bist in einem Labor und machst etwas Neues. Dabei kommt es zu einem Unfall, der dein Leben komplett verändert. Genau so geschah es dem Schweizer Chemiker Albert Hofmann. Am 16. April 1943 musste er seine Arbeit unterbrechen, weil er sich unwohl fühlte. Er erlebte Schwindel und ein rauschartiges Gefühl, das von einer sehr angeregten Fantasie begleitet wurde.",
+        "Hofmann hatte in seinem Labor die Substanz Lysergsäurediethylamid – kurz LSD – synthetisiert. Durch Unachtsamkeit kam er in Kontakt mit dem Stoff. Zuvor hatte er LSD bereits einmal hergestellt. Damals hatten die Pharmakologen des Unternehmens Sandoz entschieden, dass sich eine weitere Beschäftigung mit der Substanz nicht lohnt. Hofmann hätte so eine wichtige Entdeckung verpasst."
+      ]
+    },
+    {
+      "heading": "Von Pilzgift zu Forschungsobjekt",
+      "paragraphs": [
+        "Die Forschung begann eigentlich mit etwas viel älterem: Mutterkorn. Dieses wächst auf Getreide, besonders Roggen, und kann durch seine Dauerform, das Sklerotium, Giftstoffe bilden. Wenn dieses Gift, Ergotismus genannt, ins Essen gelangt, kann es tödlich sein. Sandoz wollte aus diesem gefährlichen Pilz Rohstoffe für Medikamente entwickeln.",
+        "Der Chemiker Arthur Stoll gelang es 1918, das Alkaloid Ergotamin zu isolieren. Hofmann wurde ab 1935 beauftragt, die Forschung an diesen Alkaloiden fortzusetzen. Er begann, verschiedene Verbindungen auf Basis von Lysergsäure zu testen. Die 25. Verbindung nannte er LSD-25, doch sie schien zunächst wenig Wirkung zu zeigen und wurde aus dem Programm genommen.",
+        "Fünf Jahre später, 1943, wiederholte Hofmann die Experimente. Nach seinem ersten unbeabsichtigten Trip ließ er drei Tage später einen gezielten Selbstversuch durchführen. Er schluckte 0,25 Milligramm LSD. Die Symptome traten nach einer halben Stunde ein und umfassten Schwindel, Angst, Sehstörungen und Lachreiz. Dieser unfreiwillige Trip zeigte Hofmann, dass er den Stoff nicht aussortieren durfte."
+      ]
+    },
+    {
+      "heading": "Der Weg in die Wissenschaft und das Verbot",
+      "paragraphs": [
+        "Nach dem ersten Trip begann Sandoz, LSD als Prüfpräparat zu untersuchen. Ab 1949 wurde es unter dem Namen Delysid an Psychiater und Forscher verteilt. Es folgten zahlreiche klinische Tests und wissenschaftliche Artikel. Doch obwohl Sandoz viele Mutterkorn-Medikamente entwickelte, nahm LSD einen anderen Weg. Noch bevor es in der allgemeinen Öffentlichkeit bekannt wurde, beschaffte sich der US-Geheimdienst CIA die Substanz für sein Projekt MKUltra, um ein „Wahrheitsserum“ zu entwickeln.",
+        "Parallel dazu verbreitete sich LSD als Rauschmittel. Ab Mitte der 1960er-Jahre wurde es in vielen Ländern verboten. 1971 setzte die UN strenge internationale Kontrollen für psychotrope Substanzen durch. LSD erhielt nie eine Zulassung als reguläres Medikament, und die wissenschaftliche Forschung an der Droge kam damit zum Erliegen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie Wissenschaft und Zufall zusammenwirken. Es verdeutlicht auch, wie eine Substanz, die ursprünglich zur Heilung erforscht wurde, durch gesellschaftliche und politische Entscheidungen einen völlig anderen Weg nehmen konnte.",
+  "glossary": [
+    {
+      "term": "Lysergsäurediethylamid (LSD)",
+      "definition": "Ein chemischer Stoff, der starke halluzinogene (wahrnehmungsverändernde) Wirkungen hat."
+    },
+    {
+      "term": "Halluzinogen",
+      "definition": "Eine Substanz, die die Wahrnehmung verändert und zu Halluzinationen führen kann."
+    },
+    {
+      "term": "Alkaloid",
+      "definition": "Eine Klasse von chemischen Verbindungen, die oft in Pflanzen vorkommen und starke Wirkung auf den Körper haben."
+    },
+    {
+      "term": "Sklerotium",
+      "definition": "Die dauerhafte, harte Struktur eines Pilzes, die oft als Überdauerungsform dient."
+    }
+  ],
+  "quiz": {
+    "question": "Was war das ursprüngliche Ziel der Forschung an den Mutterkorn-Alkaloiden, bevor LSD entdeckt wurde?",
+    "options": [
+      "Die Entwicklung eines neuen Rauschmittels für die Öffentlichkeit.",
+      "Die Gewinnung von Medikamenten zur Behandlung von Krankheiten.",
+      "Die Herstellung von Farben für industrielle Anwendungen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Forschung zielte darauf ab, aus dem Mutterkorn, das tödlich sein konnte, Rohstoffe für die pharmazeutische Forschung zu gewinnen."
+  },
+  "discussion": [
+    "Wie beeinflusst die Geschwindigkeit und der Kontext einer wissenschaftlichen Entdeckung (z. B. im Krieg oder durch Zufall) deren anschließende Anwendung in der Gesellschaft?",
+    "Welche ethischen Grenzen gibt es bei der Forschung mit psychoaktiven Substanzen, wenn diese nicht als Medikament zugelassen werden?"
+  ],
+  "publishedAt": "2026-12-09T15:05:16.985Z",
+  "sources": [
+    {
+      "title": "Hemmer und Meßner erzählen: Kleine Geschichte des allerersten LSD-Trips",
+      "url": "https://www.spektrum.de/kolumne/kleine-geschichte-des-allerersten-lsd-trips/2335423",
+      "publisher": "Spektrum der Wissenschaft"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

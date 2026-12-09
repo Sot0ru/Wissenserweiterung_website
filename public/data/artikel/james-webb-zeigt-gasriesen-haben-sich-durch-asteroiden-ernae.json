@@ -1,0 +1,100 @@
+{
+  "id": "james-webb-zeigt-gasriesen-haben-sich-durch-asteroiden-ernae",
+  "category": "astronomie",
+  "title": "James Webb zeigt: Gasriesen haben sich durch Asteroiden ernährt",
+  "teaser": "Die riesigen Gaskörper im Weltall haben eine überraschend steinige Vergangenheit. Neue Beobachtungen enthüllen, wie diese Planeten entstanden sind.",
+  "tags": [
+    "Weltall",
+    "Planeten",
+    "Exoplaneten",
+    "Kosmologie",
+    "JWST"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das James Webb Space Telescope (JWST) hat die Atmosphäre von sieben großen Gasplaneten untersucht.",
+    "Die chemischen Spuren in diesen Atmosphären deuten darauf hin, dass die Planeten ihre schweren Elemente, wie Kohlenstoff und Sauerstoff, durch das Verschlingen kleiner, steinartiger Objekte (Planetesimale) gewonnen haben.",
+    "Diese Erkenntnis hilft Astronomen zu verstehen, wie sich extreme Planeten, die nahe an ihren Sternen kreisen, entwickelt haben."
+  ],
+  "sections": [
+    {
+      "heading": "Die Rätsel der „Hot Jupiters“",
+      "paragraphs": [
+        "Astronomen waren lange verwirrt über sogenannte „Hot Jupiters“. Das sind riesige Gasplaneten, die extrem nah an ihrem Mutterstern kreisen. Diese ungewöhnliche Position passt nicht gut zu den gängigen Theorien darüber, wie Planeten entstehen.",
+        "Planeten bilden sich in riesigen Scheiben aus Gas und Staub, die einen jungen Stern umkreisen. Zuerst sammeln sich Staubpartikel zu größeren Objekten, die später zu steinigen Kernen heranwachsen können. Normalerweise entstehen Gasriesen weiter außen in dieser Scheibe, wo die Temperaturen niedriger sind.",
+        "Die Theorie besagt, dass diese Gasriesen zunächst weiter draußen entstehen und dann durch eine sogenannte „Migration“ in Richtung ihres Sterns wandern. Die große Frage war: Wie können wir diesen Szenarien durch reale Beobachtungen nachgehen?"
+      ]
+    },
+    {
+      "heading": "Chemische Fingerabdrücke aus dem Weltall",
+      "paragraphs": [
+        "Das JWST hat die Fähigkeit der Astronomen, Atmosphären zu untersuchen, enorm verbessert. Eine Methode ist der sogenannte „Transit“: Wenn ein Planet vor seinem Stern vorbeizieht, passiert ein Teil des Sternenlichts die Atmosphäre des Planeten.",
+        "Forscher analysieren das Lichtspektrum, um chemische Signaturen zu finden. In Gasriesen verraten diese chemischen Bestandteile, wo der Planet sein Gas aufgenommen hat. Die Temperatur im Entstehungsprozess beeinflusst, welche Stoffe gefroren bleiben und welche als Gas vorliegen.",
+        "Die Studie untersuchte sieben Hot Jupiters. Die Ergebnisse zeigten auffällige Ähnlichkeiten bei allen sieben Planeten. Ihre chemischen Merkmale deuten darauf hin, dass sie die meisten schwereren Elemente nicht nur aus Gas aufgenommen haben, sondern durch das Verschlucken vieler kleiner, asteroidenartiger Körper, genannt Planetesimale."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für unser Verständnis des Kosmos?",
+      "paragraphs": [
+        "Die Untersuchung liefert einen Einblick in die gesamte Entstehungsgeschichte dieser fernen Welten. Die Planeten haben also nicht nur aus Gas „gewachsen“, sondern haben sich buchstäblich durch das Verschlucken von Gestein und Eis „ernährt“.",
+        "Die Forscher untersuchten auch, ob die Art der Migration – ob langsam oder durch massive Gravitationsstörungen – einen chemischen Unterschied hinterlässt. Einige Hinweise deuten darauf hin, dass Planeten mit geneigten Umlaufbahnen möglicherweise mehr Material aus Planetesimalen aufgenommen haben als andere. Allerdings ist die Anzahl der untersuchten Planeten noch zu gering, um dies abschließend zu beweisen."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Forschung zeigt, dass Planeten nicht nur aus Gas entstehen, sondern auch durch Kollisionen mit steinigen Körpern geformt werden. Das hilft uns zu verstehen, wie sich Planeten in unserem eigenen Sonnensystem entwickelt haben und welche Bedingungen nötig sind, um lebensfreundliche Welten zu bilden.",
+  "glossary": [
+    {
+      "term": "Exoplanet",
+      "definition": "Ein Planet, der außerhalb unseres Sonnensystems kreist."
+    },
+    {
+      "term": "Transit",
+      "definition": "Der Vorgang, bei dem ein Planet vor seinem Stern vorbeizieht und das Sternenlicht kurzzeitig blockiert."
+    },
+    {
+      "term": "Planetesimal",
+      "definition": "Ein kleines, stein- oder eiskörniges Objekt, das in der Entstehungsphase eines Planetenkerns eine Rolle spielt."
+    },
+    {
+      "term": "Hot Jupiter",
+      "definition": "Ein riesiger Gasplanet, der sehr nah an seinem Mutterstern kreist."
+    }
+  ],
+  "quiz": {
+    "question": "Was deutet die chemische Analyse der Atmosphären der Hot Jupiters laut der Studie hauptsächlich an?",
+    "options": [
+      "Dass ihre Umlaufbahnen immer perfekt mit der Rotation ihres Sterns übereinstimmen.",
+      "Dass sie ihre schweren Elemente durch das Verschlucken steinartiger Körper gewonnen haben.",
+      "Dass sie fast ausschließlich aus Wasserstoff bestehen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die chemischen Signaturen zeigen, dass die Planeten ihre schweren Elemente durch das Verschlingen von Planetesimalen (asteroidenartigen Objekten) erworben haben."
+  },
+  "discussion": [
+    "Wie beeinflusst die Annahme, dass Planeten durch das Verschlucken von Materie entstehen, unser Verständnis von der Entstehung unseres eigenen Sonnensystems?",
+    "Welche Rolle spielen chemische Signaturen in der modernen Astrophysik, um die Geschichte ferner Himmelskörper zu rekonstruieren?"
+  ],
+  "publishedAt": "2026-12-09T15:16:28.667Z",
+  "sources": [
+    {
+      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/james-webb-zeigt-gasriesen-haben-sich-durch-asteroiden-ernae.jpg",
+    "width": 960,
+    "height": 614,
+    "alt": "Transmissionspektrum des Gasriesen-Exoplaneten WASP-107 b, aufgenommen mit JWST und Hubble.",
+    "credit": {
+      "title": "Warm Gas-Giant Exoplanet WASP-107 b Transmission Spectrum (Hubble WFC3, Webb NIRCam, Webb MIRI) (2024-113).jpg",
+      "author": "Illustration NASA, ESA, CSA, Ralf Crawford (STScI) Science Luis Welbanks (ASU), JWST MANATEE Team",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warm_Gas-Giant_Exoplanet_WASP-107_b_Transmission_Spectrum_(Hubble_WFC3,_Webb_NIRCam,_Webb_MIRI)_(2024-113).jpg"
+    }
+  }
+}
