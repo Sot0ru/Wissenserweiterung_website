@@ -1,0 +1,92 @@
+{
+  "id": "wasserknappheit-wie-kann-technologie-helfen-allen-sauberes-w",
+  "category": "wissenschaft",
+  "title": "Wasserknappheit: Wie kann Technologie helfen, allen sauberes Wasser zu bringen?",
+  "teaser": "Über zwei Milliarden Menschen haben keinen Zugang zu sauberem Trinkwasser. Experten diskutieren auf der UN-Konferenz, ob KI und neue Verfahren die Lösung für diese globale Krise sein können.",
+  "tags": [
+    "Umwelt",
+    "Ressourcen",
+    "Technologie",
+    "Klimawandel",
+    "Sauberkeit"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Weltweit haben immer noch mehr als zwei Milliarden Menschen keinen ausreichenden Zugang zu sauberem Trinkwasser, trotz Fortschritt.",
+    "Auf einer UN-Konferenz in Abu Dhabi wurden innovative Lösungen wie Meerwasserentsalzung und Wasser aus der Luft präsentiert.",
+    "Die Rolle der Künstlichen Intelligenz wird diskutiert: Sie kann die Wassereffizienz steigern, birgt aber auch das Risiko, durch Rechenzentren Wasser zu verbrauchen."
+  ],
+  "sections": [
+    {
+      "heading": "Die globale Wasserkrise: Ein dringendes Problem",
+      "paragraphs": [
+        "Wasser ist für das Leben essenziell. Doch weltweit ist der Zugang zu sauberem Trinkwasser für viele Menschen ein Luxus, der lange nicht erreicht wurde. Auf einer UN-Konferenz in Abu Dhabi wurde dieses Problem erneut intensiv diskutiert. Generalsekretär Antonio Guterres drängte dort auf deutlich schnellere Fortschritte, weil die Entwicklung zu langsam vorankommt.",
+        "Trotz Investitionen und neuer Ideen gibt es immer noch mehr als zwei Milliarden Menschen, die keinen ausreichenden Zugang zu sauberem Trinkwasser haben. Internationale Vertreter betonen, dass Wasser eine strategische Ressource des 21. Jahrhunderts ist."
+      ]
+    },
+    {
+      "heading": "Innovationen: Von der See zur Luft",
+      "paragraphs": [
+        "Auf der Konferenz wurden verschiedene technische Lösungen vorgestellt, um Wasser zu gewinnen. In Westafrika wurde zum Beispiel die erste Meerwasser-Entsalzungsanlage des Landes in Betrieb genommen. Eine weitere Methode, die in den Emiraten genutzt wird, ist die Gewinnung von Wasser direkt aus der Luft mittels spezieller Entfeuchter."
+      ]
+    },
+    {
+      "heading": "Die Rolle der Künstlichen Intelligenz (KI)",
+      "paragraphs": [
+        "Ein zentrales Thema war die mögliche Rolle der Künstlichen Intelligenz. Befürworter sehen in KI ein Werkzeug, das helfen kann, Wasser in der Landwirtschaft effizienter einzusetzen und so die Wassersicherheit zu erhöhen. Allerdings gibt es auch Bedenken. Experten weisen darauf hin, dass die für KI notwendigen Rechenzentren selbst sehr viel Wasser verbrauchen können. Dies könnte die Wasserkrise in bestimmten Regionen sogar verschärfen."
+      ]
+    }
+  ],
+  "whyItMatters": "Wasserknappheit betrifft nicht nur entlegene Regionen, sondern wirkt sich auf die gesamte Gesellschaft aus. Als junge Menschen ist es wichtig zu verstehen, wie globale Ressourcen verwaltet werden und welche Technologien – wie KI – sowohl Lösungen als auch neue Probleme schaffen können.",
+  "glossary": [
+    {
+      "term": "Entsalzung",
+      "definition": "Der Prozess, bei dem Salze und Mineralien aus Meerwasser entfernt werden, um Trinkwasser zu gewinnen."
+    },
+    {
+      "term": "Künstliche Intelligenz (KI)",
+      "definition": "Ein Teilgebiet der Informatik, das darauf abzielt, Maschinen so zu programmieren, dass sie menschenähnliche Aufgaben wie Lernen oder Problemlösen übernehmen können."
+    },
+    {
+      "term": "Rechenzentrum",
+      "definition": "Ein Gebäude, das große Mengen an Computern beherbergt und für die Verarbeitung von Daten und das Training von KI-Systemen genutzt wird."
+    }
+  ],
+  "quiz": {
+    "question": "Was wird laut der Quelle als potenzielles Problem im Zusammenhang mit KI genannt?",
+    "options": [
+      "Dass KI zu viel Wasser in der Landwirtschaft spart.",
+      "Dass die UN-Konferenz nicht regelmäßig stattfinden wird.",
+      "Dass Rechenzentren für KI viel Wasser benötigen und die Krise verschärfen können."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Quelle erwähnt, dass Rechenzentren für KI viel Wasser benötigen und dies die Wasserkrise verschärfen könnte."
+  },
+  "discussion": [
+    "Welche ethischen Grenzen sollte die Entwicklung von KI im Bereich der Ressourcennutzung haben, wenn diese Technologien gleichzeitig neue Umweltbelastungen verursachen?",
+    "Wie kann die internationale Gemeinschaft sicherstellen, dass technologische Fortschritte, wie Entsalzungsanlagen, nicht nur reichen Ländern zugutekommen, sondern auch Entwicklungsländern helfen?"
+  ],
+  "publishedAt": "2026-12-10T17:56:49.629Z",
+  "sources": [
+    {
+      "title": "UN-Konferenz: Mehr sauberes Wasser - auch dank KI?",
+      "url": "https://www.tagesschau.de/ausland/asien/un-wasserkonferenz-106.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wasserknappheit-wie-kann-technologie-helfen-allen-sauberes-w.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Menschen warten in einer Schlange, um Wasser zu holen, was die Wasserknappheit verdeutlicht.",
+    "credit": {
+      "title": "Buckets on queue.jpg",
+      "author": "Starheroine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buckets_on_queue.jpg"
+    }
+  }
+}

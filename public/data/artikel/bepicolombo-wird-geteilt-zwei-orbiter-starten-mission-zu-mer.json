@@ -1,0 +1,86 @@
+{
+  "id": "bepicolombo-wird-geteilt-zwei-orbiter-starten-mission-zu-mer",
+  "category": "astronomie",
+  "title": "BepiColombo wird geteilt: Zwei Orbiter starten Mission zu Merkur",
+  "teaser": "Die Raumsonde BepiColombo wurde erfolgreich in zwei Teile zerlegt. Was bedeutet das für die Erkundung des Merkur?",
+  "tags": [
+    "Weltraumforschung",
+    "Planeten",
+    "Raumfahrt",
+    "Merkur"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die Raumsonde BepiColombo wurde am 10. Dezember 2026 erfolgreich in zwei separate Orbiter geteilt: MPO und Mio.",
+    "Diese Teilung erfolgte durch die Europäische Weltraumorganisation (ESA) und die Japan Aerospace Exploration Agency (JAXA).",
+    "Die ersten Signale der beiden Orbiter bestätigen, dass sie den korrekten Zustand nach der Trennung erreicht haben."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Projekt für Merkur: Was ist BepiColombo?",
+      "paragraphs": [
+        "Stell dir vor, du könntest einen Planeten ganz nah untersuchen, ohne ihn zu berühren. Genau das ist das Ziel der Mission BepiColombo. Es handelt sich um eine internationale Raumsonde, die speziell dafür entwickelt wurde, den Merkur detailliert zu erforschen. Der Merkur ist der innere, felsige Nachbar unseres Planeten Erde. Er ist extrem heiß, hat keine Atmosphäre und ist geologisch sehr anders als unsere Erde.",
+        "BepiColombo ist keine einzelne Sonde, sondern ein komplexes System. Um die nötige Präzision für diese anspruchsvolle Reise zu erreichen, musste das Projekt in zwei spezialisierte Teile aufgeteilt werden. Diese Teilung ist ein wichtiger Schritt, um die Mission erfolgreich fortzusetzen."
+      ]
+    },
+    {
+      "heading": "Die Trennung: MPO und Mio sind unterwegs",
+      "paragraphs": [
+        "Am 10. Dezember 2026 wurde der Vorgang der Trennung erfolgreich abgeschlossen. BepiColombo wurde in zwei separate Orbiter zerlegt. Die ersten beiden sind der Mercury Planetary Orbiter (MPO) und der Mio. Diese beiden Teile stammen von zwei großen Weltraumorganisationen: der European Space Agency (ESA) und der Japan Aerospace Exploration Agency (JAXA).",
+        "Die Tatsache, dass die Trennung funktioniert hat, ist ein großer Erfolg für die Wissenschaft. Die Kontrollzentren haben bereits Signale von beiden Orbiter empfangen. Diese Signale bestätigen, dass MPO und Mio den erwarteten Zustand nach der Trennung erreicht haben. Das bedeutet, die Instrumente und die Steuerung der einzelnen Teile funktionieren nach dem Vorgang einwandfrei."
+      ]
+    }
+  ],
+  "whyItMatters": "Die Erkundung von Planeten wie dem Merkur hilft uns, grundlegende Fragen über die Entstehung von Sonnensystemen und die Bedingungen, die Leben ermöglichen, zu beantworten. Neue Daten über andere Planeten geben uns auch Einblicke in die Entwicklung unseres eigenen Planeten.",
+  "glossary": [
+    {
+      "term": "Orbiter",
+      "definition": "Ein Raumfahrzeug, das eine bestimmte Umlaufbahn um einen Himmelskörper (wie einen Planeten) fliegt und ihn beobachtet."
+    },
+    {
+      "term": "ESA",
+      "definition": "Die European Space Agency, eine europäische Organisation, die sich mit Weltraumforschung und -technologie beschäftigt."
+    },
+    {
+      "term": "JAXA",
+      "definition": "Die Japan Aerospace Exploration Agency, die japanische Weltraumforschungsorganisation."
+    }
+  ],
+  "quiz": {
+    "question": "Welche zwei Orbiter wurden aus der Mission BepiColombo getrennt?",
+    "options": [
+      "Starship und Swift",
+      "Mercury und Planet",
+      "MPO und Mio"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die beiden getrennten Teile sind der Mercury Planetary Orbiter (MPO) und Mio."
+  },
+  "discussion": [
+    "Welche wissenschaftlichen Fragen glaubst du, könnten die detaillierten Daten über den Merkur helfen zu beantworten, die wir über unsere eigene Erde lernen können?",
+    "Wie wichtig ist es bei großen internationalen Projekten wie diesem, dass mehrere Länder (wie Europa und Japan) zusammenarbeiten?"
+  ],
+  "publishedAt": "2026-12-10T17:28:50.193Z",
+  "sources": [
+    {
+      "title": "DO 10.12.2026 – Trennung von BepiColombo wurde erfolgreich durchgeführt",
+      "url": "https://www.raumfahrer.net/do-10-12-2026-trennung-von-bepicolombo-wurde-erfolgreich-durchgefuehrt/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/bepicolombo-wird-geteilt-zwei-orbiter-starten-mission-zu-mer.jpg",
+    "width": 960,
+    "height": 695,
+    "alt": "Die BepiColombo-Mission zur Erkundung des Merkurs in ihrer Startkonfiguration vor dem Start.",
+    "credit": {
+      "title": "BepiColombo spacecraft stack ESA380846.jpg",
+      "author": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_stack_ESA380846.jpg"
+    }
+  }
+}

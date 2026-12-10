@@ -1,0 +1,79 @@
+{
+  "id": "arbeitsunfall-durch-corona-was-muss-bewiesen-werden",
+  "category": "politik",
+  "title": "Arbeitsunfall durch Corona: Was muss bewiesen werden?",
+  "teaser": "Kann eine COVID-19-Infektion als Arbeitsunfall gelten? Das Bundessozialgericht hat klare Regeln festgelegt.",
+  "tags": [
+    "Arbeitsrecht",
+    "Gesundheitsschutz",
+    "Sozialversicherung",
+    "Arbeit"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Eine COVID-19-Infektion gilt nur dann als Arbeitsunfall, wenn bewiesen werden kann, dass die Ansteckung während der Arbeit stattgefunden hat.",
+    "Das Bundessozialgericht verlangt hierfür einen „Vollbeweis“, also eine an Sicherheit grenzende Wahrscheinlichkeit der Infektionskette.",
+    "Ein bloßer Kontakt mit einem erkrankten Kollegen reicht nicht aus, um eine Arbeitsunfallerkennung zu erzwingen."
+  ],
+  "sections": [
+    {
+      "heading": "Der Unterschied zwischen Infektionsgelegenheit und Arbeitsunfall",
+      "paragraphs": [
+        "Wenn du dich mit einem Virus wie SARS-CoV-2 ansteckst, ist das eine medizinische Tatsache. Ob diese Ansteckung aber als Arbeitsunfall gilt, ist eine Frage des Rechts. Das Bundessozialgericht (BSG) hat hierzu sehr klare Kriterien gesetzt.",
+        "Kurz gesagt: Eine Coronainfektion wird nur dann als Arbeitsunfall anerkannt, wenn du beweisen kannst, dass du dich im Rahmen deiner versicherten Tätigkeit angesteckt hast. Das ist ein hoher juristischer Standard."
+      ]
+    },
+    {
+      "heading": "Was das Gericht verlangt: Der Vollbeweis",
+      "paragraphs": [
+        "In einem konkreten Fall ging es um einen Mann, der sich im Jahr 2021 mit COVID-19 infizierte und später unter Long-COVID litt. Er behauptete, er sei sich durch einen Arbeitskollegen angesteckt worden, der am selben Tag positiv getestet wurde.",
+        "Die Krankenkasse und die Berufsgenossenschaft prüften den Fall. Die Gerichte entschieden jedoch, dass dies nicht ausreicht. Ein bloßer Kontakt mit einer positiv getesteten Person belegt nur eine „Infektionsgelegenheit“, nicht aber die tatsächliche Ansteckung während der Arbeit.",
+        "Das BSG betont, dass für die Anerkennung des Arbeitsunfalls ein „Vollbeweis“ nötig ist. Das bedeutet, es muss eine an Sicherheit grenzende Wahrscheinlichkeit dafür bestehen, dass die Infektion während der Arbeit passiert ist. Der Zeitpunkt der Virusaufnahme lässt sich äußerlich nicht feststellen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Urteil zeigt, wie wichtig es ist, bei gesundheitlichen Problemen am Arbeitsplatz präzise zu sein. Es verdeutlicht, dass medizinische Symptome allein nicht ausreichen, um rechtliche Ansprüche durchzusetzen.",
+  "glossary": [
+    {
+      "term": "Arbeitsunfall",
+      "definition": "Eine Erkrankung oder ein Unfall, der im Zusammenhang mit der beruflichen Tätigkeit auftritt und von der gesetzlichen Unfallversicherung abgedeckt ist."
+    },
+    {
+      "term": "SARS-CoV-2",
+      "definition": "Der Name des Virus, das für COVID-19 verantwortlich ist."
+    },
+    {
+      "term": "Long-COVID",
+      "definition": "Ein Zustand, bei dem Symptome einer COVID-19-Infektion lange nach der eigentlichen Erkrankung bestehen bleiben."
+    },
+    {
+      "term": "Vollbeweis",
+      "definition": "Ein rechtlicher Begriff, der eine sehr hohe Beweissicherheit verlangt, oft eine an Sicherheit grenzende Wahrscheinlichkeit."
+    }
+  ],
+  "quiz": {
+    "question": "Welchen Beweisstandard verlangt das Bundessozialgericht, um eine COVID-19-Infektion als Arbeitsunfall anzuerkennen?",
+    "options": [
+      "Einen einfachen Kontakt mit einem Kollegen",
+      "Nur eine Vermutung der Krankenkasse",
+      "Einen Vollbeweis mit an Sicherheit grenzender Wahrscheinlichkeit"
+    ],
+    "answerIndex": 2,
+    "explanation": "Das BSG verlangt den „Vollbeweis“, was eine an Sicherheit grenzende Wahrscheinlichkeit der Infektion während der Arbeit bedeutet."
+  },
+  "discussion": [
+    "Wie sollte das Rechtssystem zukünftig zwischen einer „Infektionsgelegenheit“ und einer tatsächlichen beruflichen Ansteckung unterscheiden, wenn medizinische Beweise schwierig zu erbringen sind?",
+    "Welche Rolle sollte die Arbeitgeberin oder das Unternehmen spielen, um bei Gesundheitsrisiken am Arbeitsplatz eine bessere Dokumentation zu gewährleisten?"
+  ],
+  "publishedAt": "2026-12-10T16:54:52.083Z",
+  "sources": [
+    {
+      "title": "Coronainfektion als Arbeitsunfall: Ansteckung muss nachgewiesen sein",
+      "url": "https://www.aerzteblatt.de/news/coronainfektion-als-arbeitsunfall-ansteckung-muss-nachgewiesen-sein-50876ddd-2cfb-402e-8e5f-e8a6b391898b",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

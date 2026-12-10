@@ -1,0 +1,94 @@
+{
+  "id": "timing-zaehlt-wie-das-gehirn-auf-elektrische-stimulation-rea",
+  "category": "wissenschaft",
+  "title": "Timing zählt: Wie das Gehirn auf elektrische Stimulation reagiert",
+  "teaser": "Nicht jede elektrische Stimulation wirkt gleich. Forscher haben herausgefunden, dass der Zeitpunkt der Stimulation entscheidend für ihren Erfolg ist.",
+  "tags": [
+    "Neurobiologie",
+    "Gehirn",
+    "Neurologie",
+    "Stimulation",
+    "Nervensystem"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Wirkung elektrischer oder magnetischer Stimulation auf das Gehirn ist sehr variabel, selbst wenn die Einstellungen identisch sind.",
+    "Neue Forschung zeigt, dass der Zustand des Gehirns unmittelbar vor der Stimulation einen wichtigen Hinweis darauf gibt, wie die Reaktion ausfallen wird.",
+    "Durch die Abstimmung der Stimulation auf bestimmte Aktivitätsmuster kann die Unvorhersehbarkeit der Behandlung um bis zu 24 % reduziert werden."
+  ],
+  "sections": [
+    {
+      "heading": "Warum ist die Timing-Frage so wichtig?",
+      "paragraphs": [
+        "Elektrische oder magnetische Stimulation ist ein wichtiges Werkzeug in der Neurowissenschaft. Man nutzt sie, um die Nervenzellen im Gehirn zu beeinflussen. Sie wird zur Behandlung verschiedener Erkrankungen eingesetzt, darunter Depressionen, Parkinson oder Epilepsie.",
+        "Das Problem ist: Selbst wenn Forscher exakt denselben Ort mit gleichen Einstellungen stimulieren, kann die Stärke der Gehirnreaktion stark variieren. Diese Unbeständigkeit macht wissenschaftliche Experimente schwer reproduzierbar und Therapien unvorhersehbar."
+      ]
+    },
+    {
+      "heading": "Was haben die Forscher herausgefunden?",
+      "paragraphs": [
+        "Ein Team untersuchte einen großen Datensatz, der Aufzeichnungen von 36 Patienten mit Epilepsie enthielt. Diese Aufzeichnungen wurden während medizinischer Verfahren gemacht, bei denen elektrische Stimulation zur Kartierung des Ursprungs von Anfällen eingesetzt wurde.",
+        "Die Wissenschaftler analysierten Daten von rund 320 Sitzungen, was über 10.000 einzelne Stimulationen umfasste. Sie prüften dabei 125 verschiedene Maße der Gehirnaktivität, die direkt vor jeder Stimulation gemessen wurden. Dazu gehörten, wie gut verschiedene Gehirnnetzwerke synchron waren oder wie komplex ihre elektrischen Signale waren."
+      ]
+    },
+    {
+      "heading": "Der Schlüssel liegt im Gesamtbild des Gehirns",
+      "paragraphs": [
+        "Die Analyse ergab, dass Muster der Aktivität im gesamten Gehirn deutlich besser darin waren, die Reaktion auf die Stimulation vorherzusagen, als Aufzeichnungen von nur einem einzelnen Punkt. Besonders gut waren die Vorhersagen, wenn die Stimulation Netzwerke betraf, die für Sinnesverarbeitung, Bewegung und Sehen zuständig sind.",
+        "Wenn die Forscher die Analyse auf spezifische Aktivitätsmuster eingrenzten, sank die Schwankungsbreite der Reaktionen um bis zu 24 %. Das deutet darauf hin, dass die Wahl des richtigen Zeitpunkts – basierend auf dem aktuellen Zustand des Gehirns – zukünftige Behandlungen stabiler machen kann."
+      ]
+    }
+  ],
+  "whyItMatters": "Wenn du dich später mit Gesundheit oder Forschung beschäftigst, ist es wichtig zu wissen, dass Medizin nicht immer eine einmalige Lösung ist. Dieses Wissen zeigt, dass Therapieansätze immer an den individuellen Zustand angepasst werden müssen, um wirklich zu wirken.",
+  "glossary": [
+    {
+      "term": "Stimulation",
+      "definition": "Die gezielte Anwendung von elektrischen oder magnetischen Feldern, um die Nervenzellen im Gehirn zu beeinflussen."
+    },
+    {
+      "term": "EEG (Elektroenzephalogramm)",
+      "definition": "Eine Messung der elektrischen Aktivität der Gehirnzellen, die man extern auf der Kopfhaut messen kann."
+    },
+    {
+      "term": "Intrakranielle Aufnahmen (SEEG)",
+      "definition": "Aufnahmen, die direkt im Gehirn gemacht werden, um die Aktivität sehr genau zu erfassen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Beobachtung machte die Studie bezüglich der Vorhersagekraft der Gehirnaktivität?",
+    "options": [
+      "Aufzeichnungen von nur einem einzigen Gehirnpunkt waren immer genauer als Gesamtnetzwerk-Messungen.",
+      "Die Vorhersage war nur möglich, wenn die Stimulation außerhalb des Körpers erfolgte.",
+      "Muster der Aktivität im gesamten Gehirn waren besser darin, die Stimulation zu vorhersagen als Einzelpunkt-Messungen."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Analyse ergab, dass Muster der Aktivität im gesamten Gehirn deutlich besser darin waren, die Reaktion auf die Stimulation vorherzusagen, als Aufzeichnungen von nur einem einzelnen Punkt."
+  },
+  "discussion": [
+    "Wie könnte die Technologie, die den aktuellen Zustand des Gehirns misst, in der alltäglichen Gesundheitsvorsorge eingesetzt werden, um präventive Maßnahmen zu optimieren?",
+    "Welche ethischen Fragen entstehen, wenn medizinische Behandlungen nicht mehr auf festen Protokollen, sondern auf dem dynamischen Zustand des Patienten basieren?"
+  ],
+  "publishedAt": "2026-12-10T17:42:00.986Z",
+  "sources": [
+    {
+      "title": "The secret to better brain stimulation may be all in the timing",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/timing-zaehlt-wie-das-gehirn-auf-elektrische-stimulation-rea.jpg",
+    "width": 960,
+    "height": 425,
+    "alt": "Modell zur Darstellung der Wirkung elektrischer Stimulation im Gehirn eines Patienten.",
+    "credit": {
+      "title": "A model for the effect of electrical stimulation in a patient's brain.jpg",
+      "author": "Shamir R, Noecker A and McIntyre C",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_model_for_the_effect_of_electrical_stimulation_in_a_patient%27s_brain.jpg"
+    }
+  }
+}

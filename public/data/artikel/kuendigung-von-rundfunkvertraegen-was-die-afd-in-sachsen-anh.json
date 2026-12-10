@@ -1,0 +1,81 @@
+{
+  "id": "kuendigung-von-rundfunkvertraegen-was-die-afd-in-sachsen-anh",
+  "category": "politik",
+  "title": "Kündigung von Rundfunkverträgen: Was die AfD in Sachsen-Anhalt plant",
+  "teaser": "Die AfD will die Medienstaatsverträge in Sachsen-Anhalt kündigen. Was bedeutet das für den öffentlich-rechtlichen Rundfunk und die deutsche Demokratie?",
+  "tags": [
+    "Medien",
+    "Regionale Politik",
+    "Öffentlich-Rechtlicher Rundfunk",
+    "Verfassung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die AfD in Sachsen-Anhalt hat einen Antrag im Landtag eingereicht, um die Medienstaatsverträge des öffentlich-rechtlichen Rundfunks zu kündigen, und zwar bis Ende 2029.",
+    "Kritiker aus dem Rundfunk (MDR) und dem Journalisten-Verband (DJV) warnen davor, da der öffentlich-rechtliche Rundfunk als wichtige Säule der Demokratie gilt.",
+    "Grundsätzlich ist eine einfache Abschaltung nicht möglich, da das Grundgesetz einen staatsfernen Rundfunkauftrag vorsieht, den die AfD durch ein eigenes Modell ersetzen möchte."
+  ],
+  "sections": [
+    {
+      "heading": "Was die AfD in Sachsen-Anhalt vorhat",
+      "paragraphs": [
+        "Die AfD-Landesregierung in Sachsen-Anhalt hat einen Schritt unternommen, der die Grundlage des öffentlich-rechtlichen Rundfunks (ÖRR) in Frage stellt. Die Fraktion hat im Landtag einen Antrag eingereicht, der die Kündigung der Medienstaatsverträge vorsieht. Diese Verträge sind die rechtliche Basis für den ÖRR in Deutschland.",
+        "Der Antrag sieht vor, diese Verträge bis zum Ende des Jahres 2029 zu kündigen. Zusätzlich soll eine Kommission eingerichtet werden, die offene rechtliche und sachliche Fragen klärt und die Neuaufstellung des ÖRR vorbereitet. Die Verträge regeln unter anderem, wer den Rundfunkbeitrag zahlen muss und wie die Einnahmen verteilt werden."
+      ]
+    },
+    {
+      "heading": "Warum Kritiker Alarm schlagen",
+      "paragraphs": [
+        "Die Pläne stoßen auf scharfe Kritik. Der Mitteldeutsche Rundfunk (MDR), der in Sachsen-Anhalt aktiv ist, sieht die Kündigung als falsch an. Der MDR betont, dass der öffentlich-rechtliche Rundfunk ein „tragender Teil der demokratischen Infrastruktur in Deutschland“ sei. Bei einer Kündigung müssten regionale Angebote, wie die Fernsehsendung „Sachsen-Anhalt heute“, eingestellt werden.",
+        "Auch der Deutsche Journalisten-Verband (DJV) kritisiert das Vorhaben scharf. Der DJV fordert den Landtag auf, den Antrag zurückzuweisen, da eine solche Kündigung „an einer tragenden Säule unserer Demokratie rüttelt“. Sie betonen, dass gerade in Zeiten von Desinformation ein unabhängiger Rundfunk wichtig sei."
+      ]
+    },
+    {
+      "heading": "Die rechtlichen Hürden für die AfD-Pläne",
+      "paragraphs": [
+        "Dennoch ist eine einfache Abschaltung des ÖRR nicht möglich. Das Grundgesetz schreibt zwar keine spezifische Organisationsform vor, verlangt aber einen funktionsfähigen, staatsfernen Rundfunk, der zur Meinungsvielfalt beiträgt. Die AfD möchte die jetzige Struktur von ARD, ZDF und Deutschlandradio durch einen kleineren „Grundfunk“ ersetzen, der sich auf Nachrichten, Bildung und Verbraucherschutz konzentrieren soll.",
+        "Ob dieses neue Modell den Vorgaben des Bundesverfassungsgerichts genügt, ist noch nicht abschließend geklärt. Die AfD benötigt für die Kündigung eine Mehrheit im Landtag, die sie allein nicht besitzt."
+      ]
+    }
+  ],
+  "whyItMatters": "Das Thema zeigt, wie wichtig die staatlich geförderte Medienlandschaft für demokratische Debatten ist. Wenn du dich politisch informierst, ist es entscheidend zu wissen, welche Medien die Meinungsbildung beeinflussen und wie diese finanziert werden.",
+  "glossary": [
+    {
+      "term": "Öffentlich-rechtlicher Rundfunk (ÖRR)",
+      "definition": "Rundfunk, der von staatlicher Seite gefördert wird und sich der Vielfalt der Meinungen verschrieben hat, wie z.B. ARD oder ZDF."
+    },
+    {
+      "term": "Medienstaatsvertrag",
+      "definition": "Ein Vertrag, der die rechtlichen Rahmenbedingungen für die Arbeit und Finanzierung der öffentlich-rechtlichen Sender festlegt."
+    },
+    {
+      "term": "Grundgesetz",
+      "definition": "Das oberste Gesetz in Deutschland, das die grundlegenden Rechte und die Struktur des Staates festlegt."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Organisationen haben die Pläne der AfD in Sachsen-Anhalt scharf kritisiert?",
+    "options": [
+      "Die ARD und das ZDF",
+      "Der Mitteldeutsche Rundfunk (MDR) und der Deutsche Journalisten-Verband (DJV)",
+      "Das Bundesverfassungsgericht und das Finanzministerium"
+    ],
+    "answerIndex": 1,
+    "explanation": "Der MDR und der DJV äußerten scharfe Kritik am Vorhaben der AfD."
+  },
+  "discussion": [
+    "Wie balanciert man das Bedürfnis nach staatlicher Förderung von Medien mit dem Wunsch nach freier und vielfältiger Meinungsbildung?",
+    "Welche Rolle sollte ein öffentlich-rechtlicher Rundfunk in einer Gesellschaft spielen, die von Desinformation betroffen ist?"
+  ],
+  "publishedAt": "2026-12-10T17:49:23.904Z",
+  "sources": [
+    {
+      "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

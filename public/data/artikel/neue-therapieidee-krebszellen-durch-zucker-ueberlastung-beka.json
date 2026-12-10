@@ -1,0 +1,93 @@
+{
+  "id": "neue-therapieidee-krebszellen-durch-zucker-ueberlastung-beka",
+  "category": "medizin",
+  "title": "Neue Therapieidee: Krebszellen durch Zucker-Überlastung bekämpfen",
+  "teaser": "Wissenschaftler haben einen neuen Ansatz gefunden, um Krebszellen gezielt abzutöten. Statt sie zu verhungern, wird ihr Stoffwechsel manipuliert.",
+  "tags": [
+    "Krebsforschung",
+    "Stoffwechsel",
+    "Biologie"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Forscher entwickelten ein experimentelles Medikament, das Krebszellen zwingt, extrem viel Zucker zu verstoffwechseln.",
+    "Gleichzeitig wird die Fähigkeit der Zellen blockiert, Fett zur Energiegewinnung zu nutzen.",
+    "Diese doppelte metabolische Belastung kann Krebszellen abtöten, während gesunde Zellen weitgehend verschont bleiben."
+  ],
+  "sections": [
+    {
+      "heading": "Krebszellen: Ein Zucker-Hunger",
+      "paragraphs": [
+        "Krebszellen wachsen extrem schnell. Um diesen rasanten Prozess zu betreiben, benötigen sie enorme Energiemengen. Dabei stellen sie sich als besonders auf Zucker angewiesen heraus. Dieser Stoffwechsel macht sie zu einem potenziellen Angriffspunkt für neue Krebsbehandlungen.",
+        "Bisherige Forschung konzentrierte sich oft darauf, Krebszellen durch die Verknappung von Zucker zu schwächen. Nun zeigen neue Ergebnisse jedoch, dass ein umgekehrtes Vorgehen – die Überlastung des Zuckers – eine überraschend wirksame Methode sein kann."
+      ]
+    },
+    {
+      "heading": "Der Doppelangriff auf den Energiestoffwechsel",
+      "paragraphs": [
+        "Ein Forschungsteam von der University of Texas at Austin hat ein experimentelles Medikament entwickelt. Dieses besteht aus zwei Komponenten, die zusammenwirken, um den Stoffwechsel der Krebszellen zu stören. Das Medikament erzwingt, dass die Zellen deutlich mehr Zucker abbauen als gewöhnlich.",
+        "Gleichzeitig wird ein Prozess blockiert, der es den Zellen erlauben würde, Fett als alternative Energiequelle zu nutzen. Durch diese Kombination entsteht ein massiver metabolischer Stress, den viele Krebszellen nicht überleben können.",
+        "In Tierversuchen mit aggressiver Melanom-Art (einer Hautkrebsform) zeigte die Behandlung, dass sie die meisten Krebszellen abtötete, ohne gesunde Zellen stark zu beeinträchtigen. Das Medikament wirkt also sehr selektiv."
+      ]
+    },
+    {
+      "heading": "Kleiner und zielgerichteter als herkömmliche Therapien",
+      "paragraphs": [
+        "Ein aktueller Ansatz in der Krebsmedizin sind sogenannte Antikörper-Wirkstoff-Konjugate (ADCs). Diese nutzen Antikörper, um spezifische Ziele auf Krebszellen zu erkennen und Chemotherapie direkt dorthin zu liefern. Allerdings sind diese Antikörper recht groß und können nur Proteine an der Zelloberfläche erreichen.",
+        "Das neu entwickelte chemische Molekül könnte eine kleinere und einfacher herzustellende Alternative darstellen. Weil es kleiner ist, kann es auch Proteine ansteuern, die sich *innerhalb* der Zellen befinden. Die Forscher sehen darin eine chemische Entsprechung zu den ADCs, die potenziell erweiterte Anwendungsbereiche haben könnte."
+      ]
+    }
+  ],
+  "whyItMatters": "Für junge Menschen ist das Thema relevant, weil es zeigt, wie Wissenschaft ständig neue Wege findet, um Krankheiten besser zu bekämpfen. Neue Therapien können die Behandlungsmöglichkeiten erweitern und die Nebenwirkungen reduzieren. Es geht darum, wie wir komplexe biologische Prozesse verstehen und nutzen können.",
+  "glossary": [
+    {
+      "term": "Glykolyse",
+      "definition": "Ein Stoffwechselprozess, bei dem Zucker (Glukose) in kleineren Molekülen zerlegt wird, um Energie zu gewinnen."
+    },
+    {
+      "term": "Metabolischer Stress",
+      "definition": "Ein Zustand, bei dem die Zellen durch eine Überlastung oder Störung ihrer normalen Stoffwechselprozesse geschwächt werden."
+    },
+    {
+      "term": "Melanom",
+      "definition": "Eine aggressive Form des Hautkrebses, die aus den Zellen der Haut entsteht, die für Farbe verantwortlich sind."
+    }
+  ],
+  "quiz": {
+    "question": "Was macht das experimentelle Medikament, um Krebszellen zu schwächen?",
+    "options": [
+      "Es blockiert alle Energiequellen gleichzeitig, um die Zelle zu verhungern.",
+      "Es zwingt die Krebszellen, mehr Zucker abzubauen und verhindert gleichzeitig die Nutzung von Fett als Energiequelle.",
+      "Es zerstört die Zellwand direkt, um die Krebszellen physisch zu sprengen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Quelle beschreibt einen doppelten Mechanismus: Zucker-Überlastung und Blockade der Fettverbrennung."
+  },
+  "discussion": [
+    "Welche ethischen Fragen entstehen, wenn Medikamente so gezielt Stoffwechselprozesse auf molekularer Ebene beeinflussen?",
+    "Wie könnte die Entwicklung von „elektrophile-drug conjugates“ (EDCs) die Medizin jenseits der Krebsbehandlung verändern?"
+  ],
+  "publishedAt": "2026-12-10T17:01:37.651Z",
+  "sources": [
+    {
+      "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/neue-therapieidee-krebszellen-durch-zucker-ueberlastung-beka.jpg",
+    "width": 960,
+    "height": 777,
+    "alt": "Schema des KEAP1/NRF2-Signalwegs, der auf oxidativen und metabolischen Stress reagiert.",
+    "credit": {
+      "title": "Inputs and outputs of KEAP1 NRF2 pathway.jpg",
+      "author": "Warren L. Wu and Thales Papagiannakopoulos",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inputs_and_outputs_of_KEAP1_NRF2_pathway.jpg"
+    }
+  }
+}
