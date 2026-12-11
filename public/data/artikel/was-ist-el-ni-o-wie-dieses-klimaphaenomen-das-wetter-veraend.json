@@ -1,0 +1,87 @@
+{
+  "id": "was-ist-el-ni-o-wie-dieses-klimaphaenomen-das-wetter-veraend",
+  "category": "wissenschaft",
+  "title": "Was ist El Niño? Wie dieses Klimaphänomen das Wetter verändert",
+  "teaser": "El Niño ist ein natürliches Wetterphänomen, das globale Auswirkungen hat. Er erfährst, wie es entsteht und welche Folgen es für unser Klima haben kann.",
+  "tags": [
+    "Klima",
+    "Wetter",
+    "Ozean",
+    "Extreme Wetterereignisse"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "El Niño ist ein Klimaphänomen im Pazifik, das zu erhöhten Meerestemperaturen führt und weltweit Wetterextreme auslöst.",
+    "Es kann Dürren, Hitzewellen und Überschwemmungen verursachen und die Ernteerträge stark beeinträchtigen.",
+    "Dieses natürliche Phänomen verstärkt die Auswirkungen des menschengemachten Klimawandels."
+  ],
+  "sections": [
+    {
+      "heading": "Der Pazifik wird zur „globalen Heizung“",
+      "paragraphs": [
+        "Stell dir vor, das Meer im Pazifik wird ungewöhnlich warm. Genau das ist im Kern von El Niño. Es handelt sich um ein natürliches Klimaphänomen, das riesige Auswirkungen auf das globale Wetter hat. Wenn sich diese Erwärmung stark entwickelt – wie bei sogenannten „Super-El-Niño“-Phasen – kann das zu extremen Wetterereignissen weltweit führen.",
+        "Das Phänomen verändert die atmosphärischen Muster über dem Meer. Diese Veränderung wirkt sich weit über den Pazifik hinaus aus. Es kann beispielsweise zu Dürren in einer Region und gleichzeitig zu starken Regenfällen in einer anderen Region kommen."
+      ]
+    },
+    {
+      "heading": "Welche Folgen hat ein starkes El Niño?",
+      "paragraphs": [
+        "Die Auswirkungen sind vielfältig und können sehr gravierend sein. Wenn beispielsweise Südostasien von El Niño betroffen ist, führt die Trockenheit zu Ernteeinbußen. Studien zeigen, dass die landwirtschaftliche Produktion in stark betroffenen Jahren um rund zehn Prozent sinken kann, besonders beim Reisanbau, der stark von Niederschlägen abhängt.",
+        "Die Folgen sind nicht nur landwirtschaftlicher Natur. Die erhöhte Hitze kann zu gefährlichen Temperaturen führen; in Bangkok wurden beispielsweise Tage mit gefühlten Temperaturen über 50 Grad gemessen. Zudem verschärft die Trockenheit Waldbrände, wie in Indonesien, wo durch die Dürre fast neun Millionen Hektar Land beschädigt wurden. Diese Brände setzen große Mengen an Feinstaub frei, was die Atemwege der Menschen in Nachbarländern belastet.",
+        "El Niño beeinflusst auch die Energieversorgung. In Ländern, die stark auf Wasserkraft setzen, kann niedriger Wasserstand die Stromproduktion senken. Hinzu kommt, dass die Wetterextreme den Strombedarf erhöhen, weil Klimaanlagen länger laufen. Das kann zu steigenden Strompreisen führen."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Menschen sind du und deine Generation von den Folgen des Klimawandels am stärksten betroffen. El Niño zeigt, wie natürliche Prozesse und der globale Klimawandel zusammenwirken und wie schnell sich Wetterextreme entwickeln können. Dieses Wissen hilft dir zu verstehen, warum Wetterphänomene so wichtig sind.",
+  "glossary": [
+    {
+      "term": "Klimaphänomen",
+      "definition": "Ein langfristiger Zustand oder eine Entwicklung im Klima, wie zum Beispiel eine anhaltende Erwärmung oder eine Verschiebung der Wettermuster."
+    },
+    {
+      "term": "Dürre",
+      "definition": "Ein längerer Zeitraum, in dem es kaum oder gar nicht regnet, was zu Wassermangel führt."
+    },
+    {
+      "term": "Feinstaubpartikel",
+      "definition": "Sehr kleine Partikel in der Luft, die durch Brände oder Industrie entstehen und gesundheitsschädlich für die Atemwege sind."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Folge von El Niño wird in Südostasien besonders stark durch den Wassermangel beeinflusst?",
+    "options": [
+      "Die landwirtschaftliche Produktion",
+      "Die Reduzierung der globalen Meerestemperatur",
+      "Die Erzeugung von Windkraft durch Monsunwinde"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die landwirtschaftliche Produktion, besonders beim Reisanbau, leidet stark unter dem Wassermangel, der durch El Niño verursacht wird."
+  },
+  "discussion": [
+    "Wie können Staaten, die stark von Landwirtschaft abhängig sind, sich langfristig gegen die Auswirkungen von extremen Wetterlagen wie Dürren oder Überschwemmungen absichern?",
+    "Welche Rolle spielen natürliche Klimaphänomene wie El Niño im Vergleich zu den Auswirkungen des menschgemachten Klimawandels, wenn es um die Prognose von Wetterextremen geht?"
+  ],
+  "publishedAt": "2026-12-11T18:27:00.607Z",
+  "sources": [
+    {
+      "title": "Wie stark El Niño jetzt schon wirkt - und was noch droht",
+      "url": "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/was-ist-el-ni-o-wie-dieses-klimaphaenomen-das-wetter-veraend.jpg",
+    "width": 960,
+    "height": 474,
+    "alt": "Satellitenkarten zeigen Meeresspiegelanstieg im Pazifik während El-Niño-Ereignissen.",
+    "credit": {
+      "title": "Comparing Sea Level During El Niño Events (PIA26099).jpg",
+      "author": "NASA Jet Propulsion Laboratory / NASA/JPL-Caltech",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparing_Sea_Level_During_El_Ni%C3%B1o_Events_(PIA26099).jpg"
+    }
+  }
+}

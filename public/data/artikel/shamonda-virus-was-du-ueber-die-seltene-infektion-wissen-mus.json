@@ -1,0 +1,85 @@
+{
+  "id": "shamonda-virus-was-du-ueber-die-seltene-infektion-wissen-mus",
+  "category": "medizin",
+  "title": "Shamonda-Virus: Was du über die seltene Infektion wissen musst",
+  "teaser": "Ein unbekanntes Virus, das hauptsächlich Tiere befällt, wird nun auch beim Menschen diskutiert. Wir erklären dir, was hinter den neuen Befunden steckt.",
+  "tags": [
+    "Infektionskrankheit",
+    "Epidemiologie",
+    "Viren",
+    "Gesundheit"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das Shamonda-Virus (SHAV) ist ein Arbovirus, das hauptsächlich Tiere befällt und durch blutsaugende Gnitzen übertragen wird.",
+    "Eine Studie in Bayern ergab, dass in 5 von 1.440 Blutspenderproben Antikörper gegen SHAV nachgewiesen wurden, was auf seltene Mensch-Infektionen hindeutet.",
+    "Experten raten Ärzte, bei schweren neurologischen Krankheitsverläufen, besonders im Sommer und Frühherbst, eine SHAV-Infektion abzuklären."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist das Shamonda-Virus (SHAV)?",
+      "paragraphs": [
+        "Das Shamonda-Virus (SHAV) gehört zu den Arboviren. Das bedeutet, es wird durch Arthropoden – also Gliederfüßer wie Mücken oder in diesem Fall Gnitzen – auf den Menschen oder Tiere übertragen. Es ist seit den 1960er Jahren bekannt und wurde erstmals in Nigeria identifiziert.",
+        "Die Übertragung erfolgt laut Wissenschaftlern hauptsächlich durch blutsaugende Gnitzen der Gattung *Culicoides*. Bisher galt SHAV vor allem als eine Tierkrankheit, die bei Rindern in Afrika und Japan beobachtet wurde. Bei Tieren wie Rindern, Schafen und Ziegen verursacht es meist milde Symptome wie Fieber oder Durchfall."
+      ]
+    },
+    {
+      "heading": "Neue Hinweise auf Mensch-Infektionen",
+      "paragraphs": [
+        "Die aktuelle Diskussion dreht sich um neue Befunde in Deutschland. Eine Seroprävalenzstudie des Friedrich-Loeffler-Instituts (FLI) untersuchte Blutproben von Spendern aus Bayern im September 2026. Dabei stellten die Forschenden in 5 von 1.440 Proben (also 0,35 %) Antikörper gegen SHAV fest.",
+        "Dies deutet darauf hin, dass auch Menschen, die nicht unbedingt immungesund sind, infiziert werden können. Zuvor war man aufgrund eines weltweit ersten Falles in Frankreich, bei dem ein stark immungeschwächter Patient eine Enzephalitis (eine Entzündung des Gehirns) entwickelte und starb, von einem „seltenen Ausnahmefall“ ausgegangen."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für dich?",
+      "paragraphs": [
+        "Das Robert-Koch-Institut (RKI) bittet Ärztinnen und Ärzte daher um erhöhte Aufmerksamkeit. Es wird empfohlen, bei unklaren Fällen von schweren neurologischen Krankheitsverläufen, besonders im Sommer und Frühherbst, eine SHAV-Infektion abzuklären. Auch die gesundheitliche Situation von Schwangeren ist noch unklar, obwohl das Virus bei trächtigen Tieren Fehlbildungen verursachen kann.",
+        "Wichtig ist zu wissen: Es gibt aktuell keine Hinweise darauf, dass das Virus über Blutprodukte oder kontaminierte Lebensmittel übertragen wird. Experten vermuten, dass die Gnitzen weiterhin der wahrscheinlichste Überträger sind."
+      ]
+    }
+  ],
+  "whyItMatters": "Da Viren ständig neue Wege finden, sich zu verbreiten, ist es wichtig zu wissen, welche Krankheiten gerade in der Region auftauchen. Auch wenn SHAV derzeit kein großes Bevölkerungsrisiko darstellt, hilft dir das Wissen, bei gesundheitlichen Auffälligkeiten informiert zu sein.",
+  "glossary": [
+    {
+      "term": "Arbovirus",
+      "definition": "Ein Virus, das durch Arthropoden, also blutsaugende Insekten wie Gnitzen, übertragen wird."
+    },
+    {
+      "term": "Seroprävalenzstudie",
+      "definition": "Eine Untersuchung, bei der geprüft wird, wie verbreitet die Immunität (Antikörper) gegen eine bestimmte Krankheit in einer Bevölkerung ist."
+    },
+    {
+      "term": "Enzephalitis",
+      "definition": "Eine Entzündung des Gehirns."
+    },
+    {
+      "term": "Gnitzen",
+      "definition": "Eine Art von kleinem, blutsaugendem Insekt, das als Überträger des Virus gilt."
+    }
+  ],
+  "quiz": {
+    "question": "Wie viele Antikörper gegen SHAV wurden in der untersuchten Blutprobe von Bayern gefunden?",
+    "options": [
+      "5",
+      "1,440",
+      "0,35"
+    ],
+    "answerIndex": 0,
+    "explanation": "In 5 von 1.440 Proben wurde die Antikörperpräsenz festgestellt."
+  },
+  "discussion": [
+    "Wie können wissenschaftliche Untersuchungen in kleinen Stichproben helfen, das Risiko einer seltenen Infektionskrankheit in einer ganzen Region einzuschätzen?",
+    "Welche Rolle spielen in der öffentlichen Gesundheit die Meldepflichten für Tierkrankheiten, wenn diese potenziell auf den Menschen übertragen werden können?"
+  ],
+  "publishedAt": "2026-12-11T18:11:30.133Z",
+  "sources": [
+    {
+      "title": "Shamonda-Virus: Offenbar sehr selten Infektionen bei Menschen in Deutschland",
+      "url": "https://www.aerzteblatt.de/news/shamonda-virus-offenbar-sehr-selten-infektionen-bei-menschen-in-deutschland-8709e29d-43f9-438f-8eb6-1c12a48e4b6f",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

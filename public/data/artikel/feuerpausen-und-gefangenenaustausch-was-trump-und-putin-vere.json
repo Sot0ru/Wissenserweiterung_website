@@ -1,0 +1,88 @@
+{
+  "id": "feuerpausen-und-gefangenenaustausch-was-trump-und-putin-vere",
+  "category": "politik",
+  "title": "Feuerpausen und Gefangenenaustausch: Was Trump und Putin vereinbart haben",
+  "teaser": "Nach Angaben von Donald Trump gab es Gespräche zwischen ihm und Wladimir Putin über Waffenruhen im Krieg gegen die Ukraine. Welche konkreten Vereinbarungen wurden getroffen?",
+  "tags": [
+    "Internationales Recht",
+    "Geopolitik",
+    "Konfliktlösung",
+    "Diplomatie"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Laut Donald Trump stimmte Wladimir Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zu.",
+    "Zusätzlich sollen 3.404 Gefangene – je zur Hälfte aus Russland und der Ukraine – ausgetauscht werden.",
+    "Der Kreml bestätigte das Telefonat als konstruktiv, während die Ukraine bislang keine Stellungnahme abgegeben hat."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Telefonat mit großen Auswirkungen",
+      "paragraphs": [
+        "Der US-Präsident Donald Trump gab bekannt, dass er ein „sehr produktives“ Telefonat mit dem russischen Präsidenten Wladimir Putin geführt habe. In diesem Gespräch sollen Vereinbarungen über zeitlich begrenzte Waffenruhen im Krieg gegen die Ukraine getroffen worden sein.",
+        "Trump teilte auf seiner Plattform Truth Social mit, dass es zu einer Waffenruhe vom 31. Dezember bis zum 2. Januar sowie erneut vom 6. bis zum 8. Januar kommen würde. Auch eine Waffenruhe für den 24., 25. und 26. Dezember wird in Betracht gezogen.",
+        "Der Kreml hat das Gespräch bestätigt und es als konstruktiv beschrieben. Laut offiziellen Mitteilungen dauerte das Gespräch 45 Minuten und wurde von Putin initiiert."
+      ]
+    },
+    {
+      "heading": "Gefangenenaustausch und der Wunsch nach Frieden",
+      "paragraphs": [
+        "Über die Waffenruhen hinaus wurden auch Details für einen Gefangenenaustausch besprochen. Die beiden Staatschefs einigten sich dabei auf den Austausch von 3.404 Gefangenen, wobei die Hälfte aus Russland und die andere Hälfte aus der Ukraine stammen soll.",
+        "Das erklärte Ziel dieser Schritte sei es, „diesen absurden, blutigen Krieg so schnell wie möglich zu beenden“ und „alle Gefangenen nach Hause zu bringen“.",
+        "Es ist wichtig zu wissen, dass die letzte flächendeckende Waffenruhe im Mai stattfand, allerdings gab es damals Vorwürfe von Verstößen gegen diese Vereinbarung von beiden Seiten."
+      ]
+    }
+  ],
+  "whyItMatters": "Internationale Konflikte wie der Krieg in der Ukraine zeigen, wie wichtig Diplomatie ist. Wenn Politiker sich treffen, können sie versuchen, Konflikte zu entschärfen, auch wenn die Umsetzung schwierig ist.",
+  "glossary": [
+    {
+      "term": "Waffenruhe",
+      "definition": "Eine vorübergehende Einstellung der Kampfhandlungen zwischen Kriegsparteien."
+    },
+    {
+      "term": "Diplomatie",
+      "definition": "Die Kunst und Praxis, internationale Beziehungen durch Verhandlungen und Gespräche zu regeln, statt durch Gewalt."
+    },
+    {
+      "term": "Kreml",
+      "definition": "Der Name des offiziellen Regierungssitzes Russlands in Moskau."
+    }
+  ],
+  "quiz": {
+    "question": "Wie viele Gefangene sollen laut Trump ausgetauscht werden?",
+    "options": [
+      "3.404",
+      "2.000",
+      "4.500"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Quelle nennt eine Vereinbarung über den Austausch von 3.404 Gefangenen, je zur Hälfte aus Russland und der Ukraine."
+  },
+  "discussion": [
+    "Welche Rolle spielt die persönliche Beziehung zwischen Staatschefs bei der Entschärfung großer internationaler Konflikte?",
+    "Ist eine Waffenruhe ohne eine umfassende politische Lösung langfristig zielführend?"
+  ],
+  "publishedAt": "2026-12-11T18:47:20.518Z",
+  "sources": [
+    {
+      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/feuerpausen-und-gefangenenaustausch-was-trump-und-putin-vere.jpg",
+    "width": 960,
+    "height": 592,
+    "alt": "Donald Trump und Wladimir Putin treffen sich auf dem Gipfeltreffen in Helsinki 2018.",
+    "credit": {
+      "title": "President Donald Trump and President Vladimir Putin meet in Helsinki.jpg",
+      "author": "Russian Presidential Executive Office",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_and_President_Vladimir_Putin_meet_in_Helsinki.jpg"
+    }
+  }
+}
