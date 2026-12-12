@@ -1,0 +1,88 @@
+{
+  "id": "ki-und-mathematik-wie-kuenstliche-intelligenz-die-forschung-",
+  "category": "wissenschaft",
+  "title": "KI und Mathematik: Wie künstliche Intelligenz die Forschung verändert",
+  "teaser": "Können Maschinen die größten mathematischen Probleme lösen? Experten sind gespalten, ob KI ein Fortschritt oder eine Gefahr für das menschliche Denken darstellt.",
+  "tags": [
+    "Technologie",
+    "Künstliche Intelligenz",
+    "Logik",
+    "Forschung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "KI-Systeme sind in der Lage, komplexe mathematische Beweise eigenständig zu entwickeln und zu überprüfen, was die Forschung beschleunigt.",
+    "Einige Experten sehen darin eine enorme Chance, während andere befürchten, dass das langsame, tiefgründige Nachdenken verloren geht.",
+    "Die zentrale Herausforderung liegt nun darin, die von KI erzeugten Ergebnisse nicht nur zu finden, sondern auch wirklich zu verstehen."
+  ],
+  "sections": [
+    {
+      "heading": "KI als mathematischer Turbo: Neue Möglichkeiten in der Forschung",
+      "paragraphs": [
+        "Die Mathematik steht vor einem tiefgreifenden Wandel, angetrieben durch moderne Künstliche Intelligenz (KI). Immer mehr KI-Systeme können eigenständig Beweise für große, jahrhundertelang ungelöste Probleme erarbeiten. Dies führt zu einer rasanten Beschleunigung der wissenschaftlichen Entdeckungen.",
+        "Einige Mathematiker erleben diese Entwicklung euphorisch. Sie berichten, dass KI ihnen hilft, sich nicht mehr in langen, technischen Beweisen zu verlieren. Während eines Beispiels konnte ein KI-Modell einen Beweis in nur 16 Minuten liefern, was selbst Fachleute überraschte.",
+        "Die KI arbeitet hier nicht nur als Rechner. Sie entwickelt Argumente und übersetzt diese in einen Code, der automatisch kontrolliert werden kann. Das ermöglicht es, dass Ergebnisse viel schneller gefunden werden, als es früher möglich war."
+      ]
+    },
+    {
+      "heading": "Die große Debatte: Entdeckung oder nur Berechnung?",
+      "paragraphs": [
+        "Doch nicht alle sind begeistert. Die mathematische Gemeinschaft ist stark gespalten. Während manche die KI als mächtiges Werkzeug begrüßen, warnen andere davor, dass die KI die Kernaufgabe des Mathematikers – die eigentliche Entdeckung – übernimmt.",
+        "Einige Experten betonen, dass die wahre Leistung in der menschlichen Reflexion liegt. Sie argumentieren, dass der Prozess des langen Grübelns und Feststeckens ein wichtiger Teil des Erkenntnisgewinns ist. Ein Beweis ist nur dann wirklich wertvoll, wenn er verstanden wird.",
+        "Die Gefahr ist, dass durch die Masse an KI-generierten Ergebnissen die Fachleute einfach nicht mehr hinterherkommen, sie zu prüfen und zu verstehen. Die Fähigkeit, komplexe Ideen zu strukturieren und zu verständlich zu machen, bleibt eine zentrale menschliche Leistung, selbst wenn die KI die ersten Schritte macht."
+      ]
+    }
+  ],
+  "whyItMatters": "Für dich bedeutet das, dass die Art und Weise, wie Wissen entsteht, sich fundamental ändert. Du lernst, dass es nicht nur darum geht, Fakten zu kennen, sondern auch, wie man diese Fakten hinterfragt und versteht. Das Verständnis dieser technologischen Umbrüche ist wichtig, um die Welt besser einschätzen zu können.",
+  "glossary": [
+    {
+      "term": "KI-Modell",
+      "definition": "Ein Computerprogramm, das darauf trainiert wurde, Muster in Daten zu erkennen und Vorhersagen oder Lösungen zu generieren, wie zum Beispiel ein Beweis."
+    },
+    {
+      "term": "Beweis",
+      "definition": "Eine logische Argumentation, die in der Mathematik zeigt, dass eine bestimmte Aussage wahr ist."
+    },
+    {
+      "term": "Sprachmodelle",
+      "definition": "KI-Systeme, die darauf trainiert sind, menschliche Sprache zu verstehen und zu generieren, was für die Formulierung mathematischer Argumente genutzt wird."
+    }
+  ],
+  "quiz": {
+    "question": "Was befürchten manche Mathematiker an der rasanten Entwicklung durch KI?",
+    "options": [
+      "Dass die KI die Fachleute in Bonbonläden ertränken wird.",
+      "Dass das langsame, tiefgründige Nachdenken und Verstehen verloren geht.",
+      "Dass die KI die Computerleistung senkt."
+    ],
+    "answerIndex": 1,
+    "explanation": "Einige Experten befürchten, dass das langsame, tiefgründige Nachdenken und Verstehen verloren geht, da KI die Entdeckung beschleunigt."
+  },
+  "discussion": [
+    "Wo liegt die Grenze zwischen einem Werkzeug (wie einem Taschenrechner) und einem eigenständigen Schöpfer (wie einer KI) in der Wissenschaft?",
+    "Wenn KI die ersten Entwürfe wissenschaftlicher Theorien liefert, welche Rolle sollte dann die menschliche Kritik einnehmen, um sicherzustellen, dass die Erkenntnis wirklich wertvoll ist?"
+  ],
+  "publishedAt": "2026-12-12T17:07:34.990Z",
+  "sources": [
+    {
+      "title": "Krise in der Mathematik: KI löst die größten Probleme. Was bleibt für die Menschen?",
+      "url": "https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030",
+      "publisher": "Spektrum der Wissenschaft"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ki-und-mathematik-wie-kuenstliche-intelligenz-die-forschung-.jpg",
+    "width": 960,
+    "height": 612,
+    "alt": "Mathematischer Beweis mit einem fatalen Fehler, der von KI schnell gefunden wird.",
+    "credit": {
+      "title": "Mathematical proof with a fatal error.jpg",
+      "author": "Dino",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mathematical_proof_with_a_fatal_error.jpg"
+    }
+  }
+}

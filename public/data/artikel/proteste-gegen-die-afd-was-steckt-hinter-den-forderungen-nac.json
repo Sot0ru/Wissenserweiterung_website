@@ -1,0 +1,74 @@
+{
+  "id": "proteste-gegen-die-afd-was-steckt-hinter-den-forderungen-nac",
+  "category": "politik",
+  "title": "Proteste gegen die AfD: Was steckt hinter den Forderungen nach Prüfverfahren?",
+  "teaser": "Tausende Menschen gehen bundesweit auf die Straße. Was fordern sie und warum ist ein Prüfverfahren durch das Verfassungsgericht so wichtig?",
+  "tags": [
+    "Demokratie",
+    "Parteien",
+    "Recht",
+    "Verfassung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Bundeseinheitliche Proteste fordern ein Prüfverfahren durch das Bundesverfassungsgericht für Parteien, die vom Verfassungsschutz als rechtsextrem eingestuft werden.",
+    "Initiativen wie Campact mobilisieren Zehntausende Menschen, um eine „wehrhafte Demokratie“ zu verteidigen.",
+    "Die Proteste zeigen, dass ein gesellschaftlicher Widerstand gegen antidemokratische Tendenzen mobilisierbar ist."
+  ],
+  "sections": [
+    {
+      "heading": "Der Protest: Was wird gefordert?",
+      "paragraphs": [
+        "Trotz schlechten Wetters sind in vielen deutschen Städten Zehntausende Menschen auf die Straße gegangen. Der Anlass: Die Forderung nach einem Prüfverfahren durch das Bundesverfassungsgericht für bestimmte politische Parteien. Diese Initiative, die unter dem Kürzel PRÜF steht, zielt darauf ab, alle Parteien zu prüfen, die vom Verfassungsschutz als rechtsextreme Verdachtsfall oder als gesichert rechtsextremistisch eingestuft werden.",
+        "Die Proteste finden aktuell in dem Kontext statt, dass die AfD in Sachsen-Anhalt die Regierung übernommen hat. Die Teilnehmer, darunter etwa 130.000 Menschen bundesweit laut Kampagnenorganisation Campact, wollen ein Zeichen gegen antidemokratische Tendenzen setzen."
+      ]
+    },
+    {
+      "heading": "Solidarität und Widerstand in der Gesellschaft",
+      "paragraphs": [
+        "Die Demonstrationen werden von einem breiten Bündnis unterstützt, zu dem Organisationen wie Fridays for Future, Campact und der Deutsche Gewerkschaftsbund (DGB) gehören. Politikwissenschaftler sehen in diesen Protesten ein wichtiges Signal. Sie betonen, dass die Demos ein Gefühl der Solidarität schaffen und zeigen, dass gesellschaftlicher Widerstand mobilisierbar ist.",
+        "In verschiedenen Städten gab es unterschiedliche Teilnehmerzahlen. In Hamburg meldeten einige Quellen über 20.000 Menschen, während in Berlin die Zahlen je nach Quelle stark variierten. In Dortmund kamen beispielsweise 1.700 Menschen zusammen, obwohl ursprünglich weniger angemeldet waren."
+      ]
+    }
+  ],
+  "whyItMatters": "Für dich als junger Mensch ist dieses Thema relevant, weil es die Grundlagen unserer Demokratie betrifft. Es geht darum, wie wir sicherstellen, dass politische Kräfte, die gegen demokratische Werte arbeiten, rechtlich überprüft werden. Das zeigt, wie wichtig gesellschaftliche Beteiligung ist.",
+  "glossary": [
+    {
+      "term": "Bundesverfassungsgericht",
+      "definition": "Ein oberstes Gericht in Deutschland, das die Einhaltung der Grundrechte und der Verfassung überwacht."
+    },
+    {
+      "term": "Verfassungsschutz",
+      "definition": "Ein staatlicher Nachrichtendienst, der Aktivitäten politischer Gruppen beobachtet, die als Bedrohung für die freiheitliche demokratische Grundordnung angesehen werden."
+    },
+    {
+      "term": "Wehrhafte Demokratie",
+      "definition": "Das Prinzip, dass eine Demokratie sich gegen Kräfte verteidigen muss, die versuchen, sie zu zerstören."
+    }
+  ],
+  "quiz": {
+    "question": "Was fordert die Initiative PRÜF im Kern?",
+    "options": [
+      "Ein Verbot für alle politischen Parteien, die sich politisch ändern.",
+      "Eine Änderung der Gesetze, die die Rolle des Verfassungsschutzes einschränkt.",
+      "Ein Prüfverfahren durch das Bundesverfassungsgericht für rechtsextreme Parteien."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Initiative fordert ein Prüfverfahren für Parteien, die vom Verfassungsschutz als rechtsextrem eingestuft werden."
+  },
+  "discussion": [
+    "Wie balanciert ein demokratischer Staat das Recht auf freie Meinungsäußerung mit dem Schutz vor antidemokratischen Kräften?",
+    "Welche Rolle sollte die Zivilgesellschaft (wie Demonstrationen) bei der Überwachung politischer Entwicklungen einnehmen?"
+  ],
+  "publishedAt": "2026-12-12T17:28:21.504Z",
+  "sources": [
+    {
+      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

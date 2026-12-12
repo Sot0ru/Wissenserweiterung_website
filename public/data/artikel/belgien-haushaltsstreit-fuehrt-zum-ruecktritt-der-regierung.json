@@ -1,0 +1,89 @@
+{
+  "id": "belgien-haushaltsstreit-fuehrt-zum-ruecktritt-der-regierung",
+  "category": "politik",
+  "title": "Belgien: Haushaltsstreit führt zum Rücktritt der Regierung",
+  "teaser": "Monatelange Verhandlungen über ein Sparpaket scheitern. Wie ein Haushaltsstreit in Belgien zu einer Regierungskrise führt.",
+  "tags": [
+    "EU",
+    "Finanzen",
+    "Regierung",
+    "Wirtschaft",
+    "Parlament"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die belgische Regierung ist aufgrund gescheiterter Verhandlungen über den Haushalt für 2027 zurückgetreten.",
+    "Das Kernproblem war ein Sparpaket, das rund zehn Milliarden Euro bis 2029 einsparen sollte, was auf Widerstand stieß.",
+    "Die politische Situation ist offen; es ist möglich, dass Neuwahlen anstehen."
+  ],
+  "sections": [
+    {
+      "heading": "Der Konflikt um Milliarden: Warum die Regierung scheiterte",
+      "paragraphs": [
+        "In Belgien hat die Regierung unter Premierminister Bart De Wever ihren Rücktritt eingereicht. Der Grund: Die Koalition aus fünf Parteien konnte sich nicht auf den Finanzplan für das Jahr 2027 einigen. Der Streit drehte sich um ein Sparpaket, das die Regierung plante, um bis zum Jahr 2029 rund zehn Milliarden Euro einzusparen. Die Maßnahmen sollten Ausgaben kürzen und die Mehrwertsteuer erhöhen.",
+        "Der Widerstand gegen diese Pläne kam vor allem von den Sozialdemokraten aus Flandern. Diese forderten stattdessen höhere Steuern für vermögende Personen. De Wever argumentierte, dass aufgrund steigender Zinsen und Inflation zusätzliche 13 Milliarden Euro nötig seien.",
+        "Um eine Einigung zu finden, zogen sich die Parteivorsitzenden in ein sogenanntes Konklave zurück. Dieses abgeschirmte Verhandlungsformat endete jedoch ohne Erfolg. Nachdem De Wever bereits Anfang November seinen Rücktritt angeboten hatte, lehnte der König zunächst ab und forderte ihn auf, weiter zu verhandeln."
+      ]
+    },
+    {
+      "heading": "Der Druck von außen: Schulden und EU-Regeln",
+      "paragraphs": [
+        "Hinter dem innenpolitischen Streit steht auch ein großer ökonomischer Druck. Belgien gehört zu den am stärksten verschuldeten Ländern innerhalb der Europäischen Union (EU). Deshalb muss das Land Milliarden einsparen, um die Vorgaben der EU-Schuldenregeln einzuhalten. Gleichzeitig soll das Land seine Ausgaben für die Verteidigung erhöhen.",
+        "Die Sparpläne stießen in der Bevölkerung auf heftigen Widerstand, was sich in zahlreichen Protesten und Streiks äußerte, die das Land lahmlegten.",
+        "Die politische Landschaft Belgiens ist generell komplex. Die Regierung, die erst im Februar 2025 vereidigt wurde, setzt sich aus fünf Parteien zusammen, die oft nur in Flandern oder in der Wallonie antreten. Wenn der König den Rücktritt annimmt, kann er das Parlament auflösen, sofern eine Mehrheit zustimmt. Das würde innerhalb von 40 Tagen zu Neuwahlen führen."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Entscheidungen auf nationaler Ebene beeinflussen deinen Alltag direkt, etwa durch Steuern oder staatliche Ausgaben. Dieses Beispiel zeigt, wie komplexe Verhandlungen über Finanzen ganze Regierungen zum Einsturz bringen können.",
+  "glossary": [
+    {
+      "term": "Koalition",
+      "definition": "Eine Zusammenarbeit mehrerer politischer Parteien, um eine Regierung zu bilden und eine Mehrheit im Parlament zu erreichen."
+    },
+    {
+      "term": "Haushaltsplan",
+      "definition": "Der Plan, wie ein Staat sein Geld in einem bestimmten Zeitraum ausgeben und einnahmen generieren will."
+    },
+    {
+      "term": "Konklave",
+      "definition": "Ein geschlossener, abgeschirmter Verhandlungsausschuss, in dem politische Führer ohne öffentliche Beobachtung diskutieren."
+    }
+  ],
+  "quiz": {
+    "question": "Was war das Hauptziel des Sparpakets, über das die Regierung verhandelte?",
+    "options": [
+      "Bis 2029 rund zehn Milliarden Euro einzusparen.",
+      "Die Verteidigungsausgaben um 13 Milliarden Euro zu erhöhen.",
+      "Die Mehrwertsteuer komplett abzuschaffen."
+    ],
+    "answerIndex": 0,
+    "explanation": "Das Sparpaket zielte darauf ab, bis 2029 rund zehn Milliarden Euro einzusparen."
+  },
+  "discussion": [
+    "Welche Rolle spielen internationale Verpflichtungen (wie EU-Schuldenregeln) bei der Gestaltung der nationalen Wirtschaftspolitik eines Landes?",
+    "Wie kann eine politische Mehrheit in einem Land zustande kommen, wenn die Parteien nur regional (z. B. in verschiedenen Sprachregionen) stark sind?"
+  ],
+  "publishedAt": "2026-12-12T17:33:38.596Z",
+  "sources": [
+    {
+      "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/belgien-haushaltsstreit-fuehrt-zum-ruecktritt-der-regierung.jpg",
+    "width": 960,
+    "height": 633,
+    "alt": "Das belgische Parlament in Brüssel, Sitz der Regierung und des Parlaments.",
+    "credit": {
+      "title": "Belgian Federal Parliament.jpg",
+      "author": "KoS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belgian_Federal_Parliament.jpg"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "voyager-1-sendet-wieder-daten-was-passiert-wenn-raumfahrtmis",
+  "category": "astronomie",
+  "title": "Voyager 1 sendet wieder Daten: Was passiert, wenn Raumfahrtmissionen streiken?",
+  "teaser": "Die berühmte Raumsonde Voyager 1 hat eine Datenübertragung unterbrochen. Was genau war die Ursache und wie wird sie wieder in Betrieb genommen?",
+  "tags": [
+    "Weltraum",
+    "Raumfahrt",
+    "Technik",
+    "NASA",
+    "Erkundung"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die NASA-Raumsonde Voyager 1 hat ihre Datenübertragung nach einer Unterbrechung wieder aufgenommen, nachdem ein Fehler im Bordcomputer behoben wurde.",
+    "Der Fehler lag in falsch konfigurierten „Zustandsvektoren“ des Flight Data Subsystem (FDS), dem Bordcomputer, der die Daten aufbereitet.",
+    "Aufgrund der extremen Entfernung von der Erde dauert die Kommunikation mit Voyager 1 mehrere Tage."
+  ],
+  "sections": [
+    {
+      "heading": "Ein technisches Problem im Tiefenraum",
+      "paragraphs": [
+        "Die Raumsonde Voyager 1, die den interstellaren Raum erforscht, erlebte eine unerwartete Unterbrechung ihrer Datenübertragung. Am 14. November stellte die Sonde die Übertragung wissenschaftlicher und technischer Daten ein. Sie sendete aber weiterhin ein Trägersignal, das die Grundlage für die Kommunikation bildet.",
+        "Am 8. Dezember konnte die NASA diese Übertragung wieder aufnehmen. Das Problem lag im sogenannten Flight Data Subsystem (FDS). Das FDS ist ein Bordcomputer, der für die Aufbereitung aller technischen und wissenschaftlichen Daten der Sonde zuständig ist.",
+        "Die Ursache für die Störung war eine fehlerhafte Konfiguration der „Zustandsvektoren“. Vereinfacht gesagt, waren bestimmte Einstellungen im Bordcomputer durcheinandergeraten, was die Kommunikation blockierte. Das Missionsteam konnte den Bordcomputer zurücksetzen und die Zustandsvektoren korrekt neu einstellen."
+      ]
+    },
+    {
+      "heading": "Die Herausforderung der Distanz",
+      "paragraphs": [
+        "Auch wenn der Fehler behoben wurde, ist die Kommunikation mit Voyager 1 extrem langsam. Die Sonde befindet sich derzeit etwa einen Lichttag von der Erde entfernt. Ein Lichttag ist die Strecke, die Licht in 24 Stunden zurücklegt, was ungefähr 25,9 Milliarden Kilometer entspricht.",
+        "Das bedeutet, dass Befehle, die von der Erde gesendet werden, einen ganzen Tag benötigen, um die Sonde zu erreichen. Die Antwort der Sonde braucht dann noch einen weiteren Tag, um zur Erde zurückzukommen. Diese zeitliche Verzögerung macht die Fehlerbehebung sehr aufwendig.",
+        "Die Ingenieure nutzen dabei Erfahrungen aus früheren Vorfällen. Voyager 1 hatte schon früher Datenunterbrechungen erlebt. Durch die Analyse alter Aufzeichnungen, insbesondere aus dem Jahr 1981, konnten sie die Lösung für diesen neuen Fehler finden."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Mission zeigt eindrucksvoll, wie komplex und anspruchsvoll die Technik ist, um Objekte über Milliarden Kilometer hinweg zu steuern. Für dich bedeutet das, dass die Grenzen menschlichen Wissens und der Technologie ständig erweitert werden.",
+  "glossary": [
+    {
+      "term": "Trägersignal",
+      "definition": "Ein grundlegendes Signal, das als „Träger“ dient und auf das die eigentlichen Daten (wie Wissenschaftsdaten) aufmoduliert werden, um sie zu übertragen."
+    },
+    {
+      "term": "Telemetrie",
+      "definition": "Technische Daten, die von einem Gerät gesendet werden, um seinen aktuellen Zustand zu melden (z. B. Batteriestand, Temperatur)."
+    },
+    {
+      "term": "FDS (Flight Data Subsystem)",
+      "definition": "Der Bordcomputer der Raumsonde, der alle erfassten Daten verarbeitet und für die Übertragung vorbereitet."
+    }
+  ],
+  "quiz": {
+    "question": "Wie lange benötigt ein Befehl, um von der Erde zu Voyager 1 zu erreichen, wenn die Sonde einen Lichttag entfernt ist?",
+    "options": [
+      "Wenige Stunden",
+      "Mehrere Wochen",
+      "Einen ganzen Tag"
+    ],
+    "answerIndex": 2,
+    "explanation": "Da die Sonde einen Lichttag entfernt ist, braucht Licht (und damit auch die Radiowellen-Befehle) einen ganzen Tag, um die Strecke zurückzulegen."
+  },
+  "discussion": [
+    "Wie würdest du die Prioritäten eines Missionsteams setzen, wenn ein kritisches System wie das FDS ausfällt – lieber kurzfristige Datenrettung oder langfristige Systemstabilität?",
+    "Welche ethischen oder technischen Herausforderungen ergeben sich für die Menschheit, wenn sie versucht, über so große Distanzen mit Technologie zu kommunizieren?"
+  ],
+  "publishedAt": "2026-12-12T17:23:48.675Z",
+  "sources": [
+    {
+      "title": "Voyager 1 sendet wieder Daten!",
+      "url": "https://www.raumfahrer.net/voyager-1-sendet-wieder-daten-zur-erde/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/voyager-1-sendet-wieder-daten-was-passiert-wenn-raumfahrtmis.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Große Antenne des Deep Space Network, die Befehle an Raumfahrzeuge wie Voyager senden kann.",
+    "credit": {
+      "title": "NASA's Deep Space Antenna Upgrade to Affect Voyager.jpg",
+      "author": "NASA/Canberra Deep Space Communication Complex",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_Deep_Space_Antenna_Upgrade_to_Affect_Voyager.jpg"
+    }
+  }
+}
