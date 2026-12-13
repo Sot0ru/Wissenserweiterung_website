@@ -1,0 +1,80 @@
+{
+  "id": "schnee-und-glaette-was-passiert-wenn-die-strassen-vereisen",
+  "category": "wissenschaft",
+  "title": "Schnee und Glätte: Was passiert, wenn die Straßen vereisen?",
+  "teaser": "Ein Busunfall zeigt die Gefahren von winterlichen Wetterereignissen. Aber wie entstehen Glatteis und wie beeinflusst es unseren Alltag?",
+  "tags": [
+    "Wetter",
+    "Verkehrssicherheit",
+    "Naturphänomene",
+    "Winter"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Schnee und Glätte können zu schweren Unfällen führen, wie der Busunfall auf der A24 gezeigt hat.",
+    "Diese Gefahren entstehen, wenn Niederschlag auf gefrorene Böden trifft oder die Temperaturen unter null Grad fallen.",
+    "Wetterdienste warnen bei solchen Bedingungen, da die Straßen extrem rutschig werden und der Verkehr beeinträchtigt ist."
+  ],
+  "sections": [
+    {
+      "heading": "Die Gefahr von Glätte: Was steckt dahinter?",
+      "paragraphs": [
+        "Wenn es kalt wird, ändern sich die Bedingungen auf unseren Straßen drastisch. Glatteis ist dabei eine große Gefahr. Es entsteht, wenn Niederschlag – sei es Regen oder Schnee – auf bereits gefrorene Böden trifft. Die Temperaturen müssen dabei unter null Grad Celsius liegen.",
+        "Ein kürzlich auf der A24 in Mecklenburg-Vorpommern passiertes Busunglück verdeutlicht diese Gefahr. Dort kam es durch die glatte Fahrbahn zu schweren Unfällen, bei denen zwei Menschen ums Leben kamen und viele weitere verletzt wurden. Der Unfall ereignete sich, als der Reisebus auf die rutschige Oberfläche abfuhr und kippte."
+      ]
+    },
+    {
+      "heading": "Wetterwarnungen und ihre Bedeutung",
+      "paragraphs": [
+        "Meteorologen überwachen solche Wetterlagen genau. Der Deutsche Wetterdienst (DWD) gibt Warnungen heraus, wenn Frost und Glätte drohen. Bei einem Wintereinbruch im Norden Deutschlands wurde beispielsweise vor Schneefall gewarnt, wobei zwischen fünf und zehn Zentimeter Neuschnee erwartet wurden.",
+        "Diese Warnungen sind wichtig, weil sie uns auf die veränderten Straßenverhältnisse vorbereiten sollen. Neben dem Busunfall gab es in Norddeutschland bereits zahlreiche andere Glätteunfälle. Die Kombination aus Schnee und überfrierender Nässe macht die Straßen extrem gefährlich für alle Verkehrsteilnehmer."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für deinen Alltag?",
+      "paragraphs": [
+        "Wenn solche Wetterlagen auftreten, ist nicht nur der Straßenverkehr betroffen. Auch andere Bereiche spüren die Auswirkungen. In Städten müssen Straßenreinigungsteams aktiv werden, um Geh- und Fahrradwege freizuhalten. Flugpläne können sich ändern, weil Flugzeuge enteist werden müssen, um sicher starten zu können."
+      ]
+    }
+  ],
+  "whyItMatters": "Verkehrssicherheit ist ein Thema, das dich und deine Familie direkt betrifft. Wenn du unterwegs bist, ist es wichtig zu wissen, wie du dich auf winterliche Wetterereignisse vorbereitest. Dieses Wissen hilft dir, Risiken besser einzuschätzen.",
+  "glossary": [
+    {
+      "term": "Glatteis",
+      "definition": "Eine gefährliche Eisbildung auf Straßen, die entsteht, wenn Niederschlag auf gefrorene Oberflächen trifft oder die Temperaturen unter dem Gefrierpunkt sind."
+    },
+    {
+      "term": "Meteorologe",
+      "definition": "Ein Wissenschaftler, der sich mit der Erforschung der Atmosphäre, des Wetters und des Klimas beschäftigt."
+    },
+    {
+      "term": "DWD",
+      "definition": "Der Deutsche Wetterdienst, die offizielle Institution, die Wetterdaten und Warnungen für Deutschland herausgibt."
+    }
+  ],
+  "quiz": {
+    "question": "Wann entsteht Glatteis laut dem Text am häufigsten?",
+    "options": [
+      "Wenn es nur heiß und sonnig ist.",
+      "Wenn Niederschlag auf gefrorene Böden trifft oder die Temperaturen unter null Grad fallen.",
+      "Nur während starker Schneefälle."
+    ],
+    "answerIndex": 1,
+    "explanation": "Glatteis entsteht, wenn Niederschlag auf gefrorene Böden trifft oder die Temperaturen unter null Grad fallen."
+  },
+  "discussion": [
+    "Welche präventiven Maßnahmen könntest du ergreifen, um bei starker Glätte bei deinem eigenen Fahrten oder beim Radfahren sicherer zu sein?",
+    "Wie sollte die Gesellschaft reagieren, wenn Wetterwarnungen – wie die des DWD – wiederholt ignoriert werden?"
+  ],
+  "publishedAt": "2026-12-13T16:34:34.461Z",
+  "sources": [
+    {
+      "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

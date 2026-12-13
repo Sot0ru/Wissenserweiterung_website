@@ -1,0 +1,88 @@
+{
+  "id": "bepicolombo-zwei-raumfahrzeuge-erkunden-merkur-jetzt",
+  "category": "astronomie",
+  "title": "BepiColombo: Zwei Raumfahrzeuge erkunden Merkur jetzt",
+  "teaser": "Die Mission BepiColombo hat einen historischen Meilenstein erreicht: Zwei Sonden um den Planeten Merkur kreisen gleichzeitig. Was bedeutet das für unser Verständnis des innersten Planeten unseres Sonnensystems?",
+  "tags": [
+    "Sonnensystem",
+    "Planetenforschung",
+    "Raumfahrt",
+    "ESA",
+    "Merkur"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die gemeinsame Mission BepiColombo von ESA und JAXA hat zwei unabhängige Raumfahrzeuge – den MPO und den Mio – erfolgreich um Merkur gebracht.",
+    "Diese Konstellation macht BepiColombo zur ersten Mission, die mit zwei Sonden gleichzeitig einen Planeten umkreist.",
+    "Die Daten beider Sonden ermöglichen ein viel vollständigeres Bild des Planeten, seiner Struktur und seines Magnetfeldes."
+  ],
+  "sections": [
+    {
+      "heading": "Ein doppeltes Auge für Merkur",
+      "paragraphs": [
+        "Die Mission BepiColombo, eine internationale Zusammenarbeit zwischen der Europäischen Weltraumorganisation (ESA) und der Japan Aerospace Exploration Agency (JAXA), hat einen großen Schritt gemacht. Nach acht Jahren Reise durch das innere Sonnensystem sind nun zwei Sonden um den Planeten Merkur im Orbit angekommen. Man spricht hier von einer „Mission mit zwei unabhängigen Raumfahrzeugen“.",
+        "Die zwei Sonden sind der Mercury Planetary Orbiter (MPO) der ESA und der Mio Orbiter der JAXA. Diese beiden haben am 9. Dezember 2026 von einem gemeinsamen Raumfahrzeug getrennt. Das ist wichtig, denn damit ist BepiColombo die erste Mission, die Merkur mit zwei Sonden gleichzeitig beobachtet."
+      ]
+    },
+    {
+      "heading": "Was lernen wir von diesem roten Planeten?",
+      "paragraphs": [
+        "Warum ist Merkur so interessant? Er gehört zu den wenigen felsigen Planeten in unserem Sonnensystem, die ein eigenes Magnetfeld besitzen, das tief in ihrem Kern entsteht. Durch die detaillierte Untersuchung dieses Planeten können Wissenschaftler viel über die Entstehung und Entwicklung unseres eigenen Planeten, der Erde, und anderer Himmelskörper lernen.",
+        "Die zwei Sonden arbeiten zusammen, um ein umfassendes Bild zu bekommen. Der MPO wird die Oberfläche detailliert kartieren, untersuchen, woraus sie besteht und nach Wassereis in den Polkratern suchen. Er wird auch Merkurs innere Struktur mithilfe eines Beschleunigers erforschen.",
+        "Der Mio Orbiter hingegen konzentriert sich auf das, was *um* Merkur herum passiert. Er untersucht, wie das ungewöhnliche Magnetfeld durch die Sonne beeinflusst wird, welche Gase aus dem Planeten entweichen und welche interplanetaren Staubpartikel vorhanden sind. Beide Sonden tragen dabei spezielle Messinstrumente, darunter Magnetometer."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Art von groß angelegter Forschung zeigt, wie internationaler Austausch Wissen vorantreibt. Für dich bedeutet das, dass wir durch solche Missionen mehr über die Entstehung unseres eigenen Planeten und die Prozesse in unserem Sonnensystem lernen.",
+  "glossary": [
+    {
+      "term": "Orbiter",
+      "definition": "Ein Raumfahrzeug, das in einer Umlaufbahn um einen Planeten kreist und diesen beobachtet."
+    },
+    {
+      "term": "Magnetfeld",
+      "definition": "Ein unsichtbares Feld, das von einem Körper erzeugt wird, der elektrische Ladungen besitzt, und das Materie beeinflussen kann."
+    },
+    {
+      "term": "Sonnen-System",
+      "definition": "Das gesamte System, das die Sonne und alle Planeten, Monde, Asteroiden und Kometen enthält."
+    }
+  ],
+  "quiz": {
+    "question": "Was macht die BepiColombo-Mission zu einer einzigartigen Forschungsaufgabe?",
+    "options": [
+      "Sie untersucht ausschließlich die atmosphärischen Bedingungen des Planeten.",
+      "Sie ist die erste Mission, die mit zwei unabhängigen Raumfahrzeugen gleichzeitig einen Planeten umkreist.",
+      "Sie ist die erste Mission, die nur einen einzigen, sehr großen Teleskop einsetzt."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Quelle besagt, dass die Mission zur ersten mit zwei Sonden geworden ist, die Merkur umkreisen."
+  },
+  "discussion": [
+    "Wie wichtig ist es, dass große wissenschaftliche Projekte wie BepiColombo internationale Partnerschaften (z.B. ESA und JAXA) eingehen, um komplexe Herausforderungen zu meistern?",
+    "Welche Rolle spielt die Erforschung von Planeten wie Merkur für das Verständnis der Entstehung und Entwicklung der Erde?"
+  ],
+  "publishedAt": "2026-12-13T16:25:05.770Z",
+  "sources": [
+    {
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "publisher": "ESA"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/bepicolombo-zwei-raumfahrzeuge-erkunden-merkur-jetzt.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Artistische Darstellung der BepiColombo-Sonde beim Eintritt in die Merkurumlaufbahn.",
+    "credit": {
+      "title": "The BepiColombo spacecraft during Mercury orbit insertion ESA402725.jpg",
+      "author": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_BepiColombo_spacecraft_during_Mercury_orbit_insertion_ESA402725.jpg"
+    }
+  }
+}
