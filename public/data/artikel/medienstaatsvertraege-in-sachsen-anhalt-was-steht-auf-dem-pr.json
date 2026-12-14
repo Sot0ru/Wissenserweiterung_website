@@ -1,0 +1,76 @@
+{
+  "id": "medienstaatsvertraege-in-sachsen-anhalt-was-steht-auf-dem-pr",
+  "category": "politik",
+  "title": "Medienstaatsverträge in Sachsen-Anhalt: Was steht auf dem Prüfstand?",
+  "teaser": "Die AfD will die Medienstaatsverträge in Sachsen-Anhalt kündigen. Auch die BSW-Fraktion unterstützt diesen Antrag. Was bedeutet das für den öffentlich-rechtlichen Rundfunk?",
+  "tags": [
+    "Medien",
+    "Rundfunk",
+    "Landespolitik",
+    "Öffentlich-Rechtlich"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die AfD in Sachsen-Anhalt fordert die Kündigung der Medienstaatsverträge, die den öffentlich-rechtlichen und privaten Rundfunk regeln.",
+    "Die BSW-Fraktion unterstützt diesen Antrag, da sie eine grundlegende Reform des Rundfunks fordert.",
+    "Die Kündigung selbst kann formal erst im nächsten Jahr beschlossen werden und soll eine geordnete Neuaufstellung ermöglichen."
+  ],
+  "sections": [
+    {
+      "heading": "Was sind Medienstaatsverträge?",
+      "paragraphs": [
+        "Medienstaatsverträge sind rechtliche Vereinbarungen, die länderübergreifend den Rundfunk und Medien in einem Bundesland regeln. In Sachsen-Anhalt beispielsweise steuert der MDR-Staatsvertrag den gemeinsamen Rundfunk von Sachsen, Sachsen-Anhalt und Thüringen.",
+        "Diese Verträge legen fest, wer den Rundfunkbeitrag zahlen muss und wie die Einnahmen verteilt werden. Sie beziehen sich nicht nur auf den öffentlich-rechtlichen, sondern auch auf den privaten Rundfunk und Medienplattformen.",
+        "Die aktuelle Diskussion dreht sich darum, ob diese Verträge gekündigt werden sollen. Die AfD hat in Sachsen-Anhalt einen Antrag gestellt, der genau das fordert."
+      ]
+    },
+    {
+      "heading": "Grundlegende Reform statt kleinen Korrekturen",
+      "paragraphs": [
+        "Die AfD möchte die bestehende Struktur grundlegend neu ordnen. Sie fordert die Abschaffung des Rundfunkbeitrags. Stattdessen soll die heutige Struktur von ARD, ZDF und Deutschlandradio durch einen viel kleineren „Grundfunk“ ersetzt werden.",
+        "Die BSW-Fraktion unterstützt diesen Antrag. Ihr Fraktionschef Thomas Schulze bezeichnet diesen Schritt als notwendig, um „längst überfällige Reformen anzugehen“. Er betont dabei, dass es eine „grundlegende Reform“ und nicht nur ein „Reförmchen“ braucht.",
+        "Wenn der Landtag den Antrag annimmt, soll eine Kommission geschaffen werden. Diese Kommission soll alle offenen Sach- und Rechtsfragen klären, damit eine geordnete Neuaufstellung der öffentlich-rechtlichen Rundfunkanstalten möglich wird."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieser Streit zeigt, wie wichtig die Kontrolle über Medien ist. Da du als junger Mensch täglich Informationen konsumierst, entscheidet die Struktur des Rundfunks darüber, welche Perspektiven du siehst.",
+  "glossary": [
+    {
+      "term": "Medienstaatsvertrag",
+      "definition": "Ein Vertrag, der die Regeln für den Rundfunk und Medien in einem bestimmten Gebiet festlegt."
+    },
+    {
+      "term": "Öffentlich-rechtlicher Rundfunk",
+      "definition": "Rundfunkanstalten (wie ARD oder ZDF), die staatlich gefördert werden und einen bestimmten Auftrag erfüllen müssen."
+    },
+    {
+      "term": "Grundfunk",
+      "definition": "Ein theoretisch kleinerer, reformierter Rundfunk, den die AfD in ihren Vorschlägen fordert."
+    }
+  ],
+  "quiz": {
+    "question": "Was fordert die AfD in Sachsen-Anhalt im Zusammenhang mit den Medienstaatsverträgen?",
+    "options": [
+      "Die Kündigung der bestehenden Verträge",
+      "Die Schaffung neuer Landesmedien",
+      "Die Erhöhung des Rundfunkbeitrags"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die AfD fordert laut dem Artikel die Kündigung der Medienstaatsverträge."
+  },
+  "discussion": [
+    "Wie glaubst du, sollte der öffentlich-rechtliche Rundfunk finanziert werden, um seinen Auftrag zu erfüllen?",
+    "Welche Rolle sollte ein staatlich gelenkter Rundfunk in einer modernen Gesellschaft spielen?"
+  ],
+  "publishedAt": "2026-12-14T17:59:25.820Z",
+  "sources": [
+    {
+      "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

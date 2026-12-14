@@ -1,0 +1,75 @@
+{
+  "id": "ketamin-vor-operation-was-sagt-die-forschung-zu-schmerz-und-",
+  "category": "medizin",
+  "title": "Ketamin vor Operation: Was sagt die Forschung zu Schmerz und Risiko?",
+  "teaser": "Wird Ketamin, das oft vor großen Operationen gegeben wird, wirklich helfen, chronische Schmerzen zu verhindern? Die neuesten Studien liefern hierzu wichtige Antworten.",
+  "tags": [
+    "Anästhesie",
+    "Schmerztherapie",
+    "Medikamente",
+    "Operation"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die Studie zeigte, dass die intravenöse Gabe von Ketamin vor großen, nicht-herzchirurgischen Eingriffen das Risiko für chronische postoperative Schmerzen nicht signifikant senkt.",
+    "Obwohl Ketamin in der Schmerzbehandlung eingesetzt wird, traten laut der Untersuchung mehr unerwünschte Arzneimittelwirkungen auf.",
+    "Die Ergebnisse deuten darauf hin, dass Ketamin allein kein garantierter Schutz vor langfristigen Schmerzen ist."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist Ketamin und warum wird es eingesetzt?",
+      "paragraphs": [
+        "Wenn Menschen große Operationen durchführen lassen, ist die Schmerzbehandlung ein zentrales Thema. Ketamin wird dabei oft als Teil einer sogenannten multimodalen Analgesie eingesetzt. Das bedeutet, es wird zusammen mit anderen Schmerzmitteln verabreicht, um die Schmerzen zu lindern.",
+        "Ketamin ist ein Medikament, das als NMDA-Rezeptorantagonist wirkt. Das ist ein Fachbegriff, der beschreibt, wie es auf bestimmte Rezeptoren im Gehirn einwirkt. Forschende haben untersucht, ob dieses Medikament helfen kann, Schmerzen zu verhindern, die lange nach der Operation anhalten – sogenannte chronische postoperative Schmerzen."
+      ]
+    },
+    {
+      "heading": "Die Ergebnisse der aktuellen Studien",
+      "paragraphs": [
+        "Aktuelle Forschungsergebnisse, die in der Fachzeitschrift *The Lancet* veröffentlicht wurden, haben die Frage beleuchtet. Die Studie untersuchte, ob die Gabe von Ketamin intravenös (also direkt in die Vene) vor großen, nicht-herzchirurgischen Eingriffen das Risiko für chronische Schmerzen oder für Tod innerhalb von drei Monaten senkt.",
+        "Die Antwort der Studie war negativ: Ketamin senkt dieses Risiko nicht signifikant. Das bedeutet, es gab keinen statistisch belegbaren Unterschied, der auf eine starke schützende Wirkung hindeutet.",
+        "Ein weiterer wichtiger Punkt, den die Forscher feststellten, war, dass mit der Anwendung von Ketamin mehr unerwünschte Arzneimittelwirkungen auftraten. Das ist ein Hinweis darauf, dass die Behandlung zwar Vorteile haben kann, aber auch Risiken birgt, die berücksichtigt werden müssen."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Ergebnisse sind wichtig, weil chronische Schmerzen die Lebensqualität stark einschränken können. Für junge Menschen ist es relevant zu wissen, welche medizinischen Interventionen wirklich helfen und welche eher Risiken bergen.",
+  "glossary": [
+    {
+      "term": "Perioperativ",
+      "definition": "Bezieht sich auf die Zeit kurz vor, während und kurz nach einer Operation."
+    },
+    {
+      "term": "Multimodale Analgesie",
+      "definition": "Ein Schmerzbehandlungskonzept, das verschiedene Arten von Schmerzmitteln und Methoden kombiniert."
+    },
+    {
+      "term": "NMDA-Rezeptorantagonist",
+      "definition": "Ein Wirkstoff, der die Funktion eines bestimmten Rezeptors im Gehirn blockiert, was bei Ketamin der Fall ist."
+    }
+  ],
+  "quiz": {
+    "question": "Was zeigte die aktuelle Studie bezüglich des Risikos für chronische postoperative Schmerzen nach der Gabe von Ketamin?",
+    "options": [
+      "Es senkte das Risiko nicht signifikant.",
+      "Es senkte das Risiko signifikant.",
+      "Es erhöhte das Risiko deutlich."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Ergebnisse der Studie zeigten, dass Ketamin das Risiko für chronische postoperative Schmerzen nicht signifikant senkte."
+  },
+  "discussion": [
+    "Wie balancierst du in der medizinischen Praxis das Potenzial eines Medikaments gegen die dokumentierten unerwünschten Arzneimittelwirkungen?",
+    "Welche Rolle spielen individuelle Patienteneigenschaften (Alter, Gesundheit) bei der Entscheidung, ob ein Medikament wie Ketamin eingesetzt werden sollte?"
+  ],
+  "publishedAt": "2026-12-14T17:25:03.627Z",
+  "sources": [
+    {
+      "title": "Perioperatives Ketamin: Kein signifikant reduziertes Risiko für chronische postoperative Schmerzen",
+      "url": "https://www.aerzteblatt.de/news/perioperatives-ketamin-kein-signifikant-reduziertes-risiko-fur-chronische-postoperative-schmerzen-7529d557-b89e-4492-8d3d-04275ab3d939",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
