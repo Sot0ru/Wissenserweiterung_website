@@ -1,0 +1,76 @@
+{
+  "id": "energie-und-ki-die-grossen-themen-beim-g20-gipfel",
+  "category": "politik",
+  "title": "Energie und KI: Die großen Themen beim G20-Gipfel",
+  "teaser": "Welche Themen dominieren die internationalen Gipfel? Wir schauen uns an, wie Energiepolitik und Künstliche Intelligenz die Weltgemeinschaft beschäftigen.",
+  "tags": [
+    "Weltenpolitik",
+    "Technologie",
+    "Nachhaltigkeit",
+    "Globales Klima"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Beim G20-Gipfel in Miami standen Energie und Künstliche Intelligenz (KI) im Fokus der Diskussionen.",
+    "Während die USA Ölförderung befürworten, betont Europa langfristig den Umstieg auf erneuerbare und neue Energieträger wie Fusion.",
+    "Auch die Regulierung von KI ist ein zentrales Thema, wobei Staaten wie Finnland und Italien die Notwendigkeit von staatlichen Leitplanken fordern."
+  ],
+  "sections": [
+    {
+      "heading": "Energiepolitik: Öl vs. Grüne Zukunft",
+      "paragraphs": [
+        "Auf dem zweiten Tag des G20-Gipfels in Miami standen zwei große Themen auf der Tagesordnung: die Energiepolitik und Künstliche Intelligenz. Die Diskussionen zeigten unterschiedliche Ansätze der teilnehmenden Länder.",
+        "Die Vereinigten Staaten verfolgen eine Politik, die eine schnelle und kostengünstige Verfügbarkeit von Öl auf dem Weltmarkt anstrebt. Dies äußert sich beispielsweise im Vorschlag, dass Großbritannien in der Nordsee bohren sollte.",
+        "Europa zeigt hier einen anderen Weg. Friedrich Merz, der an dem Gipfel teilnahm, betonte, dass Europa erneuerbare Energien bevorzugt. Auch wenn die deutsche Industrie momentan noch auf Gas angewiesen ist, setzt man langfristig auf nicht-fossile Alternativen. Ein konkretes Ziel Deutschlands ist es, das erste Fusionskraftwerk der Welt ans Netz zu bringen."
+      ]
+    },
+    {
+      "heading": "KI im Fokus: Regulierung und globale Macht",
+      "paragraphs": [
+        "Das zweite große Thema war der Umgang mit Künstlicher Intelligenz (KI). Der US-Präsident Donald Trump präsentierte die US-Führungsrolle im Bereich der sogenannten „Superintelligenz“. Gleichzeitig zeigte er sich offen für die Einführung von staatlichen Regularien für die KI-Branche.",
+        "Er schlug zum Beispiel einen „Not-Stopp“-Mechanismus vor, der es erlauben würde, in Einzelfällen sofort eingreifen zu können. Diese Forderung teilen weitere Staatschefs. Präsident Alexander Stubb aus Finnland, sowie die Premierminister von Irland und Australien und die italienische Ministerpräsidentin Giorgia Meloni, forderten staatliche Aufsicht.",
+        "Die Sorge ist groß: KI birgt zwar gesellschaftliche Risiken, aber auch konkrete Gefahren für Verteidigungssysteme und Finanzmärkte. Neben den westlichen Staaten ist auch Chinas Staatspräsident Xi Jinping auf dem Gipfel präsent, was die Bedeutung des globalen Wettbewerbs in diesem Bereich unterstreicht."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Themen sind für deine Zukunft extrem wichtig. Die Energieversorgung bestimmt, wie klimafreundlich unsere Welt wird, und KI verändert bereits heute, wie wir arbeiten, lernen und welche Entscheidungen getroffen werden.",
+  "glossary": [
+    {
+      "term": "G20",
+      "definition": "Eine Gruppe von 20 der größten Volkswirtschaften der Welt, die sich regelmäßig trifft, um globale wirtschaftliche und politische Herausforderungen zu diskutieren."
+    },
+    {
+      "term": "Erneuerbare Energien",
+      "definition": "Energiequellen, die sich ständig selbst erneuern, wie Sonnenenergie oder Windkraft, und somit nicht erschöpft werden."
+    },
+    {
+      "term": "Fusionskraftwerk",
+      "definition": "Ein Kraftwerk, das Energie durch die Verschmelzung von Atomkernen erzeugt, ähnlich dem Prozess in der Sonne, und gilt als potenziell sehr sauber."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Energiequelle setzt Deutschland langfristig an, um fossile Brennstoffe zu ersetzen?",
+    "options": [
+      "Fusionskraftwerke",
+      "Öl aus der Nordsee",
+      "Gas aus dem Erdreich"
+    ],
+    "answerIndex": 0,
+    "explanation": "Deutschland hat sich das Ziel gesetzt, das erste Fusionskraftwerk der Welt in Betrieb zu nehmen."
+  },
+  "discussion": [
+    "Wie balancierst du persönlich den Bedarf an günstiger Energie (wie Öl) mit dem langfristigen Ziel einer klimaneutralen Gesellschaft?",
+    "Wenn KI so mächtig wird, wie sollte die staatliche Regulierung aussehen, damit sie Innovation nicht erstickt, aber Risiken kontrolliert?"
+  ],
+  "publishedAt": "2026-12-15T22:23:38.975Z",
+  "sources": [
+    {
+      "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

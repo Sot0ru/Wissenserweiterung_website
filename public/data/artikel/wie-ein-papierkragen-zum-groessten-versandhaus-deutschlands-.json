@@ -1,0 +1,76 @@
+{
+  "id": "wie-ein-papierkragen-zum-groessten-versandhaus-deutschlands-",
+  "category": "geschichte",
+  "title": "Wie ein Papierkragen zum größten Versandhaus Deutschlands wurde",
+  "teaser": "Von einem einfachen Hemdkragen aus Papier zu einem globalen Riesen: Die Geschichte von Mey & Edlich zeigt, wie Handel und Technologie zusammenkommen.",
+  "tags": [
+    "Industrie",
+    "Handel",
+    "Innovation",
+    "Kaiserreich",
+    "Wirtschaft"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Mey & Edlich begann als Geschäft mit abnehmbaren Papierhemdkragen, die im 19. Jahrhundert eine einfache Lösung für die lästige Wäsche waren.",
+    "Durch die Nutzung der wachsenden Eisenbahn- und Postinfrastruktur entwickelte sich das Unternehmen zum ersten großen Versandhaus Deutschlands.",
+    "Es war ein Vorläufer des modernen E-Commerce und wurde zum „Amazon“ des Kaiserreichs."
+  ],
+  "sections": [
+    {
+      "heading": "Die Idee: Weniger Waschen, mehr Prestige",
+      "paragraphs": [
+        "Stell dir vor, du musst ein ganzes Hemd waschen. Im 19. Jahrhundert war das eine riesige, zeitraubende Arbeit, die oft von Frauen erledigt werden musste. Da kam Ernst Mey, ein Unternehmer aus dem Erzgebirge, mit einer einfachen Idee: Der abnehmbare Hemdkragen aus Papier. Statt das gesamte Hemd zu waschen, konnte man nur den verschmutzten Kragen wechseln. Nach heutigem Verständnis war das hygienisch fragwürdig, aber damals war es eine große Erleichterung.",
+        "Diese Kragen waren nicht nur praktisch. Sie trugen Namen wie „Kapitän“ oder „Kommandant“. Das verkaufte Mey & Edlich nicht nur einen Modeartikel, sondern auch ein Gefühl von sozialem Status. Der Erfolg war gigantisch: Zu Spitzenzeiten verkaufte das Unternehmen jährlich rund 36 Millionen dieser Kragen, was fast 100.000 Stück pro Tag bedeutete."
+      ]
+    },
+    {
+      "heading": "Der Sprung zum Versandhandel",
+      "paragraphs": [
+        "Mey erkannte schnell, dass er über die Kragen hinauswachsen musste. Er nutzte die revolutionäre Infrastruktur seiner Zeit: Das schnell wachsende Eisenbahn- und Postnetz. Zwischen 1870 und 1900 verdreifachte sich das deutsche Eisenbahnnetz fast. Mey baute ab Mitte der 1870er-Jahre den Direktversand auf. Er gilt damit als Begründer des deutschen Versandhandels.",
+        "Sein Katalog von 1884 hatte bereits 328 Seiten und bot alles von Windeln über Haushaltswaren bis hin zu Luxusuhren. Das war revolutionär. Waren bequem von zu Hause aus zu bestellen, war damals kaum vorstellbar. Mey & Edlich wurde so zum „Amazon“ des Kaiserreichs – und das mehr als ein Jahrhundert vor dem Internet.",
+        "Die Firma wuchs rasant: Von anfänglich 20 Beschäftigten stieg sie innerhalb von nur drei Jahrzehnten auf rund 2.000 Mitarbeiter. Der Erfolg machte Mey & Edlich zu einem Weltmarktführer im Versandhandel."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Beispiel zeigt, wie einfache Alltagsprobleme durch neue Geschäftsideen und technologische Entwicklungen – wie die Eisenbahn – zu großen gesellschaftlichen Veränderungen führen können. Es lehrt uns, dass Innovation oft aus kleinen, scheinbar unbedeutenden Dingen entsteht.",
+  "glossary": [
+    {
+      "term": "Versandhaus",
+      "definition": "Ein Unternehmen, das Waren nicht in einem stationären Laden verkauft, sondern durch Kataloge und Post an Kunden liefert."
+    },
+    {
+      "term": "Kaiserreich",
+      "definition": "Das Deutsche Kaiserreich war der politische Staat Deutschlands von 1871 bis 1918."
+    },
+    {
+      "term": "Infrastruktur",
+      "definition": "Die grundlegende technische und physische Ausstattung einer Gesellschaft, wie Straßen, Schienen oder Postnetze."
+    }
+  ],
+  "quiz": {
+    "question": "Was war der ursprüngliche, einfache Artikel, mit dem Ernst Mey sein Geschäft begann?",
+    "options": [
+      "Ein Luxusuhren-Set",
+      "Ein Katalog mit Haushaltswaren",
+      "Ein abnehmbarer Hemdkragen aus Papier"
+    ],
+    "answerIndex": 2,
+    "explanation": "Das Unternehmen begann mit dem Verkauf von abnehmbaren Papierhemdkragen."
+  },
+  "discussion": [
+    "Welche Rolle spielen heute digitale Plattformen (wie Amazon) im Vergleich zu den historischen Versandhäusern? Welche Vorteile und Nachteile gibt es dabei?",
+    "Wie hat sich die Vorstellung von „Prestige“ oder „Status“ in der Gesellschaft verändert, seit Produkte wie der „Kommandant“-Kragen so wichtig waren?"
+  ],
+  "publishedAt": "2026-12-15T22:37:23.992Z",
+  "sources": [
+    {
+      "title": "Das \"Amazon\" des Kaiserreichs: Deutschlands ältestes Versandhaus wurde in Leipzig gegründet",
+      "url": "https://www.mdr.de/geschichte/mitteldeutschland/orte/leipzig/unternehmer-amazon-kaiserreich-katalog-versandhaus,mey-und-edlich-100.html",
+      "publisher": "MDR Geschichte"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

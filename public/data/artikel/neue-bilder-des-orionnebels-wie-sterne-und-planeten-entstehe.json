@@ -1,0 +1,98 @@
+{
+  "id": "neue-bilder-des-orionnebels-wie-sterne-und-planeten-entstehe",
+  "category": "astronomie",
+  "title": "Neue Bilder des Orionnebels: Wie Sterne und Planeten entstehen",
+  "teaser": "Das neue Roman-Teleskop der NASA hat den staubigen Schleier des Orionnebels gelüftet. Er erfährt man mehr über die Geburt von Sternen und Planeten.",
+  "tags": [
+    "Sternentstehung",
+    "Weltraum",
+    "Planetenbildung",
+    "Galaxien",
+    "Himmelskörper"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das NASA Roman Space Telescope hat den Orionnebel mit hoher Auflösung abgebildet und dabei neue Einblicke in die Sternentstehung geliefert.",
+    "Durch die Aufnahme im Nahinfrarotbereich können Forscher durch Staubwolken blicken und junge, rote Protostern-Gebiete entdecken.",
+    "Diese Bilder helfen dabei, den Prozess der Planetenbildung zu verstehen, indem sie die Umgebung junger Sterne zeigen."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Blick in die Geburtsstätte der Sterne",
+      "paragraphs": [
+        "Der Orionnebel ist eine riesige Region im Weltraum, die als „Sternenwiege“ bekannt ist. Er ist etwa 1.500 Lichtjahre von uns entfernt. Früher hat das Hubble-Weltraumteleskop bereits detaillierte Bilder von diesem Nebel gemacht und dabei Planeten-bildende Scheiben um Sterne entdeckt.",
+        "Nun hat das neuere NASA Roman Space Telescope eine außergewöhnliche Aufnahme dieses Nebels gemacht. Die Forscher nutzten eine kurze Beobachtungszeit von nur zehn Stunden, um einen riesigen Panorama-Überblick zu erstellen. Dieses Bild ist besonders wertvoll, weil es viel größere Bereiche abdeckt als frühere Aufnahmen."
+      ]
+    },
+    {
+      "heading": "Durch den Staub hindurch: Was Roman entdeckt",
+      "paragraphs": [
+        "Normalerweise ist dieser Bereich im sichtbaren Licht sehr dunkel, weil er von dicken Staubwolken verdeckt wird. Das Roman-Teleskop beobachtet jedoch im Nahinfrarotbereich. Diese Art von Licht kann durch den Staub hindurchdringen.",
+        "Dadurch konnten Astronomen eine bemerkenswerte Region der Sternentstehung sichtbar machen. Sie sehen tieforange rote Protostern – das sind Sterne in sehr frühen Entwicklungsstadien, die noch von Staub umhüllt sind. Außerdem wurden wilde, verdrehte Hohlräume sichtbar, die durch energiereiche Jets aus den jungen Sternen entstehen."
+      ]
+    },
+    {
+      "heading": "Der Bau von Planeten im Fokus",
+      "paragraphs": [
+        "Die Bilder helfen uns auch dabei, zu verstehen, wie Planeten entstehen. Forscher suchen in diesen Aufnahmen nach sogenannten Proplyden. Das sind Scheiben aus Staub und Gas, die um junge Sterne kreisen und aus denen sich potenziell Planeten entwickeln können.",
+        "Zukünftig soll das Roman-Teleskop mit seinem Coronagraph Instrument noch präziser werden. Dieses Instrument ist darauf ausgelegt, das helle Licht eines jungen Sterns zu blockieren. Dadurch können Forscher das schwache Licht von Planeten oder ihren Scheiben direkt abbilden, was bisher extrem schwierig war."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es uns zeigt, wie unser eigenes Sonnensystem entstanden sein könnte. Das Verständnis von Stern- und Planetenentstehung hilft uns, die Grundlagen der Astronomie zu meistern. Es zeigt auch, wie fortschrittliche Technologie uns hilft, Geheimnisse des Universums zu lüften.",
+  "glossary": [
+    {
+      "term": "Orionnebel",
+      "definition": "Eine riesige Region im Weltraum, in der neue Sterne entstehen."
+    },
+    {
+      "term": "Protostern",
+      "definition": "Ein sehr junger Stern, der sich noch in der Entstehungsphase befindet und von Staub umgeben ist."
+    },
+    {
+      "term": "Nahinfrarot",
+      "definition": "Eine Art von Licht, die für das menschliche Auge unsichtbar ist, aber durch Staubwolken hindurchsehen kann."
+    },
+    {
+      "term": "Proplyd",
+      "definition": "Eine Scheibe aus Staub und Gas, die um einen jungen Stern kreist und aus der sich ein Planet bilden kann."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Licht ermöglicht es dem Roman-Teleskop, durch die Staubwolken des Orionnebels zu blicken?",
+    "options": [
+      "Sichtbares Licht",
+      "Nahinfrarot",
+      "Gammastrahlung"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Beobachtung im Nahinfrarotbereich erlaubt es, durch den Staub zu sehen, was im sichtbaren Licht blockiert würde."
+  },
+  "discussion": [
+    "Wie beeinflusst die Umgebung eines Sterns (z.B. ob er in einer dichten oder ruhigen Region entsteht) seine Entwicklung als Stern?",
+    "Welche ethischen Fragen ergeben sich, wenn wir durch hochentwickelte Teleskope die Entstehung von Planeten beobachten, die potenziell Leben beherbergen könnten?"
+  ],
+  "publishedAt": "2026-12-15T22:09:58.370Z",
+  "sources": [
+    {
+      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/neue-bilder-des-orionnebels-wie-sterne-und-planeten-entstehe.jpg",
+    "width": 960,
+    "height": 960,
+    "alt": "Detailliertes Bild des Orionnebels, aufgenommen vom Hubble-Weltraumteleskop, zeigt Sternentstehung.",
+    "credit": {
+      "title": "Orion Nebula - Hubble 2006 mosaic 18000.jpg",
+      "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Tea",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg"
+    }
+  }
+}

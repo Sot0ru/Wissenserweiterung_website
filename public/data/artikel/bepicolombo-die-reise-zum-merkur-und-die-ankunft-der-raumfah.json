@@ -1,0 +1,89 @@
+{
+  "id": "bepicolombo-die-reise-zum-merkur-und-die-ankunft-der-raumfah",
+  "category": "astronomie",
+  "title": "BepiColombo: Die Reise zum Merkur und die Ankunft der Raumfahrtmission",
+  "teaser": "Ein komplexes Weltraumprojekt nähert sich seinem Ziel: dem Planeten Merkur. Er erfährst, was BepiColombo plant und wie diese Mission funktioniert.",
+  "tags": [
+    "Planetenforschung",
+    "Weltraummission",
+    "Sonnen-System",
+    "Raumfahrt",
+    "ESA"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "BepiColombo ist eine gemeinsame Weltraummission von ESA und JAXA, die Merkur erforschen soll.",
+    "Die Mission besteht aus zwei Raumfahrzeugen, MPO und Mio, die bald um den Planeten kreisen werden.",
+    "Trotz technischer Herausforderungen wie einem Software-Glitch ist die Ankunft und die anschließende Missionsphase sicher geplant."
+  ],
+  "sections": [
+    {
+      "heading": "Die Mission BepiColombo: Ein Doppel-Team für Merkur",
+      "paragraphs": [
+        "BepiColombo ist eine hochkarätige wissenschaftliche Mission, die von der Europäischen Weltraumorganisation (ESA) zusammen mit der Japan Aerospace Exploration Agency (JAXA) geleitet wird. Das Ziel ist der Merkur, der innerste Planet unseres Sonnensystems.",
+        "Die Mission ist besonders, weil sie aus zwei Raumfahrzeugen besteht: dem Mercury Planetary Orbiter (MPO) von der ESA und dem Mercury Magnetospheric Orbiter (Mio) von der JAXA. Diese beiden Orbiter werden gleichzeitig um den Merkur kreisen.",
+        "Nach acht Jahren Reise durch das innere Sonnensystem erreicht BepiColombo nun die kritische Ankunftsphase. Dieser Prozess ist extrem kompliziert und erfordert präzise Manöver, um die Umlaufbahn um den Planeten einzusetzen."
+      ]
+    },
+    {
+      "heading": "Von der Annäherung zur Umlaufbahn",
+      "paragraphs": [
+        "Die Ankunftsphase begann mit der Trennung des Mercury Transfer Module (MTM) vom Hauptkörper der Raumfahrzeuge. Ein weiterer wichtiger Meilenstein war der Eintritt in die Umlaufbahn um den Merkur am 21. November 2026. Dies geschah mithilfe einer Technik, die als „weak stability capture“ bekannt ist. Dabei wird langsamer an den Planeten herangetragen als bei typischen Planetenmissionen.",
+        "Kurz nach dem Eintritt in die Umlaufbahn trennten sich MPO und Mio offiziell, was ein großer Erfolg war. Die Wissenschaftsphase soll im April 2027 beginnen. Die Teams überwachen ständig die Telemetriedaten – also die Daten, die die Raumfahrzeuge zur Erde senden – um sicherzustellen, dass alles funktioniert.",
+        "Selbst bei komplexen Abläufen gibt es Herausforderungen. Bei der Orbit-Einführung gab es einen unerwarteten Fehler, der zu einer Verlängerung der Umlaufzeit führte. Dieses Problem konnte aber durch Anpassungen der Flugbahn gelöst werden, ohne dass die Hauptziele der Mission gefährdet sind."
+      ]
+    }
+  ],
+  "whyItMatters": "Weltraummissionen wie BepiColombo zeigen uns, wie weit unsere Technologie kommt, um die Geheimnisse unseres eigenen Sonnensystems zu lüften. Das Verständnis von Planeten wie Merkur hilft uns, mehr über die Entstehung von Planeten und die Bedingungen im Universum zu lernen.",
+  "glossary": [
+    {
+      "term": "Orbiter",
+      "definition": "Ein Raumfahrzeug, das in einer Umlaufbahn um einen Himmelskörper kreist."
+    },
+    {
+      "term": "Telemetrie",
+      "definition": "Die Übertragung von Daten (wie Temperatur, Geschwindigkeit oder Systemstatus) von einem entfernten Gerät, hier dem Raumschiff, zur Erde."
+    },
+    {
+      "term": "Weak Stability Capture",
+      "definition": "Eine Technik, bei der ein Raumschiff langsamer an einen Planeten heranfährt und dadurch in eine stabile Umlaufbahn eintreten kann."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist das Hauptziel der BepiColombo-Mission?",
+    "options": [
+      "Die Erforschung des Merkur",
+      "Die Erforschung des Jupiter",
+      "Die Beobachtung von Asteroiden"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Mission wurde von ESA und JAXA ins Leben gerufen, um den Planeten Merkur wissenschaftlich zu untersuchen."
+  },
+  "discussion": [
+    "Welche ethischen Fragen ergeben sich, wenn wir so komplexe wissenschaftliche Projekte international mit mehreren Agenturen (wie ESA und JAXA) durchführen?",
+    "Wie beeinflusst die Notwendigkeit, auf unerwartete technische Fehler (wie Software-Glitches) reagieren zu müssen, die Planung großer Weltraummissionen?"
+  ],
+  "publishedAt": "2026-12-15T22:16:28.362Z",
+  "sources": [
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "publisher": "ESA"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/bepicolombo-die-reise-zum-merkur-und-die-ankunft-der-raumfah.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Darstellung des BepiColombo Raumfahrzeugs beim Eintritt in die Merkurumlaufbahn.",
+    "credit": {
+      "title": "The BepiColombo spacecraft during Mercury orbit insertion ESA402725.jpg",
+      "author": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_BepiColombo_spacecraft_during_Mercury_orbit_insertion_ESA402725.jpg"
+    }
+  }
+}

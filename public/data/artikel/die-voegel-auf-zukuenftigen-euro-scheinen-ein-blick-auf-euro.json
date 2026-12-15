@@ -1,0 +1,76 @@
+{
+  "id": "die-voegel-auf-zukuenftigen-euro-scheinen-ein-blick-auf-euro",
+  "category": "wissenschaft",
+  "title": "Die Vögel auf zukünftigen Euro-Scheinen: Ein Blick auf europäische Arten",
+  "teaser": "Die Europäische Zentralbank wählt für die neuen Euro-Scheine sechs beeindruckende Vogelarten. Erfahre, welche Vögel abgebildet werden und was sie über Europa verraten.",
+  "tags": [
+    "Natur",
+    "Tierwelt",
+    "Europäische Union",
+    "Umwelt",
+    "Biodiversität"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die EZB plant, sechs verschiedene Vogelarten auf den kommenden Euro-Scheinen abzubilden, die erste Exemplare sollen Anfang der 2030er-Jahre erscheinen.",
+    "Die Vögel repräsentieren verschiedene Lebensräume Europas, von Gebirgen bis zu Küstenregionen, und zeigen die Vielfalt der europäischen Natur.",
+    "Die Auswahl beleuchtet sowohl die Schönheit dieser Arten als auch ihre Herausforderungen durch Umweltveränderungen und menschliche Eingriffe."
+  ],
+  "sections": [
+    {
+      "heading": "Mehr als nur Design: Was die Banknoten erzählen",
+      "paragraphs": [
+        "Die Europäische Zentralbank (EZB) hat die Motive für die nächsten Euro-Scheine bekannt gegeben. Auf der Vorderseite sollen Vögel und Flüsse zu sehen sein, während die Rückseiten europäische Institutionen zeigen. Fast zehn Millionen Menschen haben sich an der Abstimmung über die Motivserien beteiligt, und der Siegerentwurf stammt aus Regensburg.",
+        "Die ersten neuen Scheine sollen Anfang der 2030er-Jahre in Umlauf kommen. Die EZB stellt dabei sechs prominente Vogelarten vor, die die Vielfalt Europas symbolisieren sollen. Dazu gehören der Mauerläufer, der Eisvogel, der Bienenfresser, der Weißstorch, der Säbelschnäbler und der Basstölpel."
+      ]
+    },
+    {
+      "heading": "Von den Bergen zur Küste: Ein Blick auf die Arten",
+      "paragraphs": [
+        "Jeder Vogel ist ein Hinweis auf einen bestimmten Lebensraum. Der Mauerläufer, etwa auf dem 5-Euro-Schein, lebt in den hochalpinen, zerklüfteten Gebirgen Europas. Der Eisvogel, der 10-Euro-Schein, jagt über offenen Gewässern, wobei er streng geschützt ist. Ironischerweise kann er durch Kollisionen mit Glasscheiben an modernen Gebäuden verletzen.",
+        "Der Bienenfresser, der 20-Euro-Schein, ist in Europa vor allem im Mittelmeerraum zu finden und zieht von Afrika nach Europa. Der Weißstorch, auf dem 50-Euro-Schein, ist ein großer Vogel, dessen Population in Deutschland dank der Wiederherstellung von Fließgewässern wieder zugenommen hat. Der Säbelschnäbler, auf dem 100-Euro-Schein, ist spezialisiert auf das Wattenmeer und nutzt seinen langen Schnabel, um Wirbellose im Schlick zu finden.",
+        "Auch der Basstölpel, auf dem 200-Euro-Schein, ist ein seltener Bewohner der Nordsee. Er gleitet über dem offenen Meer und taucht nach Fischen. Die Auswahl dieser Arten erzählt laut EZB eine geografische Geschichte Europas, die von den Gebirgen bis zum Meer reicht."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Banknoten sind mehr als nur Zahlungsmittel; sie zeigen, welche Arten in Europa vorkommen und welche Lebensräume sie benötigen. Das hilft uns zu sehen, wie wichtig der Erhalt dieser Naturräume für die Artenvielfalt ist.",
+  "glossary": [
+    {
+      "term": "Biodiversität",
+      "definition": "Die Vielfalt des Lebens auf der Erde, also die Vielfalt von Arten, Genen und Ökosystemen."
+    },
+    {
+      "term": "Hochalpin",
+      "definition": "Bezieht sich auf die höchsten Lagen in den Bergen, wo die klimatischen Bedingungen sehr extrem sind."
+    },
+    {
+      "term": "Wattenmeer",
+      "definition": "Ein ausgedehntes Wattgebiet an der Küste, das bei Ebbe freigelegt wird und Lebensraum für viele Tiere bietet."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Vogelart ist laut Quelle besonders anfällig für Verletzungen durch Kollisionen mit Glasscheiben?",
+    "options": [
+      "Der Eisvogel",
+      "Der Basstölpel",
+      "Der Weißstorch"
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Eisvogel wird laut Quelle als selten gilt und verendet immer wieder an schweren inneren Verletzungen, weil er mit Glasscheiben kollidiert."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Darstellung von Naturmotiven auf Geldmitteln im Vergleich zur Darstellung von historischen oder kulturellen Elementen?",
+    "Wie kann die Bewusstmachung für gefährdete Arten, wie sie auf den Banknoten gezeigt werden, in der Gesellschaft verstärkt werden?"
+  ],
+  "publishedAt": "2026-12-15T21:56:52.409Z",
+  "sources": [
+    {
+      "title": "Zukünftige Euro-Scheine: Das sind die Vögel auf unseren neuen Banknoten",
+      "url": "https://www.spektrum.de/news/das-sind-die-voegel-auf-unseren-neuen-banknoten/2359007",
+      "publisher": "Spektrum der Wissenschaft"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
