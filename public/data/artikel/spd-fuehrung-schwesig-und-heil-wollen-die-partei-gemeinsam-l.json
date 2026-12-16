@@ -1,0 +1,81 @@
+{
+  "id": "spd-fuehrung-schwesig-und-heil-wollen-die-partei-gemeinsam-l",
+  "category": "politik",
+  "title": "SPD-Führung: Schwesig und Heil wollen die Partei gemeinsam leiten",
+  "teaser": "Die SPD steht vor einer wichtigen Neuausrichtung. Manuela Schwesig und Hubertus Heil werden als potenzielle Doppelspitze für die Partei diskutiert.",
+  "tags": [
+    "Parteienpolitik",
+    "SPD",
+    "Wahlen",
+    "Innenpolitik"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Manuela Schwesig und Hubertus Heil werden als Kandidaten für die neue Doppelspitze der SPD diskutiert, die im Januar gewählt wird.",
+    "Schwesig soll den Vorschlag der gemeinsamen Führung mit Heil in den Parteigremien machen.",
+    "Die Neuaufstellung der Parteispitze folgt auf den Rücktritt der bisherigen Vorsitzenden."
+  ],
+  "sections": [
+    {
+      "heading": "Was steht auf dem Spiel?",
+      "paragraphs": [
+        "Die Sozialdemokratische Partei Deutschlands (SPD) steht vor einer wichtigen Entscheidung: Sie wählt im Januar eine neue Parteispitze. Aktuell zeichnet sich eine Doppelspitze ab, bei der Manuela Schwesig und Hubertus Heil gemeinsam die Partei führen sollen. Diese Informationen stammen aus Parteikreisen und werden von Medien berichtet.",
+        "Manuela Schwesig, die derzeit Ministerpräsidentin von Mecklenburg-Vorpommern ist, gilt als Favoritin. Sie soll bei einem Treffen des Parteipräsidiums einen Vorschlag für die gemeinsame Führung mit Hubertus Heil unterbreiten. Schwesig selbst hat sich zu diesen Berichten bisher nicht offiziell geäußert."
+      ]
+    },
+    {
+      "heading": "Hintergrund der Neuwahl",
+      "paragraphs": [
+        "Die Suche nach einer neuen Führung wurde notwendig, nachdem Bärbel Bas als Parteivorsitzende im Oktober zurückgetreten ist. Auch ihr Co-Chef, Lars Klingbeil, hat sich von einer Bewerbung für den Parteivorsitz zurückgezogen.",
+        "Hubertus Heil, der ehemalige Arbeitsminister und Ex-Generalsekretär der SPD, hat sich als Erster öffentlich für den Chefposten ausgesprochen. Er setzte sich zudem für die Beibehaltung einer Doppelspitze ein. Seine politischen Erfahrungen umfassen sieben Jahre als Bundesarbeitsminister unter den Kanzlern Angela Merkel und Olaf Scholz, in denen er unter anderem die Grundrente und das Bürgergeld umsetzte."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für die SPD?",
+      "paragraphs": [
+        "Die Diskussion um Heil war in der Partei nicht ohne Widerstände, insbesondere aus der SPD in Nordrhein-Westfalen. Dennoch sprechen zahlreiche Politiker und der Arbeitnehmerflügel der Partei für ihn. Die Nominierung von Heil wird von Schwesigs Seite als erster Erfolg ihrer Ernennung zur designierten Parteichefin gewertet.",
+        "Beide Politiker betonen, dass die SPD eine Partei sein müsse, die „Haltung zeigt“. Die Neuwahl findet auf einem Bundesparteitag in Bremen statt. Die SPD weist zudem den Vorwurf zurück, dass Schwesig oder Heil die Koalition mit ihrem Partner Union destabilisieren könnten. Man betont, dass weder Schwesig noch Heil dem linken Flügel der Partei angehören."
+      ]
+    }
+  ],
+  "whyItMatters": "Die Besetzung der Parteispitze bestimmt die politische Richtung einer Partei. Für junge Menschen ist es wichtig zu verstehen, wie Entscheidungen auf höchster Ebene getroffen werden und welche Schwerpunkte die Politik setzen wird.",
+  "glossary": [
+    {
+      "term": "Doppelspitze",
+      "definition": "Die Führung einer Partei durch zwei gleichberechtigte Vorsitzende."
+    },
+    {
+      "term": "Parteipräsidium",
+      "definition": "Ein Gremium innerhalb einer Partei, das wichtige Entscheidungen trifft."
+    },
+    {
+      "term": "Bundesparteitag",
+      "definition": "Die zentrale Versammlung einer Partei, auf der wichtige Entscheidungen getroffen und Kandidaten gewählt werden."
+    }
+  ],
+  "quiz": {
+    "question": "Wer wird laut Meldung als Favoritin für die neue Doppelspitze der SPD genannt?",
+    "options": [
+      "Manuela Schwesig",
+      "Lars Klingbeil",
+      "Hubertus Heil"
+    ],
+    "answerIndex": 0,
+    "explanation": "Manuela Schwesig wird als Favoritin genannt, die den Vorschlag für die gemeinsame Führung mit Heil machen soll."
+  },
+  "discussion": [
+    "Wie wichtig ist es in einer großen Partei, dass die Führung durch eine Doppelspitze getragen wird, und welche Vor- und Nachteile kann das haben?",
+    "Welche Rolle spielt die Vergangenheit eines Politikers – wie die frühere Tätigkeit als Arbeitsminister – bei der Wahl zu einem Parteivorsitz?"
+  ],
+  "publishedAt": "2026-12-16T13:51:28.871Z",
+  "sources": [
+    {
+      "title": "Neue SPD-Führung: Schwesig für Doppelspitze mit Heil",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

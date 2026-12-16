@@ -1,0 +1,75 @@
+{
+  "id": "mars-rover-was-die-aktuellen-missionen-ueber-die-planeten-ge",
+  "category": "wissenschaft",
+  "title": "Mars-Rover: Was die aktuellen Missionen über die Planeten-Geschichte verraten",
+  "teaser": "Die NASA-Rover Curiosity und Perseverance liefern neue Daten aus dem Mars. Er erfährst, welche Entdeckungen die Wissenschaftler machen.",
+  "tags": [
+    "Weltraum",
+    "Planet",
+    "Geologie",
+    "Erkundung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Mars-Rover Curiosity und Perseverance haben neue Rekorde aufgestellt und liefern wichtige Daten über die Vergangenheit des Mars.",
+    "Curiosity findet Hinweise auf einstiges Wasser in Gesteinsschichten, was die Bewohnbarkeit des Planeten verlängern könnte.",
+    "Perseverance untersucht uraltes Gestein und stoß auf vulkanische Merkmale, was Einblicke in die Planetenbildung gibt."
+  ],
+  "sections": [
+    {
+      "heading": "Rekorde im Roten Planeten-Gelände",
+      "paragraphs": [
+        "Die NASA-Rover Curiosity und Perseverance sind seit Jahren auf dem Mars unterwegs und liefern uns spannende Einblicke in die Geschichte des Planeten. Beide Missionen haben in ihrem jüngsten Berichtsjahr neue Meilensteine erreicht. Perseverance hat einen neuen Distanzrekord aufgestellt. Sein Kilometerzähler erreichte 45,22 Kilometer. Dies übertraf den Rekord des Rovers Opportunity, der fast 15 Jahre lang aktiv war.",
+        "Curiosity hat ebenfalls beeindruckende Leistungen erbracht. Er hat am Mount Sharp einen Höhenunterschied von einem Kilometer überwunden. Dieser Aufstieg begann, nachdem der Rover 2012 im Gale-Krater gelandet war. Curiosity wird bald seinen Langlebigkeitsrekord aufstellen, da er seit über 5.112 Marstagen, sogenannten „Sols“, im Einsatz ist."
+      ]
+    },
+    {
+      "heading": "Wasser und Gestein: Was die Rover finden",
+      "paragraphs": [
+        "Die wissenschaftliche Arbeit der Rover konzentriert sich darauf, die Bedingungen auf dem Mars zu verstehen. Curiosity sucht nach Spuren vergangener Bewohnbarkeit, wobei der Fokus stark auf Wasser liegt. Die unteren Schichten des Berges, den er erkundet, entstanden einst als Schlamm in längst verschwundenen Seen. Obwohl der Mars heute ein trockenes Klima hat, stößt das Team immer wieder auf Anzeichen für früheres Wasser.",
+        "Ein kürzlich gefundener Gesteinsbrocken ist besonders interessant. Er ist mit kristallartigen Strukturen übersät. Die Forscher vermuten, dass diese Plättchen durch ein Mineral entstanden sind, das um Sedimentkörnchen wuchs, bevor das Gestein erstarrte. Dieser Fund deutet darauf hin, dass die Phase, in der der Mars trockener wurde, überraschend feucht war und den Zeitraum der möglichen Bewohnbarkeit verlängert haben könnte.",
+        "Perseverance hingegen konzentriert sich auf uraltes Gestein. Im Gebiet „Idubi“ fand der Rover magmatisches (vulkanisches) Gestein und Impaktbrekzien. Das sind Gesteine, die aus verschmolzenen Fragmenten bei Kollisionen bestehen und Schmelzspuren aufweisen. Die Mission sammelt Proben, um diese Erkenntnisse später auf der Erde untersuchen zu können."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Missionen zeigen uns, wie sich Planeten über Milliarden von Jahren entwickeln. Wenn wir verstehen, wie Wasser und Gestein auf Mars entstanden sind, hilft uns das, die Bedingungen für Leben anderswo im Sonnensystem besser einzuschätzen.",
+  "glossary": [
+    {
+      "term": "Sol",
+      "definition": "Ein Mars-Tag. Er dauert etwas länger als ein Erdtag."
+    },
+    {
+      "term": "Impaktbrekzien",
+      "definition": "Gestein, das durch eine starke Kollision (Impakt) zerbrochen und verschmolzen wurde."
+    },
+    {
+      "term": "Magmatisch",
+      "definition": "Gestein, das durch das Abkühlen und Erstarren von geschmolzenem Material (Magma) entsteht, also vulkanisch ist."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Rover hat den Distanzrekord von 45,22 Kilometern aufgestellt?",
+    "options": [
+      "Opportunity",
+      "Curiosity",
+      "Perseverance"
+    ],
+    "answerIndex": 2,
+    "explanation": "Perseverance erreichte mit 45,22 Kilometern den neuen Distanzrekord."
+  },
+  "discussion": [
+    "Welche wissenschaftlichen Fragen glaubst du, sind für die Menschheit am wichtigsten: die Suche nach Leben oder das Verständnis der Planetenbildung?",
+    "Wenn wir Beweise für früheres Leben auf einem anderen Planeten finden würden, wie müsste sich das unsere Sicht auf die Rolle des Lebens im Universum verändern?"
+  ],
+  "publishedAt": "2026-12-16T13:48:33.448Z",
+  "sources": [
+    {
+      "title": "NASA-Marsrover beenden ein Jahr voller Rekorde und neuer wissenschaftlicher Erkenntnisse",
+      "url": "https://www.raumfahrer.net/nasa-marsrover-beenden-ein-jahr-voller-rekorde-und-neuer-wissenschaftlicher-erkenntnisse/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

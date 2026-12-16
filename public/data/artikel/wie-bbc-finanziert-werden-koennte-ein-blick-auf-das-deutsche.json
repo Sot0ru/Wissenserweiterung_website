@@ -1,0 +1,76 @@
+{
+  "id": "wie-bbc-finanziert-werden-koennte-ein-blick-auf-das-deutsche",
+  "category": "politik",
+  "title": "Wie BBC finanziert werden könnte: Ein Blick auf das deutsche Modell",
+  "teaser": "Die britische Regierung diskutiert eine Änderung der Finanzierung der BBC. Dabei wird das deutsche Modell mit einem Beitrag pro Haushalt ins Spiel gebracht.",
+  "tags": [
+    "Öffentlich-rechtlicher Rundfunk",
+    "Finanzierung",
+    "Großbritannien",
+    "Medienpolitik"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die britische Regierung plant, die Finanzierung der BBC nach dem deutschen Modell umzustellen, sodass jeder Haushalt einen Beitrag zahlen muss.",
+    "Der aktuelle Beitrag, die sogenannte Licence Fee, wird momentan nur von etwa 80 Prozent der Haushalte gezahlt.",
+    "Die Reform soll die Finanzierung stabilisieren, allerdings gibt es auch Kritik an der Maßnahme."
+  ],
+  "sections": [
+    {
+      "heading": "Warum die Finanzierung der BBC diskutiert wird",
+      "paragraphs": [
+        "Die öffentlich-rechtliche Rundfunkanstalt BBC steht vor großen finanziellen Herausforderungen. Die britische Regierung plant daher eine grundlegende Änderung der Finanzierung. Die Idee ist, die BBC künftig nach dem Modell Deutschlands zu finanzieren: Jeder Haushalt im Vereinigten Königreich soll einen festen Beitrag leisten.",
+        "Laut Premierminister Andy Burnham soll dieser Beitrag jährlich 150 Pfund (etwa 179 Euro) betragen. Dies würde sicherstellen, dass alle Bürger, die die Radio- und Fernsehprogramme empfangen, zur Finanzierung beitragen.",
+        "Aktuell funktioniert das System anders. Der bisherige Beitrag, die sogenannte Licence Fee, wird von ungefähr 80 Prozent der britischen Haushalte gezahlt. Wer angibt, keine öffentlich-rechtlichen Medien zu sehen, kann sich davon befreien lassen. Burnham kritisiert diese Situation als „weder fair noch tragfähig“."
+      ]
+    },
+    {
+      "heading": "Hintergrund: Sparzwang und gesellschaftliche Rolle",
+      "paragraphs": [
+        "Die BBC musste zuletzt auch harte Kürzungen hinnehmen. Im Rahmen eines Sparprogramms sollen die Ausgaben bis 2028 um zehn Prozent gesenkt werden. Das bedeutet laut Berichten, dass etwa 2.000 Arbeitsplätze wegfallen könnten und ganze Kanäle gestrichen werden.",
+        "Burnham betont dabei die wichtige Rolle der BBC als nationale Institution. Er sieht darin eine Aufgabe, etwa Propaganda, wie die von der russischen Regierung, zu entlarven und zu widerlegen. Um die Kosten zu senken, kündigte er auch an, die Topgehälter bei der BBC zu reduzieren.",
+        "Die geplante Umstellung auf eine allgemeine Beitragspflicht soll helfen, die finanzielle Stabilität zu sichern. Allerdings gibt es auch Gegenwind. Die konservative Oppositionsführerin Kemi Badenoch bezeichnete den Vorschlag als „Steuer für jede Familie“."
+      ]
+    }
+  ],
+  "whyItMatters": "Öffentlich-rechtliche Medien sind wichtig, weil sie über verschiedene Perspektiven informieren und die Demokratie unterstützen. Wenn sich die Finanzierung ändert, ändert sich auch, wie diese Medien ihre Aufgaben erfüllen können.",
+  "glossary": [
+    {
+      "term": "Öffentlich-rechtlicher Rundfunk",
+      "definition": "Medien, die staatlich oder öffentlich beauftragt sind und eine breite Bevölkerung erreichen sollen, oft mit dem Auftrag, unabhängig und ausgewogen zu berichten."
+    },
+    {
+      "term": "Licence Fee",
+      "definition": "Der bisherige Beitrag, den Haushalte in Großbritannien zahlen, um das Recht zu haben, öffentlich-rechtliche Medien zu empfangen."
+    },
+    {
+      "term": "Beitrag pro Haushalt",
+      "definition": "Ein fest gesetzter Betrag, den jede Wohneinheit zahlen muss, unabhängig davon, ob alle Mitglieder des Haushalts die Medien nutzen."
+    }
+  ],
+  "quiz": {
+    "question": "Wie hoch ist der geplante jährliche Beitrag pro Haushalt in Großbritannien nach der Reform?",
+    "options": [
+      "180 Pfund",
+      "150 Pfund",
+      "500 Millionen Pfund"
+    ],
+    "answerIndex": 1,
+    "explanation": "Der Premierminister Andy Burnham sieht vor, dass jeder Haushalt jährlich 150 Pfund zahlen soll."
+  },
+  "discussion": [
+    "Welche Vor- und Nachteile hat eine allgemeine Beitragspflicht für öffentlich-rechtliche Medien im Vergleich zu einem freiwilligen Modell?",
+    "Wie kann sichergestellt werden, dass ein öffentlich-rechtlicher Rundfunk seine neutrale und kritische Rolle wahrnimmt, wenn er staatlich oder durch Beiträge finanziert wird?"
+  ],
+  "publishedAt": "2026-12-16T13:54:47.322Z",
+  "sources": [
+    {
+      "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
