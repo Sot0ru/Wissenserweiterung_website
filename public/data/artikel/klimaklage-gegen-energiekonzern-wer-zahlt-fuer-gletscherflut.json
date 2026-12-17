@@ -1,0 +1,89 @@
+{
+  "id": "klimaklage-gegen-energiekonzern-wer-zahlt-fuer-gletscherflut",
+  "category": "politik",
+  "title": "Klimaklage gegen Energiekonzern: Wer zahlt für Gletscherflut?",
+  "teaser": "Vier Menschen aus Peru klagen gegen den Energiekonzern RWE. Sie fordern, dass das Unternehmen für Schutzmaßnahmen gegen eine mögliche Gletscherflut aufkommen muss.",
+  "tags": [
+    "Klimawandel",
+    "Klimagerechtigkeit",
+    "Recht",
+    "Energie",
+    "Umwelt"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Vier Menschen aus Huaraz, Peru, haben eine neue Klimaklage gegen den Energiekonzern RWE eingereicht.",
+    "Sie argumentieren, dass RWE durch seine Treibhausgas-Emissionen zum Risiko einer Katastrophe durch schmelzende Gletscherseebereiche beigetragen hat.",
+    "Die Kläger fordern, dass RWE für Schutzmaßnahmen wie Mauern oder Wasserableitungen aufkommen soll."
+  ],
+  "sections": [
+    {
+      "heading": "Die Gefahr in den peruanischen Anden",
+      "paragraphs": [
+        "In den peruanischen Anden schmelzen die Gletscher rapide. Dadurch füllt sich der Gletschersee Palcacocha, dessen Wasservolumen in den letzten Jahrzehnten stark zugenommen hat. Dieses Wasser fließt durch Flüsse bis in die Stadt Huaraz, wo die Menschen die Bedrohung durch das Schmelzen der Eisberge direkt erleben.",
+        "Experten warnen: Ein Eis- oder Felsabbruch aus diesem See könnte jederzeit zu einer Flut führen, die große Teile der Stadt zerstören würde. Die Betroffenen leben in ständiger Angst vor diesem potenziellen Ereignis."
+      ]
+    },
+    {
+      "heading": "Klimagerechtigkeit vor Gericht",
+      "paragraphs": [
+        "Eine Gruppe von vier Menschen aus Huaraz hat deshalb gegen den Energiekonzern RWE geklagt. Die Kläger behaupten, RWE sei als einer der größten Treibhausgas-Emittenten Europas maßgeblich zum Risiko dieser Gletscherflut beigetragen.",
+        "Sie fordern, dass der Konzern die Kosten für notwendige Schutzmaßnahmen, wie beispielsweise den Bau einer Mauer oder einer Wasserableitung, tragen müsse. Die Forderung basiert auf dem Anteil, den RWE an den weltweiten Emissionen hat.",
+        "Ein Bericht bezifferte den Anteil von RWE an der Klimaerwärmung auf ungefähr 0,4 Prozent. Theoretisch könnte dies bedeuten, dass RWE 0,4 Prozent der Gesamtkosten für die Schutzmaßnahmen übernehmen müsste.",
+        "Die Klage ist ein Versuch, Klimagerechtigkeit durchzusetzen. Eine ähnliche Klage eines peruanischen Landwirts gegen RWE wurde im vergangenen Jahr jedoch abgelehnt, da ein Gutachten das Flutrisiko für sein Eigentum als zu gering einstufte. Das Gericht machte damals aber klar, dass Unternehmen, die viele Klimagase ausstoßen, grundsätzlich für deren Folgen haftbar gemacht werden können."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie sich globale Umweltprobleme wie der Klimawandel auf lokale Gemeinschaften auswirken. Es wirft die Frage auf, wer für die Schäden verantwortlich ist, die durch große Industrieunternehmen entstehen.",
+  "glossary": [
+    {
+      "term": "Treibhausgas-Emittent",
+      "definition": "Ein Unternehmen oder eine Quelle, die große Mengen an Treibhausgasen (wie CO2) in die Atmosphäre abgibt und so zur globalen Erwärmung beiträgt."
+    },
+    {
+      "term": "Klimagerechtigkeit",
+      "definition": "Das Prinzip, dass diejenigen, die am wenigsten zur Klimakrise beigetragen haben, aber am stärksten darunter leiden, besondere Unterstützung und Verantwortung von den Verursachern erhalten sollten."
+    },
+    {
+      "term": "Gletscherflut",
+      "definition": "Eine plötzliche, massive Flut, die durch das schnelle Ausbrechen von Wasser aus einem durch Klimawandel beschleunigt vergrößerten Gletschersee entsteht."
+    }
+  ],
+  "quiz": {
+    "question": "Welchen Anteil an der Klimaerwärmung wurde RWE laut einem Bericht zugeschrieben?",
+    "options": [
+      "0,4 Prozent",
+      "10 Prozent",
+      "Kein Anteil"
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Bericht hatte den von RWE verursachten Anteil an der Klimaerwärmung auf ungefähr 0,4 Prozent berechnet."
+  },
+  "discussion": [
+    "Inwiefern sollte die Verantwortung für Klimaschäden primär bei den einzelnen Unternehmen liegen, oder ist das Problem ein systemisches Problem, das staatliche Regulierung erfordert?",
+    "Wie kann man sicherstellen, dass internationale Klagen gegen große Konzerne erfolgreich sind, wenn die rechtlichen Rahmenbedingungen in verschiedenen Ländern unterschiedlich sind?"
+  ],
+  "publishedAt": "2026-12-17T08:49:58.520Z",
+  "sources": [
+    {
+      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/klimaklage-gegen-energiekonzern-wer-zahlt-fuer-gletscherflut.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Artesonraju Gletscher in Peru, ein Beispiel für die durch Klimawandel bedrohte Gletscherlandschaft.",
+    "credit": {
+      "title": "Artesonraju Glacier.jpg",
+      "author": "Edubucher",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artesonraju_Glacier.jpg"
+    }
+  }
+}

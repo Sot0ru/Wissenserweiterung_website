@@ -1,0 +1,82 @@
+{
+  "id": "trump-legt-veto-gegen-epstein-akten-gesetz-ein",
+  "category": "politik",
+  "title": "Trump legt Veto gegen Epstein-Akten-Gesetz ein",
+  "teaser": "Ein neues Gesetz soll mehr Akten zum Epstein-Skandal freigeben. US-Präsident Trump blockiert es mit einem Veto.",
+  "tags": [
+    "USA",
+    "Justiz",
+    "Transparenz"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "US-Präsident Donald Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt.",
+    "Er begründet die Blockade damit, dass sensible Informationen über mutmaßliche Opfer ohne deren Zustimmung offenlegen müsste.",
+    "Das Gesetz sollte Generalstaatsanwälten und Opfern ermöglichen, Akten des Justizministeriums zu erzwingen."
+  ],
+  "sections": [
+    {
+      "heading": "Was soll das Gesetz bewirken?",
+      "paragraphs": [
+        "Es geht um die Aufarbeitung des Skandals rund um Jeffrey Epstein. Ein neues Gesetz sollte die Freigabe weiterer Akten beschleunigen. Wenn dieses Gesetz in Kraft getreten wäre, hätten Generalstaatsanwälte der Bundesstaaten und die Opfer des Missbrauchskandals mehr Werkzeuge an die Hand bekommen.",
+        "Konkret würde das Gesetz es ihnen ermöglichen, juristisch gegen das Justizministerium vorzugehen. Ziel ist es, Akten zu erzwingen, die bisher zurückgehalten oder stark geschwärzt wurden. Zudem würde es Ermittlern auf Bundesebene das Recht geben, Unterlagen vollständig einzusehen und diese in Gerichtsverfahren zu nutzen.",
+        "Für die Opfer und deren Angehörige bedeutet das die Hoffnung auf eine strafrechtliche Aufarbeitung des Missbrauchskandals."
+      ]
+    },
+    {
+      "heading": "Trumps Veto und die Begründung",
+      "paragraphs": [
+        "Doch kurz vor der Gültigkeit hat US-Präsident Donald Trump sein Veto gegen dieses vom Kongress beschlossene Gesetz eingelegt. Trump begründet diese Blockade damit, dass das Justizministerium sonst sensible Informationen über mutmaßliche Opfer offenlegen müsste, und dies ohne deren Zustimmung geschehen würde.",
+        "Er erklärte in einer Mitteilung des Weißen Hauses, das Gesetz sei „offenkundig verfassungswidrig“. Außerdem habe es die Befugnisse der Regierung im Umgang mit Informationen verletzt. Trump betonte, er könne nicht zulassen, dass Opfer zu „politischen Spielbällen“ würden.",
+        "Er gab jedoch an, dass er einen Entwurf unterzeichnen würde, falls der Kongress eine verfassungskonforme Version vorlegen würde."
+      ]
+    },
+    {
+      "heading": "Die politische Brisanz",
+      "paragraphs": [
+        "Trumps Veto ist ein starkes und seltenes Signal, das sich gegen den Kongress richtet. Es ist wichtig zu wissen, dass der Kongress dieses Veto theoretisch noch mit Zweidrittelmehrheiten in beiden Kammern überstimmen könnte.",
+        "Die Aufarbeitung des Epstein-Falls ist in Trumps zweiter Amtszeit zu einem zentralen Thema geworden. Seine späte Entscheidung zum Veto bringt ihn nun erneut in die öffentliche Debatte und wirft Fragen über seine Motivation auf."
+      ]
+    }
+  ],
+  "whyItMatters": "Themen wie Transparenz und staatliche Macht sind für dich wichtig, weil sie bestimmen, wie viel Öffentlichkeit über wichtige historische Ereignisse erhält. Es geht darum, wer welche Informationen kontrolliert und wie das Rechtssystem funktioniert.",
+  "glossary": [
+    {
+      "term": "Veto",
+      "definition": "Die gesetzliche Macht eines Staatsoberhauptes (hier des US-Präsidenten), ein von Parlamenten beschlossenes Gesetz abzulehnen und so dessen Inkrafttreten zu verhindern."
+    },
+    {
+      "term": "Kongress",
+      "definition": "Das Parlament der Vereinigten Staaten, das aus zwei Kammern besteht: dem Repräsentantenhaus und dem Senat."
+    },
+    {
+      "term": "Verfassungswidrig",
+      "definition": "Ein Gesetz, das gegen die grundlegenden Regeln und Prinzipien des Staatswesens (die Verfassung) verstößt."
+    }
+  ],
+  "quiz": {
+    "question": "Was soll das neue Gesetz primär für die Opfer des Epstein-Skandals ermöglichen?",
+    "options": [
+      "Juristisch gegen das Justizministerium vorzugehen, um Akten zu erzwingen.",
+      "Die sofortige Annullierung aller bisherigen Gerichtsurteile im Fall.",
+      "Die automatische Freigabe aller Akten des Justizministeriums ohne Widerspruch."
+    ],
+    "answerIndex": 0,
+    "explanation": "Das Gesetz ermöglicht es Generalstaatsanwälten und Opfern, juristisch gegen das Justizministerium vorzugehen, um Akten zu erzwingen."
+  },
+  "discussion": [
+    "Inwiefern ist das Recht auf Transparenz staatlicher Akten gegen das Recht auf den Schutz der Privatsphäre und der Opfer abzuwägen?",
+    "Welche Rolle spielt die politische Macht eines Staatsoberhauptes, wenn es Gesetze blockiert, die eigentlich dem öffentlichen Interesse dienen sollen?"
+  ],
+  "publishedAt": "2026-12-17T09:15:05.485Z",
+  "sources": [
+    {
+      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

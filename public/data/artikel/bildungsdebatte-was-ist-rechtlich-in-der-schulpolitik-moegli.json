@@ -1,0 +1,81 @@
+{
+  "id": "bildungsdebatte-was-ist-rechtlich-in-der-schulpolitik-moegli",
+  "category": "politik",
+  "title": "Bildungsdebatte: Was ist rechtlich in der Schulpolitik möglich?",
+  "teaser": "Die AfD fordert in Sachsen-Anhalt große Änderungen in der Bildung. Aber welche dieser Pläne lassen sich wirklich umsetzen?",
+  "tags": [
+    "Bildung",
+    "Recht",
+    "Inklusion",
+    "Migration"
+  ],
+  "readingMinutes": 5,
+  "tldr": [
+    "Die AfD stellt in Sachsen-Anhalt Forderungen wie die Abschaffung von Sonderklassen für Geflüchtete oder die Einführung von Homeschooling.",
+    "Rechtliche Prüfungen zeigen, dass viele dieser Pläne gegen Gesetze wie die UN-Behindertenrechtskonvention oder das Grundgesetz verstoßen könnten.",
+    "Obwohl Länder in Bildungspolitik viel Spielraum haben, gibt es bundesweite und europäische Vorgaben, die nicht ignoriert werden dürfen."
+  ],
+  "sections": [
+    {
+      "heading": "Ländersache vs. Rechtliche Grenzen",
+      "paragraphs": [
+        "Bildungspolitik ist in Deutschland Sache der einzelnen Bundesländer. Das bedeutet, dass die Landesregierungen viel Gestaltungsmacht haben. In Sachsen-Anhalt stellt sich die AfD mit verschiedenen Programmpunkten vor, die große Veränderungen in der Schule bedeuten würden.",
+        "Doch nicht jede politische Forderung ist automatisch rechtlich umsetzbar. Die Pläne der Partei stoßen oft auf rechtliche Hürden, die durch das Grundgesetz, EU-Recht oder internationale Verträge gesetzt werden."
+      ]
+    },
+    {
+      "heading": "Diskriminierung und Inklusion: Was ist erlaubt?",
+      "paragraphs": [
+        "Ein zentraler Kritikpunkt betrifft Kinder von Geflüchteten. Die AfD fordert, diese dauerhaft in speziellen Sonderklassen zu unterrichten, um sie von der „vielfältigen Belastung“ des gemeinsamen Unterrichts fernzuhalten. Dies wird jedoch als rechtswidrig eingestuft.",
+        "Sowohl Urteile des Europäischen Gerichtshofs für Menschenrechte als auch die UN-Kinderrechtskonvention verbieten es, Kinder wegen des Aufenthaltsstatus ihrer Eltern zu benachteiligen. EU-Recht schreibt vor, dass Kinder von Asylsuchenden denselben Zugang zu Bildung wie EU-Bürger erhalten müssen."
+      ]
+    },
+    {
+      "heading": "Von der Schulpflicht zum Homeschooling",
+      "paragraphs": [
+        "Auch die Frage, ob Lernen nur in der Schule stattfinden muss, wird diskutiert. Die AfD möchte, dass Eltern ihre Kinder zu Hause unterrichten können. Hier gibt es zwei große Hürden. Erstens steht in der Landesverfassung von Sachsen-Anhalt eine allgemeine Schulpflicht. Zweitens betont das Bundesverfassungsgericht, dass Schule mehr ist als nur Fachunterricht. Die soziale Entwicklung und der Kontakt zu anderen Meinungen sind dabei wichtig.",
+        "Ein weiterer Punkt ist die Inklusion – das gemeinsame Lernen von Kindern mit und ohne Behinderung. Die AfD kritisiert dieses Modell als „Experiment“. Rechtlich ist es jedoch festgeschrieben, dass ein inklusiver Unterricht die Regel werden soll und nicht abgeschafft werden darf, da dies gegen die UN-Behindertenrechtskonvention verstoßen würde."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Debatten zeigen, wie tief Bildungspolitik in unsere Gesellschaft eingreift. Es geht nicht nur um Lehrpläne, sondern auch um Grundrechte wie Chancengleichheit und das Recht auf Bildung für alle.",
+  "glossary": [
+    {
+      "term": "Inklusion",
+      "definition": "Das gemeinsame Lernen von Kindern mit und ohne Behinderung in regulären Schulklassen."
+    },
+    {
+      "term": "Grundgesetz",
+      "definition": "Das oberste Gesetz Deutschlands, das die Grundrechte aller Bürger festlegt."
+    },
+    {
+      "term": "Homeschooling",
+      "definition": "Das selbstständige Unterrichten von Kindern durch die Eltern zu Hause, anstatt in einer öffentlichen Schule."
+    }
+  ],
+  "quiz": {
+    "question": "Was verlangt die UN-Kinderrechtskonvention bezüglich der Bildung von Kindern von Asylsuchenden?",
+    "options": [
+      "Sie sollen dauerhaft in Sonderklassen unterrichtet werden.",
+      "Sie müssen den gleichen Zugang zu Bildung wie Kinder von EU-Bürgern haben.",
+      "Sie dürfen nur dann lernen, wenn die Eltern es genehmigen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut der Quelle müssen Kinder von Asylsuchenden den gleichen Zugang zu Bildung wie Kinder von EU-Bürgern erhalten."
+  },
+  "discussion": [
+    "Inwiefern sollte die Schule die Vermittlung von gesellschaftlichen Werten übernehmen, und wo endet der Auftrag des Staates gegenüber der Erziehung der Eltern?",
+    "Wie kann ein Bildungssystem so gestaltet werden, dass es sowohl die individuellen Bedürfnisse aller Schüler als auch die notwendige gesellschaftliche Integration fördert?"
+  ],
+  "publishedAt": "2026-12-17T09:09:06.368Z",
+  "sources": [
+    {
+      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

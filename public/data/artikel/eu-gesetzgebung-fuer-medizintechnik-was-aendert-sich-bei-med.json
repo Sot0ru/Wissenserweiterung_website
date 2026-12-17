@@ -1,0 +1,81 @@
+{
+  "id": "eu-gesetzgebung-fuer-medizintechnik-was-aendert-sich-bei-med",
+  "category": "politik",
+  "title": "EU-Gesetzgebung für Medizintechnik: Was ändert sich bei Medizinprodukten?",
+  "teaser": "Die Regeln für medizinische Geräte in der EU stehen vor großen Änderungen. Welche bürokratischen Hürden sollen fallen und wie wird Künstliche Intelligenz reguliert?",
+  "tags": [
+    "EU",
+    "Regulierung",
+    "Technologie",
+    "Gesetzgebung",
+    "Gesundheitswesen"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das Europäische Parlament hat die Reform der EU-Medizinprodukteverordnung (MDR) befeuert, um bürokratische Hürden abzubauen.",
+    "Ein zentraler Streitpunkt ist die Abschaffung regelmäßiger Rezertifizierungen zugunsten unbefristeter Zertifikate bei kontinuierlicher Überwachung.",
+    "Die neuen Regeln sollen auch die Nutzung von Künstlicher Intelligenz (KI) in der Medizintechnik klären und widersprüchliche Vorschriften bündeln."
+  ],
+  "sections": [
+    {
+      "heading": "Warum die Regeln für Medizinprodukte neu geschrieben werden müssen",
+      "paragraphs": [
+        "Die EU-Medizinprodukteverordnung (MDR) ist ein komplexes Regelwerk für alle Geräte, die medizinische Zwecke erfüllen. Die Industrie kritisiert diese Vorschriften oft als massive bürokratische und finanzielle Hürde. Deshalb arbeitet das Europäische Parlament an einer Reform.",
+        "Das Parlament hat seinen Standpunkt für die Verhandlungen freigegeben. Ziel ist es, die Verfahren zu beschleunigen und die Rechtssicherheit zu erhöhen. Ein wichtiger Kritikpunkt der Unternehmen war die Notwendigkeit regelmäßiger Rezertifizierungen. Das Parlament fordert nun grundsätzlich unbefristete Zertifikate für alle Risikoklassen.",
+        "Diese unbefristeten Zertifikate sollen durch eine kontinuierliche Überwachung ersetzt werden. Für besonders innovative Produkte, sogenannte Breakthrough-Produkte, soll es Ausnahmen geben, wenn diese einen bisher ungedeckten medizinischen Bedarf abdecken."
+      ]
+    },
+    {
+      "heading": "Die großen Meinungsverschiedenheiten in Brüssel",
+      "paragraphs": [
+        "Allerdings gibt es intensive Diskussionen zwischen dem Parlament und dem Rat der EU. Während das Parlament eher für unbefristete Zertifikate plädiert, möchte der Rat für Produkte der höchsten Risikoklassen (Klasse III) zunächst weiterhin eine Gültigkeit von fünf Jahren pro Zertifikat sehen.",
+        "Ein weiterer Streitpunkt betrifft die Einstufung von Technologien. Das Parlament schlägt vor, dass etwas, das zehn Jahre auf dem Markt ist, als etabliert gilt. Der Rat hingegen favorisiert eine strengere Liste von „Bewährten Technologien“ (WET), was das Parlament ablehnt.",
+        "Ein hochaktuelles Thema ist Künstliche Intelligenz (KI). Aktuell gibt es widersprüchliche Vorgaben für KI in der Medizintechnik – einmal in der MDR und einmal im AI Act. Das Parlament will diese Regeln bündeln und eine zentrale Klärung durch eine Beauftragung der EU-Kommission anstreben."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Regularien beeinflussen direkt, welche medizinischen Hilfsmittel in Europa verfügbar sind. Wenn die Regeln vereinfacht werden, können innovative Technologien schneller zum Patienten gelangen. Das ist besonders relevant für dich, wenn du dich für Gesundheit und Technik interessierst.",
+  "glossary": [
+    {
+      "term": "MDR",
+      "definition": "Medizinprodukteverordnung: Das EU-Gesetz, das die Sicherheit und Leistung von medizinischen Geräten in Europa regelt."
+    },
+    {
+      "term": "Rezertifizierung",
+      "definition": "Ein regelmäßiger Prüfprozess, bei dem ein Produkt nach einer gewissen Zeit erneut offiziell als konform mit den Vorschriften bestätigt werden muss."
+    },
+    {
+      "term": "KI",
+      "definition": "Künstliche Intelligenz: Systeme, die menschenähnliche kognitive Funktionen wie Lernen und Problemlösen nachahmen."
+    },
+    {
+      "term": "Trilogverhandlungen",
+      "definition": "Verhandlungen zwischen den drei wichtigsten EU-Institutionen: Parlament, Kommission und Europäischer Rat."
+    }
+  ],
+  "quiz": {
+    "question": "Was fordert das Europäische Parlament im Gegensatz zum Rat bezüglich der Gültigkeit von Zertifikaten für hochriskante Medizinprodukte?",
+    "options": [
+      "Eine feste Gültigkeit von zehn Jahren",
+      "Keine Zertifikate, sondern nur Zulassungen",
+      "Unbefristete Zertifikate bei kontinuierlicher Überwachung"
+    ],
+    "answerIndex": 2,
+    "explanation": "Das Parlament fordert grundsätzlich unbefristete Zertifikate, während der Rat zunächst eine Fünfjahresfrist für Produkte der höchsten Risikoklassen befürwortet."
+  },
+  "discussion": [
+    "Wie balanciert man den Wunsch nach schneller Innovation (wie KI-gestützte Geräte) mit der Notwendigkeit maximaler Patientensicherheit in der Medizin?",
+    "Welche Rolle sollte eine internationale Regulierung spielen, wenn nationale Gesundheitssysteme unterschiedliche Anforderungen stellen?"
+  ],
+  "publishedAt": "2026-12-17T08:30:10.675Z",
+  "sources": [
+    {
+      "title": "EU-Parlament macht Weg frei für Reform der Medizinprodukteverordnung",
+      "url": "https://www.aerzteblatt.de/news/eu-parlament-macht-weg-frei-fur-reform-der-medizinprodukteverordnung-fa58d8fb-4fa4-46ee-8180-e8dfd4f3b8a8",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

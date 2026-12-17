@@ -1,0 +1,83 @@
+{
+  "id": "wie-teleskope-sterne-ausschalten-um-ferne-planeten-zu-sehen",
+  "category": "wissenschaft",
+  "title": "Wie Teleskope Sterne „ausschalten“, um ferne Planeten zu sehen",
+  "teaser": "Ein technologischer Durchbruch ermöglicht es, das grelle Licht eines Sterns fast vollständig zu blockieren. Das könnte uns helfen, erdähnliche Welten in unserem Sonnensystem zu finden.",
+  "tags": [
+    "Weltraum",
+    "Planeten",
+    "Optik",
+    "Astronomie",
+    "Technik"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das NASA Roman Space Telescope hat gezeigt, dass es das Licht eines Sterns mit über 99,9999% blockieren kann. Dies geschieht mit einem Gerät namens Koronagrafen-Instrument.",
+    "Diese Fähigkeit ist entscheidend, weil Sterne so viel heller leuchten, dass die Planeten, die sie umkreisen, kaum sichtbar sind.",
+    "Der Erfolg ebnet den Weg, um direkt Bilder von erdähnlichen Welten und nach Anzeichen von Leben zu suchen."
+  ],
+  "sections": [
+    {
+      "heading": "Das Problem: Sterne sind viel zu hell",
+      "paragraphs": [
+        "Wenn Astronomen nach Planeten außerhalb unseres Sonnensystems suchen – sogenannten Exoplaneten – stehen sie vor einem riesigen Problem. Die Sterne, die diese Planeten umkreisen, strahlen extrem hell. Ein Stern kann Hunderte von Millionen Mal heller sein als ein Planet, der ihn umkreist.",
+        "Das bedeutet, das Licht des Sterns „überstrahlt“ das schwache Licht, das der Planet reflektiert. Normale Teleskope haben große Schwierigkeiten, diesen winzigen, dunklen Planeten vom hellen Stern zu unterscheiden. Deshalb wurden bisher fast alle bekannten Exoplaneten indirekt entdeckt, indem man beobachtet hat, wie sie den Lichtschein ihres Sterns beeinflussen."
+      ]
+    },
+    {
+      "heading": "Der Trick: Das Licht „ausschalten“",
+      "paragraphs": [
+        "Das Roman Space Telescope von der NASA hat einen Durchbruch erzielt, um dieses Problem zu lösen. Forscher konnten das Licht des Sterns Beta Carinae so stark unterdrücken, dass es fast verschwindet. Die Technik nutzt einen sogenannten Koronagrafen.",
+        "Ein Koronagraph ist im Grunde ein hochpräzises Gerät, das mit sorgfältig platzierten Masken und verformbaren Spiegeln arbeitet. Es blockiert gezielt das Licht des Sterns, während es versucht, das viel schwächere Licht des Planeten durchzulassen. Die Wissenschaftler nennen diesen Prozess „Digging the dark hole“.",
+        "Anstatt das Licht sofort komplett zu eliminieren, wird es schrittweise reduziert. Dies ist ein iterativer Prozess: Das Instrument führt Dutzende von stundenlangen Durchläufen durch, bei denen es ständig die Restlichtmenge misst und die Einstellungen korrigiert, bis ein Rekordniveau der Lichtunterdrückung erreicht ist."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für die Zukunft?",
+      "paragraphs": [
+        "Dieser technologische Erfolg ist ein wichtiger Meilenstein auf der Suche nach Leben außerhalb der Erde. Während bisher nur sehr große, junge Planeten direkt abgebildet werden konnten, zielt die Roman-Mission darauf ab, ältere, kältere und viel schwächere Welten zu erfassen.",
+        "Langfristig wollen Astronomen Planeten finden, die unserer Erde ähneln – also felsige Welten in der sogenannten habitablen Zone eines sonnenähnlichen Sterns. Um diese kleinen, dunklen Planeten zu sehen, braucht es eine noch höhere Empfindlichkeit. Das Roman-Teleskop bereitet den Weg für künftige Missionen, die die ersten direkten Bilder solcher erdähnlichen Welten liefern könnten."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es die Grenzen dessen verschiebt, was wir über unser Universum wissen. Es geht darum, herauszufinden, ob wir alleine in diesem riesigen Kosmos sind und ob es andere Orte gibt, an denen Leben möglich ist.",
+  "glossary": [
+    {
+      "term": "Exoplanet",
+      "definition": "Ein Planet, der außerhalb unseres Sonnensystems kreist."
+    },
+    {
+      "term": "Koronagraph",
+      "definition": "Ein optisches Instrument, das das Licht eines hellen Sterns blockiert, um schwächere Objekte dahinter oder daneben sichtbar zu machen."
+    },
+    {
+      "term": "Habitable Zone",
+      "definition": "Der Bereich um einen Stern, in dem die Temperaturen theoretisch flüssiges Wasser auf der Oberfläche eines Planeten ermöglichen könnten."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Hauptschwierigkeit, wenn Astronomen nach Exoplaneten suchen?",
+    "options": [
+      "Die Planeten sind zu weit entfernt, um sie überhaupt zu sehen.",
+      "Die Sterne leuchten so hell, dass die Planeten fast unsichtbar werden.",
+      "Die Teleskope sind zu klein, um die Planeten aufzunehmen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Sterne sind so hell, dass ihr Licht das schwache reflektierte Licht der Planeten überstrahlt."
+  },
+  "discussion": [
+    "Welche ethischen oder philosophischen Fragen wirft die Möglichkeit auf, Leben auf anderen Planeten zu entdecken?",
+    "Wie beeinflusst technischer Fortschritt in der Astrophysik unser Verständnis von unserem eigenen Planeten, der Erde?"
+  ],
+  "publishedAt": "2026-12-17T08:56:56.783Z",
+  "sources": [
+    {
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

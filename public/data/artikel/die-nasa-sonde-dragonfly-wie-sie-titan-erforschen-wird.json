@@ -1,0 +1,95 @@
+{
+  "id": "die-nasa-sonde-dragonfly-wie-sie-titan-erforschen-wird",
+  "category": "astronomie",
+  "title": "Die NASA-Sonde „Dragonfly“: Wie sie Titan erforschen wird",
+  "teaser": "Eine riesige Raumsonde soll den Saturnmond Titan untersuchen. Er erfährt, welche Hightech-Kameras diese Reise begleiten.",
+  "tags": [
+    "Planeten",
+    "Weltraum",
+    "Saturn",
+    "Erkundung",
+    "Kosmos"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die NASA-Mission „Dragonfly“ soll den Saturnmond Titan untersuchen, der riesig ist und extrem kalt ist.",
+    "Sie wird mit dem System „DragonCam“ ausgestattet, einer Kameraserie, die Nah- und Panoramabilder liefern kann.",
+    "Die Sonde soll 2028 starten und Ende 2034 auf Titan ankommen, um dessen Oberfläche zu kartieren."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Fluggerät für eine eisige Welt",
+      "paragraphs": [
+        "Die NASA arbeitet an einer großen Raumsonde namens „Dragonfly“. Dieses Gerät ist dafür gedacht, den größten Mond des Saturn, Titan, zu erkunden. Titan ist eine faszinierende Welt, die eine ganz eigene Atmosphäre und Oberfläche hat. Die Sonde wird nicht einfach nur fliegen, sondern auch landen, um Proben zu sammeln.",
+        "Die Herausforderung ist enorm: Die Temperaturen auf Titan können bis zu minus 179 Grad Celsius sinken. Um diesen extremen Bedingungen standzuhalten, sind spezielle Schutzsysteme notwendig. Die Kameras werden in Gehäusen untergebracht, die die Instrumente vor dieser Kälte isolieren."
+      ]
+    },
+    {
+      "heading": "Die Augen der Mission: Was „DragonCam“ kann",
+      "paragraphs": [
+        "Das Herzstück der visuellen Erkundung ist das System „DragonCam“. Dieses besteht aus sieben Kameras. Sie sind dafür ausgelegt, die Oberfläche von Titan sowohl aus der Luft als auch vom Boden aus zu erfassen. Diese Kameras sind nicht nur für einfache Fotos zuständig.",
+        "Ein spezielles LED-System, das Licht im Spektrum von Infrarot bis Ultraviolett erzeugt, hilft den Wissenschaftlern, die Zusammensetzung der Materialien zu bestimmen. Wenn Titan nachts ist – was fast acht Erdtage dauert – kann DragonCam sogar organische Moleküle identifizieren, die unter UV-Licht leuchten. Das ermöglicht es, die geologische Geschichte dieses Himmelskörpers zu rekonstruieren.",
+        "Die Kameras arbeiten in verschiedenen Modi. Zwei Kameras vorne liefern durch eine Weitwinkel- und eine mittlere Bildwinkelkamera eine stereoskopische Ansicht des Geländes. Zwei Kameras unten helfen dem Team, einen sicheren Landeplatz für die Probenentnahme zu finden. Eine hochauflösende Mikroskopkamera wird direkt auf die Bohrstelle gerichtet, um Details der Sandkörner zu zeigen."
+      ]
+    },
+    {
+      "heading": "Ein Meilenstein für die Weltraumforschung",
+      "paragraphs": [
+        "Die Möglichkeit, Titan aus neuen Perspektiven zu sehen, ist für die Wissenschaft besonders spannend. Die Sonde liefert nicht nur Detailaufnahmen, sondern auch weitreichende Panoramen der Landschaft. Dies gibt den Forschern tiefere Einblicke in die Prozesse, die diese einzigartige Welt geformt haben.",
+        "„Dragonfly“ trägt weitere Instrumente bei sich, darunter Spektrometer zur Analyse von Strahlung und Massenspektrometer. Der Start der gesamten Mission ist für Juli 2028 geplant, und die Ankunft auf Titan soll Ende 2034 erfolgen. Die Integration dieser komplexen Instrumente ist ein wichtiger Schritt auf dem Weg zu dieser beispiellosen Erkundungsmission."
+      ]
+    }
+  ],
+  "whyItMatters": "Wenn du dich für Naturwissenschaften interessierst, zeigt dieses Projekt, wie moderne Technik genutzt wird, um Fragen über ferne Planeten zu beantworten. Es verdeutlicht, dass die Suche nach neuen Lebensformen oder die Entschlüsselung von Planetenhistorien extrem komplizierte Ingenieursleistungen erfordert.",
+  "glossary": [
+    {
+      "term": "Titan",
+      "definition": "Der größte Mond des Saturn, der eine dichte Atmosphäre und eine Oberfläche mit flüssigen Kohlenwasserstoffen besitzt."
+    },
+    {
+      "term": "Spektrometer",
+      "definition": "Ein wissenschaftliches Instrument, das Licht in seine verschiedenen Wellenlängen zerlegt, um Informationen über die chemische Zusammensetzung von Objekten zu gewinnen."
+    },
+    {
+      "term": "Stereoskopisch",
+      "definition": "Die Fähigkeit, durch zwei leicht versetzte Bilder eine dreidimensionale Tiefe wahrzunehmen, ähnlich wie mit zwei Augen."
+    }
+  ],
+  "quiz": {
+    "question": "Wann ist der Start der Raumsonde „Dragonfly“ für die Mission nach Titan geplant?",
+    "options": [
+      "Juli 2028",
+      "Mitte November 2026",
+      "Ende 2034"
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Start der Mission ist für Juli 2028 geplant, während die Ankunft auf Titan Ende 2034 erwartet wird."
+  },
+  "discussion": [
+    "Welche ethischen Fragen könnten sich stellen, wenn wir auf einem anderen Himmelskörper wie Titan Hinweise auf organische Moleküle finden, die Lebensformen ähneln?",
+    "Wie wichtig ist es, dass wissenschaftliche Instrumente so extremen Umgebungen – wie die Kälte auf Titan – standhalten können, und welche Herausforderungen bringt das für die Entwicklung mit sich?"
+  ],
+  "publishedAt": "2026-12-17T09:02:50.249Z",
+  "sources": [
+    {
+      "title": "NASA-Raumsonde „Dragonfly“ für die Titan-Mission erhält seine „Augen“",
+      "url": "https://www.raumfahrer.net/nasa-raumsonde-dragonfly-fuer-die-titan-mission-erhaelt-seine-augen/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/die-nasa-sonde-dragonfly-wie-sie-titan-erforschen-wird.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "Die NASA-Sonde Dragonfly auf Titan, die die Oberfläche erforscht.",
+    "credit": {
+      "title": "Wonderwall Radiator.jpg",
+      "author": "NASA/GSFC/ Pete Barfknecht",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wonderwall_Radiator.jpg"
+    }
+  }
+}

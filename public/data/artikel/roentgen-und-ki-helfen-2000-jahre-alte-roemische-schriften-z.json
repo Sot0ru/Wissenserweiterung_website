@@ -1,0 +1,82 @@
+{
+  "id": "roentgen-und-ki-helfen-2000-jahre-alte-roemische-schriften-z",
+  "category": "wissenschaft",
+  "title": "Röntgen und KI helfen, 2000 Jahre alte römische Schriften zu entschlüsseln",
+  "teaser": "Volkanasche hat antike Schriften konserviert, aber auch zerstört. Neue Technologie könnte die Geheimnisse der Herculaner enthüllen.",
+  "tags": [
+    "Antike",
+    "Technik",
+    "Archäologie",
+    "Materialwissenschaft",
+    "KI"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Forscher nutzen Röntgenbilder und Künstliche Intelligenz, um fragile, carbonisierte römische Schriften zu analysieren, die durch den Ausbruch des Vesuvs konserviert wurden.",
+    "Eine neue Entdeckung – Spuren von Blei in der alten Tinte – hilft, die Schrift von dem Papyrus zu unterscheiden, da Röntgenstrahlen Blei besser erkennen als Kohlenstoff.",
+    "Durch Tests mit künstlich erzeugten, verbrannten Manuskripten können die Algorithmen der KI trainiert werden, um die Texte digital zu rekonstruieren."
+  ],
+  "sections": [
+    {
+      "heading": "Die Herausforderung der römischen Manuskripte",
+      "paragraphs": [
+        "Vor fast 2000 Jahren begrub der Ausbruch des Vesuvs die römische Stadt Herculaneum. Dort wurden wertvolle Manuskripte, sogenannte Herculaneum-Papyri, unter vulkanischem Gestein und Asche konserviert. Die intensive Hitze hat die Schriften zwar erhalten, indem sie sie „carbonisiert“ – also zu einer kohlenstoffhaltigen Substanz verbrannt hat. Das Problem ist: Diese Manuskripte sind extrem spröde und können nicht einfach geöffnet werden, ohne zerstört zu werden.",
+        "Bisher konnten Forscher zwar einige Texte entschlüsseln, aber die meisten bleiben zu zerbrechlich, um sie physisch zu bearbeiten. Um die verborgenen Inhalte freizulegen, setzen Wissenschaftler auf hochmoderne Methoden wie Röntgen-Tomographie (eine Art 3D-Röntgenbild) und Künstliche Intelligenz (KI). Diese Werkzeuge ermöglichen es, die Manuskripte virtuell zu „entrollen“ und Teile des Inhalts zu lesen, ohne sie anfassen zu müssen."
+      ]
+    },
+    {
+      "heading": "Der Schlüssel liegt im Blei",
+      "paragraphs": [
+        "Ein großes Hindernis bei der digitalen Analyse ist, dass sowohl die Tinte als auch der verbrannte Papyrus hauptsächlich aus Kohlenstoff bestehen. Dadurch sind sie in Röntgenbildern kaum voneinander zu unterscheiden. Hier kommt eine unerwartete Entdeckung ins Spiel: Forscher haben Spuren von Blei in einigen der alten Schriften gefunden.",
+        "Da Röntgenstrahlen Blei deutlich besser von Papyrus unterscheiden können, schlägt das Team vor, die Manuskripte zuerst auf diesen Metallspuren zu untersuchen. Diese Methode könnte dabei helfen, die vielversprechendsten Kandidaten für die virtuelle Entschlüsselung auszuwählen. Um dies zu testen, erstellten die Wissenschaftler eigene, beschädigte Nachbildungen der alten Manuskripte. Sie schrieben diese mit Tinten unterschiedlicher Bleikonzentrationen und brachten sie dann einer Hitze ausgesetzt, um den vulkanischen Brand nachzubilden."
+      ]
+    },
+    {
+      "heading": "KI lernt am Modell",
+      "paragraphs": [
+        "Mit einer Technik namens Röntgenfluoreszenz konnten die Forscher das Blei in ihren Testmanuskripten erfolgreich nachweisen. Anschließend kombinierten sie Röntgen-Tomographie mit spezieller Software. So konnten sie einige der geschriebenen Wörter in ihren Modellscrolls wiederherstellen. Die Ergebnisse zeigen, dass die Identifizierung von Blei ein neuer Weg sein kann, um schwierige Manuskripte zu entschlüsseln.",
+        "Besonders wichtig ist jedoch, dass die Forscher ihre eigenen, beschrifteten Nachbildungen nutzen können, um die Algorithmen der KI zu trainieren und zu verbessern. Wenn die Software anhand bekannter Texte trainiert wird, wird ihre Fähigkeit steigen, die verborgene Schrift auf echten, unbekannten alten Manuskripten erfolgreich zu rekonstruieren."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Forschung zeigt, wie moderne Technologie – KI und Materialwissenschaft – helfen kann, Wissen aus der Vergangenheit zu retten. Es ist ein Beispiel dafür, wie Wissenschaft aktiv dazu beiträgt, Kultur und Geschichte zu bewahren.",
+  "glossary": [
+    {
+      "term": "Carbonisiert",
+      "definition": "Der Prozess, bei dem organische Materialien durch Hitze zu einer kohlenstoffhaltigen, oft spröden Substanz verbrannt werden, ohne vollständig zu verbrennen."
+    },
+    {
+      "term": "Röntgen-Tomographie",
+      "definition": "Eine bildgebende Technik, die dreidimensionale (3D) Bilder von einem Objekt erstellt, indem sie Röntgenstrahlen aus verschiedenen Winkeln durch das Objekt schickt."
+    },
+    {
+      "term": "Künstliche Intelligenz (KI)",
+      "definition": "Computerprogramme, die menschenähnliche kognitive Funktionen wie Lernen, Problemlösung und Mustererkennung simulieren können."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Element wurde in der antiken Tinte der Herculaner gefunden und half bei der Unterscheidung der Schrift von dem Papyrus?",
+    "options": [
+      "Kohlenstoff",
+      "Silber",
+      "Blei"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Forscher identifizierten Spuren von Blei, da Röntgenstrahlen dieses Element besser von Kohlenstoff unterscheiden können."
+  },
+  "discussion": [
+    "Wie glaubst du, könnte die Kombination aus KI und traditioneller Wissenschaft (wie Archäologie) die Entdeckung neuer historischer Erkenntnisse beschleunigen?",
+    "Welche ethischen Fragen entstehen, wenn wir durch hochtechnologische Methoden historische Artefakte digital rekonstruieren und damit verändern?"
+  ],
+  "publishedAt": "2026-12-17T08:36:33.727Z",
+  "sources": [
+    {
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
