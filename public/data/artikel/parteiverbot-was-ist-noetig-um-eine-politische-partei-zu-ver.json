@@ -1,0 +1,80 @@
+{
+  "id": "parteiverbot-was-ist-noetig-um-eine-politische-partei-zu-ver",
+  "category": "politik",
+  "title": "Parteiverbot: Was ist nötig, um eine politische Partei zu verbieten?",
+  "teaser": "Parteien sind in Demokratien geschützt. Aber gibt es Grenzen? Wir erklären, wann ein Parteiverbot möglich ist und wie die rechtlichen Hürden aussehen.",
+  "tags": [
+    "Demokratie",
+    "Recht",
+    "Grundgesetz"
+  ],
+  "readingMinutes": 5,
+  "tldr": [
+    "Ein Parteiverbot ist ein extremes Mittel und wird nur zur Vorbeugung eingesetzt, wenn eine Partei die freiheitlich-demokratische Grundordnung gefährdet.",
+    "Dafür müssen drei Voraussetzungen erfüllt sein: verfassungsfeindliche Ziele, die Möglichkeit zur Umsetzung und das Potenzial, diese Ziele umzusetzen.",
+    "Das Bundesverfassungsgericht entscheidet rein rechtlich, ob die Voraussetzungen gegeben sind, während die Entscheidung, ob ein Antrag überhaupt gestellt wird, politisch ist."
+  ],
+  "sections": [
+    {
+      "heading": "Warum gibt es ein Parteiverbot in einer Demokratie?",
+      "paragraphs": [
+        "Politische Parteien sind ein zentraler Pfeiler jeder Demokratie. Sie ermöglichen den freien Wettbewerb politischer Ideen. Das Grundgesetz schützt diese Parteien stark. Aber es gibt auch eine Schutzmauer: das Parteiverbot. Dieses Konzept dient der sogenannten „wehrhaften Demokratie“.",
+        "Es soll verhindern, dass jemand von innen heraus die Demokratie abschaffen kann. Diese Idee ist eine Lehre aus historischen Ereignissen, wie dem Scheitern der Weimarer Republik oder der NS-Diktatur. Wenn eine Partei eine Gefahr für die Demokratie, die Menschenwürde oder den Rechtsstaat darstellt, kann sie theoretisch verboten werden. Dieses Verbot ist aber immer das allerletzte Mittel."
+      ]
+    },
+    {
+      "heading": "Die drei Hürden für ein Parteiverbot",
+      "paragraphs": [
+        "Das Bundesverfassungsgericht (BVerfG) kann eine Partei nicht einfach so verbieten. Es braucht einen Antrag von Bundestag, Bundesregierung oder Bundesrat. Die rechtlichen Hürden sind deshalb sehr hoch. Laut Artikel 21 Absatz 2 des Grundgesetzes müssen Parteien verboten werden, wenn sie nach ihren Zielen oder dem Verhalten ihrer Anhänger darauf ausgehen, die freiheitlich-demokratische Grundordnung zu beeinträchtigen oder zu beseitigen. Diese Grundordnung umfasst den Schutz der Menschenwürde, die Demokratie und den Rechtsstaat.",
+        "Das BVerfG hat diese Vorgaben konkretisiert. Für ein Verbot müssen laut Gericht drei Dinge erfüllt sein: Erstens, es müssen verfassungsfeindliche Ziele der Partei oder verfassungsfeindliches Verhalten ihrer Anhänger vorliegen. Zweitens, diese Ziele müssen umsetzbar sein. Drittens, muss die Partei das Potenzial haben, diese Ziele tatsächlich umzusetzen. Ein Verbot ist also kein Gesinnungs- oder Weltanschauungsverbot, sondern ein Eingriff in die Demokratie selbst."
+      ]
+    },
+    {
+      "heading": "Rechtliche Prüfung versus politische Entscheidung",
+      "paragraphs": [
+        "Es ist wichtig zu unterscheiden: Die Frage, ob die Voraussetzungen für ein Verbot erfüllt sind, ist eine rein rechtliche Frage, die das BVerfG klärt. Die politische Entscheidung – also ob man überhaupt einen Verbotsantrag stellen will – liegt in der Hand der Politik. Die Arbeitsgruppen von Bund und Ländern prüfen diese Chancen, um der Politik eine Grundlage zu geben.",
+        "Zudem gibt es unterschiedliche Ebenen der Beobachtung. Wenn Geheimdienste wie der Verfassungsschutz eine Partei als „gesichert rechtsextremistisch“ einstufen, bedeutet das eine Beobachtung durch Nachrichtendienste. Diese Einstufung ist aber keine Voraussetzung für ein Parteiverbot. Ein Verbot setzt die Einhaltung der strengen Kriterien des Grundgesetzes voraus."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Menschen, die sich politisch informieren, ist es wichtig zu verstehen, wie die demokratischen Spielregeln funktionieren. Dieses Thema zeigt, wie ein Staat seine Grundwerte verteidigt, ohne dabei die Meinungsfreiheit komplett außer Kraft zu setzen.",
+  "glossary": [
+    {
+      "term": "Wehrhafte Demokratie",
+      "definition": "Das Prinzip, dass eine Demokratie sich selbst gegen diejenigen verteidigt, die versuchen, sie abzuschaffen."
+    },
+    {
+      "term": "Grundgesetz",
+      "definition": "Das oberste Gesetz Deutschlands, das die grundlegenden Rechte und Strukturen des Staates festlegt."
+    },
+    {
+      "term": "BVerfG",
+      "definition": "Das Bundesverfassungsgericht, das die Einhaltung des Grundgesetzes überwacht und Entscheidungen zu Verfassungsfragen fällt."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist laut BVerfG eine notwendige Voraussetzung für ein Parteiverbot?",
+    "options": [
+      "Es müssen verfassungsfeindliche Ziele der Partei oder ihr Verhalten belegt sein.",
+      "Die Partei muss nachweislich keine Anhänger mehr haben.",
+      "Die Partei muss von der Mehrheit aller Bürger abgelehnt werden."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die drei Voraussetzungen sind: verfassungsfeindliche Ziele, das Potenzial zur Umsetzung und die Möglichkeit zur Umsetzung."
+  },
+  "discussion": [
+    "Wie kann man eine politische Partei bekämpfen, die demokratische Werte untergräbt, wenn ein Parteiverbot als letztes Mittel gilt?",
+    "Wo zieht man die Grenze zwischen zulässiger politischer Kritik und verfassungswidrigem Verhalten einer Partei?"
+  ],
+  "publishedAt": "2026-12-18T08:44:58.341Z",
+  "sources": [
+    {
+      "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

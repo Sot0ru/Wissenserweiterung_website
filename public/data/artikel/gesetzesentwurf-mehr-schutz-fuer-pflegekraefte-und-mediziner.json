@@ -1,0 +1,81 @@
+{
+  "id": "gesetzesentwurf-mehr-schutz-fuer-pflegekraefte-und-mediziner",
+  "category": "politik",
+  "title": "Gesetzesentwurf: Mehr Schutz für Pflegekräfte und Mediziner",
+  "teaser": "Angriffe auf Beschäftigte im Gesundheitswesen nehmen zu. Ein neuer Gesetzentwurf soll diese Berufsgruppen strafrechtlich stärken.",
+  "tags": [
+    "Gesetzgebung",
+    "Sicherheit",
+    "Arbeitsbedingungen",
+    "Recht"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Der Bundestag berät über einen Gesetzentwurf, der Beschäftigte im Gesundheitswesen stärker schützen soll.",
+    "Der Entwurf sieht einen besonderen strafrechtlichen Schutz für Heilberufe, Pflegekräfte und Personal des öffentlichen Nahverkehrs vor.",
+    "Bei schweren Verstößen drohen künftig Freiheitsstrafen von bis zu zehn Jahren."
+  ],
+  "sections": [
+    {
+      "heading": "Warum wird dieser Schutz überhaupt benötigt?",
+      "paragraphs": [
+        "Die Funktionsfähigkeit unserer Gesellschaft hängt stark von Menschen ab, die täglich im Dienst stehen. Dazu gehören nicht nur Polizisten und Feuerwehrleute, sondern auch Beschäftigte in Kliniken und Arztpraxen. Die Bundesjustizministerin Stefanie Hubig hat hervorgehoben, dass Angriffe auf diese Berufsgruppen immer häufiger werden.",
+        "Genau deshalb wird im Bundestag über einen Gesetzentwurf beraten, der den strafrechtlichen Schutz des Gemeinwesens stärken soll. Das Ziel ist, dass Angriffe auf diese wichtigen Berufsgruppen konsequenter bestraft werden."
+      ]
+    },
+    {
+      "heading": "Was genau soll das Gesetz ändern?",
+      "paragraphs": [
+        "Der Gesetzentwurf sieht einen besonderen strafrechtlichen Schutz generell für Angehörige von Heilberufen vor. Das betrifft nicht nur Personal in Notaufnahmen und Notdiensten, sondern auch weitere Ärzte und Pflegekräfte sowie Mitarbeiter von Apotheken.",
+        "Ähnlich soll dies auch für Beschäftigte gemeinschaftswichtiger Unternehmen gelten. Dazu zählen zum Beispiel Zugbegleiter und anderes Personal im öffentlichen Personenverkehr. Auch kommunale Amts- und Mandatsträger sollen besser geschützt werden."
+      ]
+    },
+    {
+      "heading": "Welche Strafen drohen bei Verstößen?",
+      "paragraphs": [
+        "Die Begründung für die Neuregelung ist die besorgniserregende Entwicklung der Übergriffe. Das Gesetz soll verhindern, dass solche Angriffe die Funktionsfähigkeit des Gemeinwesens gravierend beeinträchtigen und den gesellschaftlichen Zusammenhalt erschüttern.",
+        "Bei Verstößen drohen in schweren Fällen künftig Freiheitsstrafen von bis zu zehn Jahren. Zudem wird geprüft, ob Gerichten bei Verurteilungen wegen Volksverhetzung das passive Wahlrecht zeitweise entzogen werden kann, wenn die Strafe mindestens ein Jahr beträgt."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es direkt die Sicherheit der Menschen betrifft, die uns im Alltag helfen. Wenn diese Berufsgruppen nicht geschützt sind, leidet die gesamte Gesellschaft.",
+  "glossary": [
+    {
+      "term": "Gemeinwesen",
+      "definition": "Die Gemeinschaft, die zusammenhält und für das öffentliche Leben zuständig ist (z. B. Krankenhäuser, Polizei)."
+    },
+    {
+      "term": "Heilberufe",
+      "definition": "Berufe, die sich mit der Heilung und Pflege von Menschen beschäftigen, wie Ärzte und Pflegefachkräfte."
+    },
+    {
+      "term": "Strafrechtlicher Schutz",
+      "definition": "Der gesetzliche Schutz, der festlegt, welche Handlungen als Straftat gelten und welche Strafen für sie vorgesehen sind."
+    }
+  ],
+  "quiz": {
+    "question": "Wie hoch ist die maximale Freiheitsstrafe, die bei schweren Verstößen gegen den neuen Schutz drohen könnte?",
+    "options": [
+      "Zwanzig Jahre",
+      "Zehn Jahre",
+      "Fünf Jahre"
+    ],
+    "answerIndex": 1,
+    "explanation": "Der Gesetzentwurf sieht bei schweren Fällen eine Freiheitsstrafe von bis zu zehn Jahren vor."
+  },
+  "discussion": [
+    "Inwiefern sollte der Staat in die persönlichen Arbeitsbedingungen und die Sicherheit von Berufsgruppen eingreifen, die im Dienst stehen?",
+    "Was sind die ethischen Grenzen, wenn Gesetze wie die Entziehung des Wahlrechts bei Volksverhetzung angewendet werden?"
+  ],
+  "publishedAt": "2026-12-18T08:14:32.863Z",
+  "sources": [
+    {
+      "title": "Neues Gesetz soll Beschäftigte im Gesundheitswesen besser schützen",
+      "url": "https://www.aerzteblatt.de/news/neues-gesetz-soll-beschaftigte-im-gesundheitswesen-besser-schutzen-8db2b5dc-1da6-4754-bdbe-afe833d5ed31",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

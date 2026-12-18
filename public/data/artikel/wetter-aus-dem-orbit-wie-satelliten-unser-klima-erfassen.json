@@ -1,0 +1,93 @@
+{
+  "id": "wetter-aus-dem-orbit-wie-satelliten-unser-klima-erfassen",
+  "category": "wissenschaft",
+  "title": "Wetter aus dem Orbit: Wie Satelliten unser Klima erfassen",
+  "teaser": "Du hast schon mal über das Wetter nachgedacht? Erfahre, wie hochmoderne Satelliten wie MetOp-SG uns helfen, das Klima und die Atmosphäre unseres Planeten zu verstehen.",
+  "tags": [
+    "Klima",
+    "Atmosphäre",
+    "Erdbeobachtung",
+    "Technik"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Satelliten wie MetOp-SG liefern wichtige Daten über Temperatur, Niederschlag und Wind direkt aus der Erdumlaufbahn.",
+    "Diese hochauflösenden Messungen sind entscheidend für präzisere Wettervorhersagen und die Klimaforschung.",
+    "Die europäischen Missionen nutzen starke Trägerraketen wie die Ariane 6, um diese wichtigen Beobachter in den Orbit zu befördern."
+  ],
+  "sections": [
+    {
+      "heading": "Warum wir Satelliten brauchen, um unseren Planeten zu verstehen",
+      "paragraphs": [
+        "Stell dir vor, du könntest unseren Planeten von oben beobachten, um genau zu sehen, was in der Atmosphäre passiert. Genau das machen Wetter- und Klimasatelliten. Diese künstlichen Beobachter sind unerlässlich, um die Prozesse auf der Erde zu messen, die wir von unten nicht immer vollständig erfassen können.",
+        "Die Mission MetOp Second Generation (MetOp-SG) ist ein Beispiel dafür. Sie liefert hochauflösende Daten zu vielen wichtigen Parametern. Dazu gehören Temperatur, Niederschlag, Bewölkung und Wind. Diese Informationen sind nicht nur für kurzfristige Wettervorhersagen wichtig, sondern bilden auch die Basis für die langfristige Klimaforschung."
+      ]
+    },
+    {
+      "heading": "Ein komplexes System: A und B im Orbit",
+      "paragraphs": [
+        "Die MetOp-SG-Mission besteht aus einem Satellitenpaar, das im Orbit einen Abstand von 90 Grad zueinander einhält. Dieses Zusammenspiel ist clever: Jeder Satellit, wie MetOp-SG-A1 und der kommende MetOp-SG-B1, ist mit unterschiedlichen, aber ergänzenden Instrumenten ausgestattet. So wird ein beispielloses Spektrum an Beobachtungen ermöglicht.",
+        "Die Satelliten messen dabei viel mehr als nur Wetter. Sie liefern Daten zu Meereis, Aerosolen (feine Partikel in der Luft), Bodenfeuchte, Luftverschmutzung und sogar Vulkanasche. Diese Daten helfen uns zu verstehen, wie sich die Umwelt unseres Planeten verändert."
+      ]
+    },
+    {
+      "heading": "Die Kraft hinter dem Start: Ariane 6",
+      "paragraphs": [
+        "Damit diese wissenschaftlichen Instrumente in den Orbit gelangen, braucht es mächtige Raketen. In diesem Fall ist es die Ariane 6, Europas Trägerrakete für schwere Nutzlasten. Die Rakete ist beeindruckend groß – über 60 Meter hoch – und kann mit voller Beladung fast 900 Tonnen wiegen.",
+        "Die Ariane 6 arbeitet mit mehreren Stufen und Triebwerken. Für den Start von MetOp-SG-B1 wird die Rakete mit zwei Feststoffboostern konfiguriert. Diese Technik ermöglicht es, die Satelliten in die benötigte polare Umlaufbahn zu bringen, um die Erde umfassend beobachten zu können."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Satellitendaten sind für dich relevant, weil sie direkt beeinflussen, wie wir uns auf Wetterereignisse vorbereiten und wie wir langfristig auf den Klimawandel reagieren. Sie helfen, die Dynamik unseres Planeten besser zu verstehen.",
+  "glossary": [
+    {
+      "term": "Umlaufbahn",
+      "definition": "Der geschlossene Pfad, den ein Satellit um einen größeren Himmelskörper, wie die Erde, zurücklegt."
+    },
+    {
+      "term": "Aerosole",
+      "definition": "Sehr kleine feste oder flüssige Partikel, die in der Atmosphäre schweben, etwa durch Staub oder Rauch."
+    },
+    {
+      "term": "Trägerrakete",
+      "definition": "Ein großes, starkes Raumfahrzeug, das Nutzlasten (wie Satelliten) in den Weltraum befördert."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Daten liefern die MetOp-SG-Satelliten, die für die Klimaforschung wichtig sind?",
+    "options": [
+      "Nur Daten über die Geschwindigkeit der Trägerrakete.",
+      "Informationen über die Flugrouten der Ariane 6.",
+      "Hochauflösende Messungen zu Temperatur, Niederschlag und Wind."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Satelliten liefern hochauflösende Messungen zu vielen atmosphärischen Parametern, was die Grundlage für Klimaforschung und Wettervorhersage bildet."
+  },
+  "discussion": [
+    "Welche Rolle spielst du deiner Meinung nach als Bürger bei der Bewusstseinsbildung für die Daten, die diese Satelliten liefern (z. B. Klimawandel)?",
+    "Wenn die Technologie immer besser wird, welche neuen, noch unerforschten Aspekte der Erde könnten zukünftige Satelliten messen?"
+  ],
+  "publishedAt": "2026-12-18T08:39:41.740Z",
+  "sources": [
+    {
+      "title": "Live verfolgen: Start von MetOp-SG-B1 mit einer Ariane 6",
+      "url": "https://www.raumfahrer.net/live-verfolgen-start-von-metop-sg-b1-mit-einer-ariane-6/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wetter-aus-dem-orbit-wie-satelliten-unser-klima-erfassen.jpg",
+    "width": 960,
+    "height": 1440,
+    "alt": "MetOp-SG-A1 Satellit in Reinraum vor dem Start auf dem Weltraumbahnhof Kourou.",
+    "credit": {
+      "title": "MetOp-SG-A1 being prepared for launch ESA289685.jpg",
+      "author": "ESA-CNES-ARIANESPACE/Optique vidéo du CSG–P. Piron",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MetOp-SG-A1_being_prepared_for_launch_ESA289685.jpg"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "was-ist-el-ni-o-wie-beeinflusst-es-extreme-wetterlagen",
+  "category": "wissenschaft",
+  "title": "Was ist El Niño? Wie beeinflusst es extreme Wetterlagen?",
+  "teaser": "Erdrutsche und Starkregen sind keine Zufälle. Hinter diesen Wetterextremen steckt ein globales Klimaphänomen: El Niño. Wir erklären dir, wie das funktioniert.",
+  "tags": [
+    "Klima",
+    "Wetter",
+    "Erdbeben",
+    "Naturphänomene",
+    "Geografie"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "El Niño ist ein natürliches, unregelmäßig wiederkehrendes Klimaphänomen im tropischen Pazifik, bei dem sich das Oberflächenwasser stark erwärmt.",
+    "Diese Erwärmung verschiebt globale Wettermuster und kann zu extremen Wetterlagen wie Starkregen, Überschwemmungen und Erdrutschen führen.",
+    "In Südamerika zeigen sich die Folgen von El Niño oft sehr dramatisch, was zu Gesundheits-Notständen führen kann."
+  ],
+  "sections": [
+    {
+      "heading": "Von der Wasseroberfläche zu globalen Wetterextremen",
+      "paragraphs": [
+        "Wenn du von extremen Wetterlagen sprichst – sei es durch heftigen Starkregen, Überschwemmungen oder auch Erdrutsche – dann sind diese oft nicht nur lokale Ereignisse. Sie können durch globale Prozesse ausgelöst werden. Eines der bekanntesten dieser Prozesse ist El Niño.",
+        "Kurz gesagt: El Niño ist ein natürliches, unregelmäßig wiederkehrendes Klimaphänomen, das im tropischen Pazifik stattfindet. Dabei erwärmt sich das Oberflächenwasser in dieser Region deutlich. Diese Erwärmung ist keine einfache lokale Sache; sie wirkt wie ein Schalter, der globale Wettermuster verschiebt."
+      ]
+    },
+    {
+      "heading": "Wie verändert El Niño unser Wetter?",
+      "paragraphs": [
+        "Die Veränderung der Wassertemperaturen im Pazifik beeinflusst die gesamte atmosphärische Zirkulation darüber. Das bedeutet, die Muster, wie Luft und Wetterfronten sich bewegen, ändern sich weltweit. Diese Verschiebung kann in anderen Teilen der Welt zu extremen Bedingungen führen.",
+        "In Ländern wie Peru oder Ecuador sind die Folgen von El Niño besonders dramatisch. Die erhöhte Wärme und die veränderten Drucksysteme können zu extremen Niederschlagsmengen führen. Wenn der Boden durch anhaltenden Starkregen gesättigt ist, kann dies die Gefahr von Erdrutschen massiv erhöhen, wie wir es kürzlich in Peru gesehen haben."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Menschen leben wir in einer Zeit, in der Klimawandel und Wetterextreme immer präsenter werden. Verstehen, wie natürliche Phänomene wie El Niño funktionieren, hilft dir, solche Ereignisse besser einzuordnen und die Auswirkungen auf die Umwelt zu verstehen.",
+  "glossary": [
+    {
+      "term": "El Niño",
+      "definition": "Ein natürliches, unregelmäßig wiederkehrendes Klimaphänomen, das durch eine starke Erwärmung des Oberflächenwassers im tropischen Pazifik gekennzeichnet ist."
+    },
+    {
+      "term": "Erdrutsch",
+      "definition": "Ein geologisches Ereignis, bei dem große Mengen von Erdreich, Schlamm oder Geröll aufgrund von Schwerkraft und oft durch Wasserbewegungen von einem Hang abgleiten."
+    },
+    {
+      "term": "Klimaphänomen",
+      "definition": "Ein großräumiges, natürliches Muster im Klima, das über lange Zeiträume hinweg beobachtet werden kann und die Wetterbedingungen beeinflusst."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Hauptursache für die Wetterverschiebungen, die durch El Niño ausgelöst werden?",
+    "options": [
+      "Die deutliche Erwärmung des Oberflächenwassers im tropischen Pazifik",
+      "Die Erhöhung der Luftfeuchtigkeit in den Anden",
+      "Die Zunahme der globalen CO2-Konzentration"
+    ],
+    "answerIndex": 0,
+    "explanation": "Laut dem Artikel ist die deutliche Erwärmung des Oberflächenwassers im tropischen Pazifik der Auslöser für die Verschiebung globaler Wettermuster."
+  },
+  "discussion": [
+    "Wie unterscheidet sich ein natürliches Klimaphänomen wie El Niño von den langfristigen Veränderungen, die durch den menschengemachten Klimawandel verursacht werden?",
+    "Wenn extreme Wetterereignisse wie Erdrutsche häufiger auftreten, welche langfristigen Anpassungen müsste eine Gesellschaft in gefährdeten Regionen vornehmen?"
+  ],
+  "publishedAt": "2026-12-18T08:50:04.962Z",
+  "sources": [
+    {
+      "title": "Peru: Tote und Verletzte durch Erdrutsch",
+      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
