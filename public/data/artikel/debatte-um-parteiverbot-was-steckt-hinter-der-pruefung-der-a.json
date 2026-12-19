@@ -1,0 +1,75 @@
+{
+  "id": "debatte-um-parteiverbot-was-steckt-hinter-der-pruefung-der-a",
+  "category": "politik",
+  "title": "Debatte um Parteiverbot: Was steckt hinter der Prüfung der AfD?",
+  "teaser": "Im Bundesrat wird über ein mögliches Verbot der AfD diskutiert. Welche Rolle spielt dabei die Bundesregierung und was sind die rechtlichen Hürden?",
+  "tags": [
+    "Demokratie",
+    "Rechtsstaat",
+    "Parteien",
+    "Verfassung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Bundesrat hat eine Arbeitsgruppe beschlossen, die die Möglichkeit eines Verbots der AfD prüfen soll, da einige Landesregierungen die Partei als rechtsextrem einstufen.",
+    "Ein mögliches Verbot ist ein sehr schwerwiegender Prozess, der eine gründliche Vorbereitung erfordert, bevor ein Antrag beim Verfassungsgericht gestellt werden kann.",
+    "Die Diskussion zeigt, wie wichtig es für die Demokratie ist, rechtsextreme Tendenzen zu prüfen, auch wenn dies politisch komplex ist."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Signal aus den Ländern an die Bundesregierung",
+      "paragraphs": [
+        "In Deutschland gibt es aktuell eine intensive Debatte über die AfD. Der Bundesrat, die Vertretung der Länder auf Bundesebene, hat eine Arbeitsgruppe beschlossen, die die Möglichkeit eines Parteiverbots prüfen soll. Dieses Votum wird von einigen Politikern als starkes Signal an die Bundesregierung gewertet.",
+        "Die Diskussion ist kompliziert, weil die Entscheidung über ein Parteiverbot extrem schwerwiegend ist. Bevor ein Antrag an das Verfassungsgericht gestellt werden kann, müssen alle Fakten sorgfältig gesammelt und abgewogen werden. Experten betonen, dass dies kein politisches Bauchgefühl sein darf, sondern auf verfassungsrechtlicher Expertise basieren muss."
+      ]
+    },
+    {
+      "heading": "Der Weg zum Verfassungsgericht",
+      "paragraphs": [
+        "Die Länder, die die Prüfung fordern, argumentieren, dass es notwendig sei, die Demokratie gründlich zu schützen. Sie verweisen dabei auf Erkenntnisse des Bundesamtes für Verfassungsschutz, das bestimmte Landesverbände der AfD als rechtsextrem eingestuft hat.",
+        "Doch der Weg zum Verbot ist lang. Zuerst müssen die Erkenntnisse der Länder und des Bundes zusammengeführt werden. Erst wenn eine „überwiegend wahrscheinliche“ Erfolgsaussicht besteht, kann ein Antrag beim Bundesverfassungsgericht eingereicht werden. Dieses Gericht urteilt sehr streng und verlangt, dass eine Partei verfassungswidrig ist und die Demokratie gefährdet.",
+        "Es gibt auch Bedenken, ob diese Vorprüfung nicht zu sehr „vor dem Verfahren“ wirkt. Die Befürchtung ist, dass man Angst hat, dass ein späterer Antrag scheitern könnte. Die Befürworter dieser Vorprüfung sehen sie aber als notwendigen Schritt, um eine fundierte Grundlage für eine Entscheidung zu schaffen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist für dich relevant, weil es zeigt, wie die Demokratie in Deutschland funktioniert und wie sie sich gegen Bedrohungen verteidigt. Es geht um die Balance zwischen Meinungsfreiheit und dem Schutz der Grundwerte unserer Gesellschaft.",
+  "glossary": [
+    {
+      "term": "Bundesrat",
+      "definition": "Eine Vertretung der Landesregierungen auf Bundesebene, die bei Gesetzesvorhaben mitentscheidet."
+    },
+    {
+      "term": "Verfassungsorgan",
+      "definition": "Ein staatliches Organ (wie das Verfassungsgericht), das die Einhaltung der Verfassung überwacht und interpretiert."
+    },
+    {
+      "term": "Verfassungswidrig",
+      "definition": "Gegensätzlich zur Verfassung; das bedeutet, dass ein Gesetz oder eine Handlung gegen die höchsten Rechtsgrundsätze des Landes verstößt."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Organ ist laut Text für die endgültige Entscheidung über ein Parteiverbot zuständig?",
+    "options": [
+      "Das Bundesverfassungsgericht",
+      "Der Bundesrat",
+      "Das Bundesamts für Verfassungsschutz"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Länder sammeln Erkenntnisse, aber das Bundesverfassungsgericht ist das höchste Organ, das über ein Parteiverbot entscheiden kann."
+  },
+  "discussion": [
+    "Wo zieht man die Grenze zwischen dem Recht auf freie politische Meinungsäußerung und dem Schutz der demokratischen Grundordnung?",
+    "Welche Rolle sollte die Politik bei der Bewertung von Parteien spielen, die extremistische Ansichten vertreten, ohne dass sie sofort verboten werden müssen?"
+  ],
+  "publishedAt": "2026-12-19T08:32:08.572Z",
+  "sources": [
+    {
+      "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

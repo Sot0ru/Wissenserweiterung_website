@@ -1,0 +1,87 @@
+{
+  "id": "zehn-jahre-breitscheidplatz-anschlag-was-bleibt-von-terror",
+  "category": "geschichte",
+  "title": "Zehn Jahre Breitscheidplatz-Anschlag: Was bleibt von Terror?",
+  "teaser": "Zum zehnten Jahrestag des Anschlags auf den Berliner Weihnachtsmarkt blicken Hinterbliebene auf die Ereignisse zurück. Wie wirkt sich der Terror auf das Leben der Betroffenen aus?",
+  "tags": [
+    "Terrorismus",
+    "Deutschland",
+    "Opferhilfe",
+    "Sicherheit"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Zum zehnten Jahrestag des islamistischen Terroranschlags auf den Berliner Weihnachtsmarkt starben 13 Menschen.",
+    "Betroffene berichten von anhaltenden Herausforderungen, darunter die Bewältigung des Erlebten und bürokratische Hürden.",
+    "Es wird kritisiert, dass Behörden damals nicht ausreichend Unterstützung geleistet haben und der Täter möglicherweise nicht verhindert wurde."
+  ],
+  "sections": [
+    {
+      "heading": "Zwischen Erinnerung und Normalität",
+      "paragraphs": [
+        "Zum zehnten Jahrestag des islamistischen Terroranschlags auf den Berliner Weihnachtsmarkt erinnert sich Deutschland an diesen schweren Tag. Damals starben 13 Menschen, und zahlreiche weitere wurden verletzt. Die Orte, an denen die Ereignisse stattfanden, wie der Breitscheidplatz, zeigen heute oft eine scheinbare Normalität, die aber für die Hinterbliebenen eine ständige Erinnerung bleibt.",
+        "Einsatzkräfte, die damals vor Ort waren, berichten von einem entsetzlichen Bild: Tote Menschen lagen unter einem Lkw, während Schwerstverletzte in nahegelegenen Zelten versorgt wurden. Viele Beteiligte mussten lernen, mit den traumatischen Bildern umzugehen. Obwohl professionelle Hilfe angeboten wurde, berichten einige Kollegen, dass die Bewältigung des Erlebten bis heute eine große Herausforderung darstellt."
+      ]
+    },
+    {
+      "heading": "Gerechtigkeit und staatliche Unterstützung",
+      "paragraphs": [
+        "Für die Opfer und deren Familien ist der Weg nach dem Anschlag oft von Frustration geprägt. Ein Betroffener berichtete, dass er sich unmittelbar nach dem Attentat von den Behörden im Stich gelassen fühlte. Er empfand die anfängliche mangelnde Anteilnahme als besonders belastend.",
+        "Auch die langfristige Unterstützung ist kritisiert worden. Es gab bürokratische Hürden, und Rentenansprüche wurden teilweise gestrichen, weil die Schädigungsfolgen als nicht mehr schwerwiegend genug galten. Ein zentraler Punkt der Kritik ist die Frage, warum der mutmaßliche Täter den Sicherheitsbehörden bekannt war und der Anschlag womöglich hätte verhindert werden können.",
+        "Nachdem ein Untersuchungsausschuss des Bundestags „individuelle Versäumnisse“ und „strukturelle Probleme“ der zuständigen Behörden festgestellt hatte, reichte die Familie des Opfers Klage gegen die Bundesrepublik ein. Diese Klage wurde jedoch wegen Verjährung abgelehnt."
+      ]
+    }
+  ],
+  "whyItMatters": "Terroranschläge zeigen, wie schnell das Leben kippen kann, und machen deutlich, wie wichtig staatliche Unterstützung für Opfer ist. Es geht auch darum, wie Gesellschaften mit extremem Leid umgehen und ob Systeme Fehler machen.",
+  "glossary": [
+    {
+      "term": "Islamistischer Terror",
+      "definition": "Gewaltakte, die von islamistischen Gruppen geplant und ausgeführt werden, oft mit dem Ziel, politische oder gesellschaftliche Ziele durch Angst zu erreichen."
+    },
+    {
+      "term": "Hinterbliebene",
+      "definition": "Personen, die nach dem Tod eines nahestehenden Menschen zurückbleiben und deren Leben dadurch verändert wird."
+    },
+    {
+      "term": "Untersuchungsausschuss",
+      "definition": "Ein temporär eingesetztes Gremium im Parlament (hier: Bundestag), das ein bestimmtes Thema oder Ereignis untersucht."
+    }
+  ],
+  "quiz": {
+    "question": "Was war das Ergebnis der Klage, die die Familie des Opfers gegen die Bundesrepublik einreichte?",
+    "options": [
+      "Sie führte zur sofortigen Entlassung der beteiligten Behördenmitarbeiter.",
+      "Sie wurde aufgrund von Unschuld des Täters gewonnen.",
+      "Sie wurde wegen Verjährung abgelehnt."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Klage wurde wegen Verjährung abgelehnt."
+  },
+  "discussion": [
+    "Welche Rolle sollte der Staat bei der psychosozialen Begleitung von Opfern schwerer Gewaltakte spielen, und wo grenzt staatliche Hilfe an individuelle Verantwortung?",
+    "Wie kann eine Gesellschaft sicherstellen, dass bekannte Sicherheitsrisiken, wie ein potenzieller Terrorist, nicht unbeaufsichtigt bleiben?"
+  ],
+  "publishedAt": "2026-12-19T08:22:46.866Z",
+  "sources": [
+    {
+      "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/zehn-jahre-breitscheidplatz-anschlag-was-bleibt-von-terror.jpg",
+    "width": 960,
+    "height": 1280,
+    "alt": "Das Mahnmal Goldener Riss am Breitscheidplatz erinnert an den Terroranschlag 2016.",
+    "credit": {
+      "title": "Goldener Riss - Mahnmal für den Anschlag auf den Weihnachtsmarkt auf dem Breitscheidplatz in Berlin 03.jpg",
+      "author": "This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Lice",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldener_Riss_-_Mahnmal_f%C3%BCr_den_Anschlag_auf_den_Weihnachtsmarkt_auf_dem_Breitscheidplatz_in_Berlin_03.jpg"
+    }
+  }
+}

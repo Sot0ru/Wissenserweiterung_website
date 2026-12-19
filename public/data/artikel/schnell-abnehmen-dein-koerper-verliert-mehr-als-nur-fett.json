@@ -1,0 +1,81 @@
+{
+  "id": "schnell-abnehmen-dein-koerper-verliert-mehr-als-nur-fett",
+  "category": "medizin",
+  "title": "Schnell abnehmen? Dein Körper verliert mehr als nur Fett",
+  "teaser": "Manchmal ist die Geschwindigkeit beim Abnehmen entscheidend. Forscher warnen: Zu schnelles Gewichtsverlust kann Muskelmasse und wichtige Organe gefährden.",
+  "tags": [
+    "Ernährung",
+    "Gesundheit",
+    "Metabolismus",
+    "Gewichtsmanagement"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Eine Studie zeigte, dass bei einer sehr starken Kalorienreduktion der Anteil des Proteinverlusts am Gesamtgewicht deutlich höher ist als bei moderateren Diäten.",
+    "Dieser schnelle Proteinverlust kann zu einem Abbau von Skelettmuskulatur und Organen führen, was Kraft und Funktion beeinträchtigen kann.",
+    "Die Forscher empfehlen, dass ein langsamerer Gewichtsverlust helfen könnte, wertvolles Muskelgewebe zu erhalten."
+  ],
+  "sections": [
+    {
+      "heading": "Nicht nur die Waage zählt: Was passiert beim schnellen Abnehmen?",
+      "paragraphs": [
+        "Wenn du abnehmen möchtest, ist die Zahl auf der Waage oft der einzige Maßstab. Doch Forscher warnen davor, dass zu schnelle Gewichtsverluste einen versteckten Preis haben können. Studien zeigen, dass eine drastische Reduzierung der Kalorien nicht nur Fett verbrennt, sondern auch wertvolles Protein aus dem Körper entfernt.",
+        "Dieses Protein stammt nicht nur aus dem Fettgewebe. Der Körper greift auf Reserven aus der Skelettmuskulatur und wichtigen Organen zurück. Ein übermäßiger Proteinverlust kann dadurch deine körperliche Kraft, deine Mobilität und die normale Funktion deiner Organe gefährden."
+      ]
+    },
+    {
+      "heading": "Die Zahlen aus der Studie: Moderat vs. Extrem",
+      "paragraphs": [
+        "Forscher von der Curtin University und dem Rowett Institute untersuchten, wie sich der Körper von 18 übergewichtigen Männern unter verschiedenen Bedingungen verhält. Sie verglichen drei Ansätze: Fasten, sehr kalorienarme Diäten und moderat kalorienarme Diäten.",
+        "Die Ergebnisse sind deutlich: Bei einer sehr kalorienarmen Diät machte Protein zu Beginn des Abnehmprozesses mehr als doppelt so viel Prozent des Gesamtgewichts aus wie bei einer moderateren Diät. Konkret war der Anteil des Proteinverlusts bei der sehr kalorienarmen Diät 8,5 Prozent des Gesamtgewichts. Im Gegensatz dazu betrug dieser Anteil bei der moderaten Diät nur 4,2 Prozent."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für dich?",
+      "paragraphs": [
+        "Die Forscher betonen, dass es nicht nur darum geht, wie viele Kilo du verlierst, sondern was dein Körper dabei verliert. Die Ergebnisse sind besonders relevant, weil immer mehr Medikamente zur schnellen Gewichtsreduktion verfügbar werden. Das Wissen über die Reaktion des Körpers ist deshalb entscheidend.",
+        "Die Experten vermuten, dass ein langsamerer Gewichtsverlust durch eine moderate Kalorienreduktion helfen könnte, den Proteinverlust zu begrenzen. Allerdings ist noch weitere Forschung nötig, um festzustellen, welche Strategien wirklich am besten funktionieren, besonders wenn Frauen oder Menschen mit Medikamenten beteiligt sind."
+      ]
+    }
+  ],
+  "whyItMatters": "Da viele Menschen versuchen, schnell ein gesundes Gewicht zu erreichen, zeigt diese Forschung, dass eine zu schnelle Diät langfristig schädlich sein kann. Es hilft dir zu verstehen, dass Ernährung nicht nur Kalorien zählen bedeutet, sondern auch, was dein Körper dabei behält.",
+  "glossary": [
+    {
+      "term": "Skelettmuskulatur",
+      "definition": "Die Muskeln, die an Knochen befestigt sind und für Bewegung zuständig sind."
+    },
+    {
+      "term": "Kalorienrestriktion",
+      "definition": "Die bewusste und starke Reduzierung der täglichen Kalorienzufuhr."
+    },
+    {
+      "term": "Protein",
+      "definition": "Ein essenzieller Nährstoff, der Bausteine für Muskeln, Enzyme und viele andere Körperfunktionen liefert."
+    }
+  ],
+  "quiz": {
+    "question": "Bei welcher Art von Diät war der Anteil des Proteinverlusts am Gesamtgewicht am höchsten?",
+    "options": [
+      "Moderater kalorienarmer Diät",
+      "Sehr kalorienarmer Diät",
+      "Fasten"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Studie zeigte, dass bei der sehr kalorienarmen Diät der Proteinanteil 8,5 Prozent des Gesamtgewichts ausmachte, was höher ist als bei der moderaten Diät (4,2 Prozent)."
+  },
+  "discussion": [
+    "Wie lässt sich eine Balance finden zwischen dem Wunsch nach schnellen Ergebnissen beim Abnehmen und der Notwendigkeit, die körperliche Gesundheit langfristig zu schützen?",
+    "Welche Rolle spielt die individuelle Stoffwechselreaktion im Vergleich zu den allgemeinen Empfehlungen in Diätstudien?"
+  ],
+  "publishedAt": "2026-12-19T07:59:35.909Z",
+  "sources": [
+    {
+      "title": "Scientists reveal the hidden cost of losing weight too quickly",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

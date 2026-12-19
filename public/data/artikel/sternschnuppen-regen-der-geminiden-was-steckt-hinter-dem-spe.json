@@ -1,0 +1,82 @@
+{
+  "id": "sternschnuppen-regen-der-geminiden-was-steckt-hinter-dem-spe",
+  "category": "astronomie",
+  "title": "Sternschnuppen-Regen der Geminiden: Was steckt hinter dem Spektakel?",
+  "teaser": "Die Geminiden sind einer der bekanntesten Sternschnuppen-Regen. Aber wie entstehen diese leuchtenden Staubpartikel im Weltall?",
+  "tags": [
+    "Weltraum",
+    "Himmel",
+    "Kometen",
+    "Asteroiden"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Sternschnuppen-Regen wie die Geminiden entstehen, wenn die Erde durch eine Wolke von Staub im Weltraum fliegt.",
+    "Diese Staubwolke stammt nicht von einem klassischen Kometen, sondern wird durch einen heftigen Zusammenstoß von Asteroiden entstanden.",
+    "Dieses Ereignis lässt die Staubpartikel in die Erdatmosphäre eintreten, wo sie als helle Leuchtspuren sichtbar werden."
+  ],
+  "sections": [
+    {
+      "heading": "Was sind Sternschnuppen und wie entstehen sie?",
+      "paragraphs": [
+        "Wenn du am Nachthimmel helle, schnell vorbeiziehende Lichtspuren siehst, handelt es sich um Sternschnuppen. Diese sind eigentlich keine Sterne, die explodieren. Vielmehr sind es winzige Staubpartikel, die in die Erdatmosphäre eindringen.",
+        "Ein Sternschnuppen-Regen wie die Geminiden entsteht, weil sich die Erde auf einer bestimmten Bahn bewegt und dabei durch eine Wolke aus diesem Staub fliegt. Dieser Staub kommt typischerweise von Kometen, deren Schweife im Weltall Material freisetzen."
+      ]
+    },
+    {
+      "heading": "Die Geminiden: Ein Rätsel gelöst durch einen Asteroiden",
+      "paragraphs": [
+        "Bei den Geminiden war die Herkunft des Staubes lange ein großes Rätsel. Man fand auf der Bahn, auf der diese Sternschnuppen unterwegs sind, keinen passenden Kometen, sondern nur einen Asteroiden namens Phaethon. Ein Asteroid hat normalerweise keinen Schweif und setzt daher nicht genug Staub frei, um einen so großen Sternschnuppen-Regen zu verursachen.",
+        "Anfangs gab es eine Vermutung: Da Phaethon regelmäßig nahe an der Sonne vorbeikommt, wird sein Gestein durch die Hitze so heiß, dass es sich ausdehnt und wieder zusammenzieht. Dabei könnten kleine Gesteinsstücke abbrechen. Das erklärt zwar etwas Staub, aber nicht die riesige Menge, die für die Geminiden nötig ist.",
+        "Die Wissenschaft hat das Rätsel aber durch Beobachtungen einer amerikanischen Raumsonde gelöst. Diese Sonde flog durch die Staubwolke und stellte fest, dass diese nicht exakt auf der Umlaufbahn von Phaethon liegt. Das ist ein wichtiger Hinweis: Die Geminiden sind wahrscheinlich kein einfacher Staub von Phaethon."
+      ]
+    },
+    {
+      "heading": "Der Knall im All: Was die Wissenschaft vermutet",
+      "paragraphs": [
+        "Die aktuelle Theorie besagt, dass die Geminiden-Wolke durch einen sehr heftigen Zusammenstoß entstanden ist. Vor rund 2.000 Jahren muss Phaethon mit einem anderen Asteroiden kollidiert sein. Dieser Aufprall hat eine riesige Wolke aus Staub und Trümmern erzeugt, die sich über die Jahre im Weltraum verteilt hat.",
+        "Wenn unsere Erde einmal im Jahr durch diese Wolke fliegt, werden die Staubpartikel in die Atmosphäre gezogen. Dort verbrennen sie durch die Reibung und erscheinen uns als die leuchtenden Geminidensternschnuppen am Nachthimmel."
+      ]
+    }
+  ],
+  "whyItMatters": "Sternschnuppen-Regen zeigen uns, wie dynamisch und gewaltig die Prozesse im Sonnensystem sind. Sie helfen uns zu verstehen, wie sich Materie im Weltraum verändert und wie Kollisionen ganze Staubwolken erzeugen können. Das Wissen darüber gibt uns einen besseren Einblick in die Entstehungsgeschichte unseres Sonnensystems.",
+  "glossary": [
+    {
+      "term": "Sternschnuppe",
+      "definition": "Ein leuchtender Lichtschein am Nachthimmel, der durch einen kleinen Staubpartikel entsteht, wenn dieser in die Erdatmosphäre eintritt und dort durch Reibung verglüht."
+    },
+    {
+      "term": "Asteroid",
+      "definition": "Ein kleiner, felsiger Körper im Sonnensystem, der meist zwischen Mars und Jupiter kreist. Im Gegensatz zu Kometen hat er keinen Schweif."
+    },
+    {
+      "term": "Komet",
+      "definition": "Ein eisiger Himmelskörper, der nahe an die Sonne kommt und dabei einen auffälligen Staub- und Gas-Schweif bildet."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die wahrscheinlichste Ursache für die große Menge an Staub, die den Geminiden-Sternschnuppen-Regen verursacht?",
+    "options": [
+      "Die regelmäßige Ausdehnung und Kontraktion der Oberfläche des Asteroiden Phaethon.",
+      "Ein heftiger Zusammenstoß zwischen Phaethon und einem anderen Asteroiden vor etwa 2.000 Jahren.",
+      "Die natürliche Freisetzung von Staub durch das Sonnenwind-System."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die wissenschaftliche Theorie besagt, dass der große Staubvorrat durch einen kräftigen Zusammenstoß von Phaethon und einem anderen Asteroiden entstand."
+  },
+  "discussion": [
+    "Wie beeinflusst die Erkenntnis, dass viele Himmelskörper durch Kollisionen entstehen, unser Verständnis von der Entstehung des Sonnensystems insgesamt?",
+    "Welche Rolle spielt die wissenschaftliche Methode, wie das Beobachten einer Raumsonde, um alte Rätsel über das Weltall zu lösen?"
+  ],
+  "publishedAt": "2026-12-19T08:08:57.298Z",
+  "sources": [
+    {
+      "title": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
+      "url": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
