@@ -1,0 +1,81 @@
+{
+  "id": "die-wilde-sau-wie-deutsche-jaeger-im-bomber-krieg-kaempften",
+  "category": "geschichte",
+  "title": "Die „Wilde Sau“: Wie deutsche Jäger im Bomber-Krieg kämpften",
+  "teaser": "Im Zweiten Weltkrieg kämpften deutsche Jagdflieger gegen die britischen Bomber. Erfahre, wie sie neue Strategien entwickelten, um in der Dunkelheit erfolgreich zu sein.",
+  "tags": [
+    "Zweiter Weltkrieg",
+    "Luftkrieg",
+    "Militärgeschichte",
+    "Fluggeschichte"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Als die deutsche Radar-Nachtjagd 1943 zusammenbrach, entstand das Jagdgeschwader 300 „Wilde Sau“.",
+    "Diese Einheit nutzte Tagjäger, um feindliche Bomber über beleuchteten Städten anzugreifen, statt Radar zu verwenden.",
+    "Die Kämpfe waren brutal, und viele junge Piloten, wie Kurt Gabler, erlebten diese gefährlichen Einsätze."
+  ],
+  "sections": [
+    {
+      "heading": "Der Zusammenbruch der Nachtjagd",
+      "paragraphs": [
+        "Mitte 1943 geriet die deutsche Radar-Nachtjagd in eine Krise. Die Luftwaffe hatte ein System etabliert, bei dem Nachtjäger mithilfe von Radarfeuer die anfliegenden britischen Bomber aufspürten. Dieses Verfahren funktionierte gut, solange die feindlichen Maschinen verstreut einflogen. Doch die RAF (Royal Air Force) änderte ihre Taktik.",
+        "Mit sogenannten „Gomorrha“-Angriffen, bei denen Stanniolstreifen abgeworfen wurden, konnten die Briten die deutschen Radargeräte am Boden und die Bordradargeräte der Jagdjäger in der Luft „erblenden“. Das Nachtjagd-System brach zusammen."
+      ]
+    },
+    {
+      "heading": "Die Geburt der „Wilden Sau“",
+      "paragraphs": [
+        "Hier trat das Jagdgeschwader 300 „Wilde Sau“ auf den Plan. Anstatt Radar zu nutzen, setzten die Piloten auf eine andere Strategie. Sie nutzten Tagjäger wie Messerschmitt- und Focke-Wulf-Flugzeuge, um die Bomber über Städten anzugreifen, die durch Flak-Scheinwerfer und Brände hell beleuchtet waren.",
+        "Piloten wie Hajo Herrmann entwickelten diese Methode. Die Jäger kurvten zwischen den Bombern herum und erzielten dadurch beachtliche Abschussquoten. Diese Taktik war eine Reaktion auf die Überlegenheit der feindlichen Bomberströme und die Störung des Radarsystems."
+      ]
+    },
+    {
+      "heading": "Brutalität und menschliche Kosten",
+      "paragraphs": [
+        "Die Kämpfe waren extrem gefährlich. Die Bomber waren zwar schwer bewaffnet, aber die Jagdmaschinen waren schneller und wendiger. Ein Jagdflieger wie Oberleutnant Kurt Gabler, der in dieser Einheit aktiv war, erlebte diese Brutalität hautnah. Er wurde selbst mehrmals verwundet.",
+        "Die Piloten mussten stundenlang bei Nullsicht fliegen, wobei sie sich auf Funkfeuer und optische Markierungen verließen. Selbst Landungen waren extrem riskant, da die Einmotoren keine volle Blindflugfähigkeit besaßen. Zehntausende junge Männer aus Deutschland, Großbritannien und den USA zahlten in diesem Luftkrieg mit ihrem Leben."
+      ]
+    }
+  ],
+  "whyItMatters": "Der Luftkrieg zeigt, wie sich Technologien und Taktiken schnell ändern können. Es lehrt uns, dass auch in hochtechnologischen Konflikten menschliches Geschick und Anpassungsfähigkeit entscheidend sind.",
+  "glossary": [
+    {
+      "term": "Luftwaffe",
+      "definition": "Die Luftwaffe war die Luftstreitkraft der Wehrmacht im Zweiten Weltkrieg."
+    },
+    {
+      "term": "Radar",
+      "definition": "Ein Gerät, das durch die Aussendung von Funkwellen die Entfernung und Richtung von Objekten erfasst."
+    },
+    {
+      "term": "Flak",
+      "definition": "Kurz für Flugabwehrkanone; die Art von Artillerie, die Flugzeuge bekämpft."
+    }
+  ],
+  "quiz": {
+    "question": "Was war der Hauptgrund für den Zusammenbruch der deutschen Radar-Nachtjagd Ende 1943?",
+    "options": [
+      "Die RAF nutzte spezielle Streifen, um die Radargeräte zu blenden.",
+      "Die deutschen Radargeräte wurden durch schlechtes Wetter zerstört.",
+      "Die Piloten konnten die Bomber nicht mehr durch das Radar orten."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die RAF nutzte Stanniolstreifen, um die deutschen Radargeräte am Boden und die Bordradargeräte der Jagdjäger in der Luft erblenden zu lassen."
+  },
+  "discussion": [
+    "Wie verändert sich ein militärischer Konflikt, wenn sich eine Schlüsseltechnologie wie das Radar plötzlich unzuverlässig wird?",
+    "Welche Rolle spielt die menschliche Anpassungsfähigkeit in einer Situation, in der die vorherige Strategie versagt?"
+  ],
+  "publishedAt": "2026-12-20T08:50:55.656Z",
+  "sources": [
+    {
+      "title": "Wilde Sau: Deutsche Jagdflieger im Bomber-Krieg",
+      "url": "https://www.mdr.de/geschichte/ns-zeit/zweiter-weltkrieg/verlauf/bomber-luftwaffe-jaeger-jg-300-luftkrieg-deutschland,jagdflieger-100.html",
+      "publisher": "MDR Geschichte"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

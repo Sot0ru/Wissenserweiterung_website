@@ -1,0 +1,98 @@
+{
+  "id": "nasa-s-roman-teleskop-wie-man-mit-einem-blick-milliarden-von",
+  "category": "astronomie",
+  "title": "NASA’s Roman-Teleskop: Wie man mit einem Blick Milliarden von Sternen erfasst",
+  "teaser": "Ein neues Teleskop von der NASA hat einen riesigen Ausschnitt unserer Milchstraße eingefangen. Was können wir aus diesem gigantischen Bild lernen?",
+  "tags": [
+    "Weltall",
+    "Planeten",
+    "Galaxie",
+    "Himmelsbeobachtung",
+    "Kosmos"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das Roman Space Telescope der NASA hat ein Panorama der Milchstraße aufgenommen, das über 300 Millionen Sterne in einem Bild zeigt.",
+    "Dank seiner hohen Auflösung und großen Sichtfeldgröße kann das Teleskop viele Planeten und Schwarze Löcher entdecken.",
+    "Zukünftige Beobachtungen werden uns helfen, wie sich Sterne und kosmische Objekte im Zentrum unserer Galaxie verändern."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Blick auf unsere Galaxie",
+      "paragraphs": [
+        "Die NASA hat mit dem Nancy Grace Roman Space Telescope einen atemberaubenden Blick auf unsere Milchstraße veröffentlicht. Dieses Panorama erfasst mehr als 300 Millionen Sterne auf einmal. Das Bild zeigt einen großen Teil der leuchtenden Bandbreite, die sich über unseren Nachthimmel zieht, da wir unsere Spiralgalaxie von der Seite sehen.",
+        "Herkömmliche Teleskope müssen oft einen Kompromiss eingehen: Entweder sie zeigen sehr viele Sterne, aber mit wenig Details, oder sie zeigen wenige Sterne, aber mit sehr feiner Auflösung. Das Roman-Teleskop löst dieses Problem, indem es sowohl eine enorme Detailtreue als auch ein sehr großes Sichtfeld bietet."
+      ]
+    },
+    {
+      "heading": "Jenseits des Bildes: Die Suche nach Planeten und Schwarzen Löchern",
+      "paragraphs": [
+        "Das Teleskop ist nicht nur für beeindruckende Fotos da. Es wird auch eine riesige Suche nach Planeten durchführen. Eine Hauptmethode dabei ist das sogenannte Gravitationsmikrolensing. Dabei passiert ein Objekt – wie ein Planet oder ein Stern – fast perfekt vor einem weiter entfernten Stern. Die Schwerkraft dieses vorderen Objekts biegt und verstärkt das Licht des Hintergrundsterns.",
+        "Diese Technik ist besonders gut geeignet, um erdähnliche Planeten zu finden, die mit anderen Methoden schwer zu entdecken sind. Das Teleskop wird auch nach sogenannten ‚Rogue Planets‘ suchen – das sind Planeten, die frei durch die Galaxie ziehen, ohne einen Stern zu umkreisen. Darüber hinaus soll es etwa 100.000 transiting Planeten finden, die vor ihren Sternen vorbeiziehen und dabei einen kleinen Lichtabfall verursachen."
+      ]
+    },
+    {
+      "heading": "Was kommt als Nächstes?",
+      "paragraphs": [
+        "Das Teleskop wird auch das Zentrum unserer Milchstraße intensiv beobachten. Hier wird versucht, die innere Struktur von riesigen Roten Riesensternen mittels Asteroseismologie zu untersuchen. Dabei werden die Schwankungen in der Helligkeit der Sterne analysiert, um deren Alter, Masse und Größe zu bestimmen.",
+        "Außerdem wird die leistungsstarke Infrarot-Vision genutzt, um das supermassereiche Schwarze Loch im Herzen der Galaxie zu untersuchen. Forscher hoffen, mithilfe von vielen Bildern, die zu einem ‚kosmischen Film‘ zusammengesetzt werden, sogar eine große Ansammlung kleinerer Schwarzer Löcher in seiner Nähe entdecken zu können."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Wissen hilft dir zu verstehen, wie unser Sonnensystem in einen riesigen kosmischen Kontext passt. Die Suche nach Exoplaneten zeigt uns, dass Leben möglicherweise anderswo existiert. Es erklärt auch, wie Wissenschaftler riesige, unsichtbare Objekte wie Schwarze Löcher nachweisen können.",
+  "glossary": [
+    {
+      "term": "Milchstraße",
+      "definition": "Unsere Galaxie, eine riesige Ansammlung von Milliarden von Sternen, Gasen und Staub."
+    },
+    {
+      "term": "Gravitationsmikrolensing",
+      "definition": "Ein Effekt, bei dem die Schwerkraft eines vorderen Objekts das Licht eines weiter entfernten Sterns bündelt und vergrößert."
+    },
+    {
+      "term": "Exoplanet",
+      "definition": "Ein Planet, der nicht in unserem Sonnensystem kreist, sondern einen anderen Stern umkreist."
+    },
+    {
+      "term": "Asteroseismologie",
+      "definition": "Die Untersuchung der Schwingungen und Wellen in Sternen, um deren innere Struktur zu bestimmen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Beobachtungsmethode nutzt das Teleskop, um Planeten zu entdecken, die vor einem weiter entfernten Stern vorbeiziehen und dessen Licht kurzzeitig dimmen?",
+    "options": [
+      "Asteroseismologie",
+      "Transiting Planeten-Erkennung",
+      "Gravitationsmikrolensing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Transiting Planeten-Erkennung basiert auf dem beobachteten Lichtabfall, wenn der Planet vor dem Stern vorbeizieht."
+  },
+  "discussion": [
+    "Welche ethischen Fragen ergeben sich für die Wissenschaft, wenn wir die Möglichkeit von Leben auf Exoplaneten entdecken?",
+    "Wie wichtig ist es, dass Forschungsprojekte wie dieses Roman-Teleskop internationale Zusammenarbeit erfordern?"
+  ],
+  "publishedAt": "2026-12-20T08:29:50.198Z",
+  "sources": [
+    {
+      "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/nasa-s-roman-teleskop-wie-man-mit-einem-blick-milliarden-von.jpg",
+    "width": 960,
+    "height": 912,
+    "alt": "Ein Bild, das die Flugbahn des Roman-Teleskops zeigt, mit einer Gravitationslinse und einer Hintergrundgalaxie.",
+    "credit": {
+      "title": "NASA’s Hubble Charts Path for Roman with Gravitational Lenses (55606049603).jpg",
+      "author": "NASA Hubble",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Hubble_Charts_Path_for_Roman_with_Gravitational_Lenses_(55606049603).jpg"
+    }
+  }
+}
