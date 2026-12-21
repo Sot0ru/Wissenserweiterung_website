@@ -1,0 +1,75 @@
+{
+  "id": "trump-kritisiert-republikaner-ein-friedhof-fuer-gegner",
+  "category": "politik",
+  "title": "Trump kritisiert Republikaner: Ein „Friedhof“ für Gegner",
+  "teaser": "Der US-Präsident Donald Trump hat seine Unzufriedenheit über Teile seiner Partei öffentlich gemacht. Er richtet sich gegen Republikaner, die sich früher gegen ihn gestellt haben.",
+  "tags": [
+    "USA",
+    "Parteispaltung",
+    "Trump"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Donald Trump hat auf Social Media Bilder mit Grabsteinen gepostet, um Republikaner zu kritisieren, die sich früher gegen ihn gestellt hatten.",
+    "Die Kritik richtet sich hauptsächlich gegen Senatoren und Kongressabgeordnete, die 2021 bei einem Amtsenthebungsverfahren gestimmt hatten.",
+    "Die Aktion zeigt die zunehmenden innerparteilichen Gräben innerhalb der Republikanischen Partei in den USA."
+  ],
+  "sections": [
+    {
+      "heading": "Der „Trump Friedhof“: Kritik an Parteikollegen",
+      "paragraphs": [
+        "US-Präsident Donald Trump hat seinen Unmut über einige seiner republikanischen Parteikollegen öffentlich gezeigt. Er nutzte seine Plattform Truth Social, um einen „TRUMP FRIEDHOF“ zu inszenieren. Auf diesem „Friedhof“ sollen sich diejenigen befinden, die sich früher gegen ihn gestellt haben.",
+        "Trump postete dabei Bilder, auf denen die Namen von 17 Republikanern auf Grabsteinen zu sehen waren. Die Kritik richtet sich gegen Senatoren und Kongressabgeordnete, die 2021 bei einem gescheiterten Versuch, ihn abzulösen, abgestimmt hatten.",
+        "Es ging dabei um den zweiten Versuch eines Amtsenthebungsverfahrens. Dieses Verfahren fand im Kontext des gewaltsamen Stürmens des Kapitolgebäudes in Washington im Januar 2021 statt."
+      ]
+    },
+    {
+      "heading": "Was steckt hinter dem Konflikt?",
+      "paragraphs": [
+        "Trump wirft den genannten Politikern vor, die Bewegung „Make America Great Again“ (MAGA) nicht unterstützt zu haben und Amerika nicht an die erste Stelle gesetzt zu haben. Der Zeitpunkt dieser öffentlichen Kritik ist nicht klar, aber er fällt in eine Zeit, in der die politischen Spannungen in den USA zunehmen.",
+        "Die Spaltung innerhalb der Republikanischen Partei wird immer deutlicher. Nach den jüngsten Wahlen haben die Demokraten in den USA Mehrheiten im Senat und im Repräsentantenhaus übernommen, was für Trump zusätzlichen politischen Druck bedeuten könnte.",
+        "Einige der genannten Personen, wie der Kongressabgeordnete Thomas Massie, waren zwar 2021 gegen das Amtsenthebungsverfahren, haben sich aber später zu entschiedenen Gegnern von Trump entwickelt."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Kämpfe in großen Ländern wie den USA beeinflussen weltweit die Diskussion über Demokratie und Macht. Es ist wichtig zu verstehen, wie sich Parteien spalten, um politische Entwicklungen besser einordnen zu können.",
+  "glossary": [
+    {
+      "term": "Amtsenthebungsverfahren",
+      "definition": "Ein formeller Prozess, durch den ein gewählter Amtsträger (wie ein Präsident) von seinen Pflichten befreit werden kann, wenn er bestimmte Gesetze verletzt hat."
+    },
+    {
+      "term": "Kapitol",
+      "definition": "Das Parlamentsgebäude der Vereinigten Staaten, in dem der Kongress tagt."
+    },
+    {
+      "term": "Impeachment",
+      "definition": "Der Prozess, bei dem ein hochrangiger Amtsträger formell angeklagt wird, um seine Amtsführung zu beenden."
+    }
+  ],
+  "quiz": {
+    "question": "Wofür kritisiert Donald Trump die Republikaner, die er auf seinem „Friedhof“ nennt?",
+    "options": [
+      "Sie haben 2021 bei einem Amtsenthebungsverfahren gegen ihn gestimmt.",
+      "Sie haben sich gegen die MAGA-Bewegung ausgesprochen.",
+      "Sie haben die Epstein-Akten nicht unterstützt."
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Quelle besagt, dass er Republikaner kritisiert, die 2021 für das Amtsenthebungsverfahren gestimmt haben."
+  },
+  "discussion": [
+    "Wie beeinflusst die öffentliche Kritik von Spitzenpolitikern wie Donald Trump die Loyalität und die Struktur innerhalb ihrer eigenen politischen Parteien?",
+    "Was bedeutet es für eine Demokratie, wenn die Parteien zunehmend in Lager zerfallen, anstatt gemeinsame Ziele zu verfolgen?"
+  ],
+  "publishedAt": "2026-12-21T09:32:57.893Z",
+  "sources": [
+    {
+      "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

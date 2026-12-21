@@ -1,0 +1,93 @@
+{
+  "id": "bepicolombo-zwei-raumfahrzeuge-erkunden-merkur-gleichzeitig",
+  "category": "astronomie",
+  "title": "BepiColombo: Zwei Raumfahrzeuge erkunden Merkur gleichzeitig",
+  "teaser": "Die Mission BepiColombo wird sich verändern. Zwei Sonden werden sich trennen, um Merkur aus nächster Nähe zu untersuchen.",
+  "tags": [
+    "Sonnen-System",
+    "Planetenforschung",
+    "Weltraummission",
+    "ESA"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die BepiColombo-Mission, die Merkur erforscht, wird sich in zwei unabhängige Raumfahrzeuge aufteilen.",
+    "Am 9. oder 10. Dezember trennen sich die Sonden MPO und Mio, um beide gleichzeitig um den Planeten zu kreisen.",
+    "Diese Mission ist eine der ersten, die Merkur mit zwei Sonden gleichzeitig beobachtet, um mehr über diesen wenig erforschten Planeten zu erfahren."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist BepiColombo und warum ist Merkur so spannend?",
+      "paragraphs": [
+        "Die Mission BepiColombo ist ein großes internationales Projekt der Europäischen Weltraumorganisation (ESA) und der Japan Aerospace Exploration Agency (JAXA). Ihr Ziel ist es, den Planeten Merkur genauer zu untersuchen. Merkur ist einer der am wenigsten erforschten Planeten unseres Sonnensystems. Er ist einzigartig, da er sehr nah an der Sonne kreist und dabei extremen Bedingungen ausgesetzt ist.",
+        "Die Mission ist komplex, weil sie eine lange Reise und viele manövrierende Schritte beinhaltet. Nach acht Jahren als ein zusammenhängendes Raumschiff wird BepiColombo nun in zwei Teile geteilt. Dies ist ein besonders anspruchsvoller Vorgang in der Weltraumforschung."
+      ]
+    },
+    {
+      "heading": "Die Trennung: Zwei Sonden für eine Mission",
+      "paragraphs": [
+        "Am 9. oder 10. Dezember wird die Mission in zwei unabhängige Sonden aufgeteilt: den Mercury Planetary Orbiter (MPO) der ESA und den Mio Orbiter der JAXA. Diese Trennung wird nicht einfach passieren. Ein mechanischer Vorgang – ein Messer, das die Verbindung kappt, und eine Feder – wird die beiden Raumfahrzeuge voneinander wegdrücken.",
+        "Diese Aufteilung bedeutet, dass BepiColombo zum ersten Mal zwei Raumfahrzeuge gleichzeitig um Merkur kreisen lässt. Während der Reise war Mio sicher im Sonnenschild von MPO versteckt. Nach der Trennung wird Mio zum ersten Mal alleine in den Weltraum geschickt."
+      ]
+    },
+    {
+      "heading": "Was passiert nach der Trennung?",
+      "paragraphs": [
+        "Nach der Trennung müssen beide Sonden eigenständig funktionieren und ihre Sicherheit gewährleisten. Die Wissenschaftler auf der Erde beobachten diesen Prozess genau. Für Mio bedeutet die Trennung den Start seiner eigenen Energieversorgung durch Solarzellen. Es wird die erste solare, stabilisierte Sonde sein, die Merkur umkreist.",
+        "MPO muss sich ebenfalls anpassen, da es Mio nicht mehr unterstützt. Es wird seine eigene wissenschaftliche Umlaufbahn näher an die Oberfläche des Planeten einnehmen. Die gesamte Mission ist darauf ausgelegt, uns mehr über die extreme Umgebung und die Geologie dieses inneren Planeten zu verraten."
+      ]
+    }
+  ],
+  "whyItMatters": "Das Verständnis von Planeten wie Merkur hilft uns, die Entstehung und Entwicklung von Himmelskörpern im Sonnensystem besser zu verstehen. Diese Missionen zeigen auch, wie hochentwickelt die Technik ist, um extrem schwierige wissenschaftliche Ziele zu erreichen.",
+  "glossary": [
+    {
+      "term": "Orbiter",
+      "definition": "Ein Raumfahrzeug, das einen Planeten oder einen anderen Himmelskörper in einer Umlaufbahn umkreist, um ihn zu untersuchen."
+    },
+    {
+      "term": "Sonnensystem",
+      "definition": "Das gesamte System, das die Sonne und alle Objekte umfasst, die von ihr beeinflusst werden, wie Planeten und Monde."
+    },
+    {
+      "term": "Telemetrie",
+      "definition": "Die Übertragung von Daten (wie Position oder Zustand) von einem Gerät in der Ferne zurück zur Erde."
+    }
+  ],
+  "quiz": {
+    "question": "Was macht BepiColombo einzigartig, wenn es sich teilt?",
+    "options": [
+      "Es ist das erste Raumschiff, das Merkur erreicht.",
+      "Es ist das einzige Raumschiff, das in der Nähe der Sonne fliegt.",
+      "Es ist die erste Mission, die Merkur mit zwei Raumfahrzeugen gleichzeitig umkreist."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Quelle besagt, dass die Trennung BepiColombo zur ersten Mission macht, die Merkur mit zwei Raumfahrzeugen gleichzeitig umkreist."
+  },
+  "discussion": [
+    "Welche Herausforderungen stellt die Erforschung von Planeten dar, die so extremen Bedingungen wie intensive Sonneneinstrahlung oder starke Gravitation ausgesetzt sind?",
+    "Wie wichtig ist internationale Zusammenarbeit (wie zwischen ESA und JAXA) bei der Durchführung solch teurer und komplexer Weltraummissionen?"
+  ],
+  "publishedAt": "2026-12-21T09:25:56.299Z",
+  "sources": [
+    {
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "publisher": "ESA"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/bepicolombo-zwei-raumfahrzeuge-erkunden-merkur-gleichzeitig.jpg",
+    "width": 960,
+    "height": 540,
+    "alt": "Artistische Darstellung der BepiColombo-Mission beim Eintritt in die Merkurumlaufbahn.",
+    "credit": {
+      "title": "BepiColombo entering orbit around Mercury (artist impression) ESA402726.jpg",
+      "author": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BepiColombo_entering_orbit_around_Mercury_(artist_impression)_ESA402726.jpg"
+    }
+  }
+}
