@@ -1,0 +1,81 @@
+{
+  "id": "stimmung-in-russland-wunsch-nach-frieden-gegen-kriegsnarrati",
+  "category": "politik",
+  "title": "Stimmung in Russland: Wunsch nach Frieden gegen Kriegsnarrativ",
+  "teaser": "Trotz einer offiziellen Erzählung des „vollständigen Sieges“ zeigt die Bevölkerung in Russland einen starken Wunsch nach einem Ende der Feindseligkeiten.",
+  "tags": [
+    "Russland",
+    "Ukraine",
+    "Frieden",
+    "Innenpolitik",
+    "Konflikt"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Laut Umfragen wünscht sich mehr als zwei Drittel der Bevölkerung in Russland ein Ende der aktuellen Feindseligkeiten.",
+    "Während die offizielle Linie vom „vollständigen Sieg“ spricht, zeigen Freiwillige und Bürger einen starken Wunsch nach Verhandlungen.",
+    "Die politische Opposition wird unterdrückt, während Menschenrechtsorganisationen eine Vervierfachung der politischen Gefangenen seit Kriegsbeginn melden."
+  ],
+  "sections": [
+    {
+      "heading": "Zwischen Winterzauber und Kriegsrealität",
+      "paragraphs": [
+        "Moskau glitzert zur Weihnachtszeit in einem märchenhaften Lichterglanz. Diese Inszenierung soll unter anderem den Krieg in der Ukraine verdrängen. Doch unter dieser festlichen Fassade gibt es eine andere Stimmung. Laut Umfragen wünschen sich mehr als zwei Drittel der Menschen in Russland ein Ende der aktuellen Feindseligkeiten – und das mehr als je zuvor.",
+        "Während in den Zentren der Stadt die Pracht des Winters gefeiert wird, kämpfen Freiwillige in dunklen Hinterhöfen. Sie sammeln Spenden wie Kaffee und Eintopf für die Soldaten an der Front. Ein Veteran, der seit 2022 kämpft, berichtet, dass von seinen Kameraden nur noch etwa zehn Prozent leben."
+      ]
+    },
+    {
+      "heading": "Die Kluft zwischen offizieller Linie und Bevölkerungswunsch",
+      "paragraphs": [
+        "Offiziell wird von einem „vollständigen Sieg für Russland“ gesprochen. Die Regierung hält Zahlen zu den eigenen Gefallenen geheim, und das Verbreiten ausländischer Statistiken ist strafbar. Viele Bürger teilen das Narrativ des Kremls, das dem Westen die Schuld am Konflikt gibt. Dennoch zeigen andere Menschen eine andere Sichtweise.",
+        "Die einzige Oppositionspartei, die einen sofortigen Waffenstillstand fordert, ist Jabloko. Diese Partei wurde von der letzten Parlamentswahl ausgeschlossen. Menschenrechtsorganisationen dokumentieren zudem, dass die Zahl der politischen Gefangenen in Russland seit Kriegsbeginn vervierfacht wurde und auf rund 1.900 geschätzt wird."
+      ]
+    },
+    {
+      "heading": "Der Wunsch nach einem anderen Weg",
+      "paragraphs": [
+        "Trotz der staatlichen Propaganda gibt es in Russland auch Gruppen, die sich für Frieden einsetzen. Aktivisten sammeln Unterschriften und schreiben Briefe an Gefangene. Die Menschen, die sich für einen Waffenstillstand einsetzen, teilen ihre Hoffnung, dass ein Weg zum Frieden gefunden werden kann, egal wie er aussehen mag. Die Umfrageergebnisse spiegeln diesen tief verwurzelten Wunsch nach einem Ende der Kämpfe wider."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie stark staatliche Narrative und die tatsächliche Stimmung in der Bevölkerung kollidieren können. Es ist wichtig zu verstehen, wie in autoritären Systemen die öffentliche Meinung gemanagt wird und welche Wege Menschen suchen, um sich dagegen zu wehren.",
+  "glossary": [
+    {
+      "term": "Narrativ",
+      "definition": "Eine bestimmte Geschichte oder Darstellung, die von einer politischen Macht (wie der Regierung) verbreitet wird, um eine bestimmte Sichtweise auf die Welt zu etablieren."
+    },
+    {
+      "term": "Oppositionspartei",
+      "definition": "Eine politische Partei, die sich gegen die Regierung stellt und alternative politische Richtungen vorschlägt."
+    },
+    {
+      "term": "Waffenstillstand",
+      "definition": "Eine einvernehmliche Unterbrechung der Feindseligkeiten zwischen Kriegsparteien."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Anteil der Bevölkerung in Russland wünscht laut Umfragen ein Ende der Feindseligkeiten?",
+    "options": [
+      "Genau 50 Prozent",
+      "Mehr als zwei Drittel",
+      "Weniger als die Hälfte"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut dem Artikel wünschen sich mehr als zwei Drittel ein Ende der Feindseligkeiten."
+  },
+  "discussion": [
+    "Wie kann in einem Land, in dem staatliche Informationen stark kontrolliert werden, eine unabhängige Meinung oder ein friedlicher Wunsch der Bevölkerung trotzdem sichtbar werden?",
+    "Welche Rolle spielen kulturelle Ereignisse, wie Weihnachten und Neujahr, in der politischen Kommunikation eines Staates?"
+  ],
+  "publishedAt": "2026-12-22T09:47:51.812Z",
+  "sources": [
+    {
+      "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+      "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

@@ -1,0 +1,84 @@
+{
+  "id": "debatte-um-afd-verbot-merz-lehnt-arbeitsgruppe-im-bundesrat-",
+  "category": "politik",
+  "title": "Debatte um AfD-Verbot: Merz lehnt Arbeitsgruppe im Bundesrat ab",
+  "teaser": "Es geht um die Zukunft der Demokratie. Bundeskanzler Merz widerspricht einer Länderinitiative zu einem möglichen Verbot der AfD.",
+  "tags": [
+    "Demokratie",
+    "Parteienrecht",
+    "Bundesrat",
+    "Rechtsstaat"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Bundesrat plant die Einrichtung einer Arbeitsgruppe, um ein mögliches Verbot der AfD zu prüfen. Kanzler Merz lehnt diesen Vorschlag entschieden ab.",
+    "Merz argumentiert, dass ein Verbotsverfahren nicht der richtige Weg sei und die politische Auseinandersetzung wichtiger sei.",
+    "Es gibt auch Vorschläge für alternative Gremien, wie eine unabhängige Gruppe von Richtern, anstatt einer Bund-Länder-Arbeitsgruppe."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist das Problem? Die Debatte um das Parteiverbot",
+      "paragraphs": [
+        "Im politischen System Deutschlands gibt es Regeln dafür, wie Parteien agieren dürfen. Aktuell wird über die Möglichkeit eines Verbots der AfD diskutiert. Hierfür plant der Bundesrat – die Kammer, die die Interessen der Länder vertritt – die Einrichtung einer speziellen Arbeitsgruppe. Diese Gruppe soll die Voraussetzungen für ein mögliches Parteiverbot prüfen."
+      ]
+    },
+    {
+      "heading": "Merz sagt Nein zur Länderinitiative",
+      "paragraphs": [
+        "Bundeskanzler Friedrich Merz, der CDU-Chef, hat sich gegen diesen Vorschlag ausgesprochen. Er lehnt die Einrichtung einer Bund-Länder-Arbeitsgruppe klar ab. Aus seiner Sicht ist ein mögliches Verbot der AfD ohnehin der falsche Weg, um mit der Partei umzugehen. Er betont, dass ein Verbotsverfahren die politische Auseinandersetzung nicht ersetzen könne."
+      ]
+    },
+    {
+      "heading": "Verschiedene Meinungen zur richtigen Strategie",
+      "paragraphs": [
+        "Die politische Landschaft ist gespalten. Einige CDU-Ministerpräsidenten unterstützten die Arbeitsgruppe, während Merz und andere Stimmen aus der Union dagegen sind. Auch andere Politiker sehen die Schwäche der AfD nicht primär im Verbot, sondern in der Konfrontation mit sachlichen Themen. Sie plädieren stattdessen für eine inhaltliche Auseinandersetzung."
+      ]
+    },
+    {
+      "heading": "Alternative Ideen für die Überwachung",
+      "paragraphs": [
+        "Neben der Arbeitsgruppe gibt es auch andere Vorschläge. Zum Beispiel schlägt der CSU-Politiker Alexander Hoffmann eine unabhängige Gruppe von sechs Bundesrichtern vor, die die Verfassungstreue von Parteien überwachen soll. Auch die SPD fordert eine Arbeitsgruppe, setzt aber einen Kompromiss vor, damit solche Vorschläge diskutiert werden können. Die Debatte zeigt, dass es unterschiedliche Ansichten darüber gibt, wie die Demokratie vor möglichen Bedrohungen schützen kann."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Debatte zeigt, wie wichtig die Regeln für politische Parteien sind. Wenn du dich für Demokratie einsetzt, ist es zentral zu verstehen, wie Entscheidungen über die Freiheit von Parteien getroffen werden.",
+  "glossary": [
+    {
+      "term": "Bundesrat",
+      "definition": "Die Vertretung der Länderregierungen auf Bundesebene. Er wirkt bei vielen Gesetzen mit."
+    },
+    {
+      "term": "Parteiverbot",
+      "definition": "Ein staatlicher Beschluss, eine politische Partei komplett aus dem politischen Leben ausschließen zu müssen."
+    },
+    {
+      "term": "Bund-Länder-Arbeitsgruppe",
+      "definition": "Ein temporäres Gremium, das Vertreter des Bundes und der Länder zusammenbringt, um ein spezifisches Problem zu untersuchen."
+    }
+  ],
+  "quiz": {
+    "question": "Was lehnt Bundeskanzler Merz konkret ab, obwohl der Bundesrat dafür gestimmt hat?",
+    "options": [
+      "Die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines Verbotsverfahrens.",
+      "Die Forderung nach einer sachlichen Diskussion über Fachthemen.",
+      "Die Beteiligung von Ministerpräsidenten aus Nordrhein-Westfalen."
+    ],
+    "answerIndex": 0,
+    "explanation": "Merz hat sich gegen die Einrichtung der Bund-Länder-Arbeitsgruppe ausgesprochen."
+  },
+  "discussion": [
+    "Welche Rolle sollte die politische Auseinandersetzung spielen, wenn eine Partei als Bedrohung für die Demokratie wahrgenommen wird, und wann sollte ein staatliches Eingreifen erfolgen?",
+    "Ist es sinnvoller, eine politische Debatte zu führen oder eine unabhängige richterliche Überprüfung bei Themen wie Parteiverboten zu verlangen?"
+  ],
+  "publishedAt": "2026-12-22T09:40:57.657Z",
+  "sources": [
+    {
+      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
