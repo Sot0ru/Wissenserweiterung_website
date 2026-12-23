@@ -1,0 +1,74 @@
+{
+  "id": "was-ist-ein-supermond-so-funktioniert-die-umlaufbahn-des-mon",
+  "category": "astronomie",
+  "title": "Was ist ein Supermond? So funktioniert die Umlaufbahn des Mondes",
+  "teaser": "Ein Supermond klingt nach einem riesigen Mond, aber was steckt wirklich dahinter? Wir erklären dir die Wissenschaft hinter Mondphasen und Erdnähe.",
+  "tags": [
+    "Mond",
+    "Weltraum",
+    "Umlaufbahn"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Ein Supermond ist kein offizieller astronomischer Begriff, sondern beschreibt einen Vollmond, der der Erde besonders nahe ist.",
+    "Diese Nähe entsteht, weil der Mond eine elliptische Bahn um die Erde zieht und sich dadurch in verschiedenen Abständen befindet.",
+    "Ein Mond, der nahe am Erdnahpunkt (Perigäum) ist und gleichzeitig Vollmond ist, wird als Supermond bezeichnet."
+  ],
+  "sections": [
+    {
+      "heading": "Elliptische Bahn: Warum der Mond manchmal näher ist",
+      "paragraphs": [
+        "Der Mond kreist nicht in einem perfekten Kreis um die Erde. Stattdessen folgt er einer elliptischen Bahn. Das bedeutet, sein Abstand zur Erde ändert sich ständig. Im Durchschnitt ist der Mond etwa 384.400 Kilometer von uns entfernt.",
+        "Durch diese elliptische Bahn kommt der Mond periodisch sehr nah an uns und auch wieder weiter weg. Der Unterschied zwischen dem nächsten und dem fernsten Punkt seiner Umlaufbahn beträgt rund 30.000 Kilometer. Der Punkt der größten Erdnähe wird als Perigäum bezeichnet."
+      ]
+    },
+    {
+      "heading": "Supermond: Was ist der Unterschied zur Optik?",
+      "paragraphs": [
+        "Wenn wir von einem Supermond sprechen, meinen wir einen Vollmond, der zufällig in der Nähe des Perigäums ist. Das ist der Grund für die Bezeichnung. Wenn der Vollmondtermin nahe am Punkt der größten Erdnähe liegt, spricht man von einem Supermond.",
+        "Manche definieren einen Supermond streng nach einer wissenschaftlichen Definition, andere verwenden willkürliche Kriterien. Es ist wichtig zu wissen, dass die bloße Nähe zur Erde nicht automatisch bedeutet, dass der Mond riesig wirkt. Tatsächlich ist der Größenunterschied zwischen einem normalen und einem Supermond-Vollmond kaum sichtbar – er wäre vergleichbar mit dem Unterschied zwischen einer 1-Euro- und einer 2-Euro-Münze.",
+        "Was wir aber oft als „riesig“ wahrnehmen, ist meist eine optische Täuschung. Wenn der Mond nahe am Horizont steht, wirkt er durch die sogenannte Mondtäuschung viel größer, als er tatsächlich ist. Dies ist ein Effekt unserer Wahrnehmung, der stärker ist als der tatsächliche Größenunterschied."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Wissen hilft dir, Himmelsereignisse nicht nur zu beobachten, sondern sie auch wissenschaftlich einzuordnen. Du verstehst, dass viele populäre Begriffe im Alltag nicht immer exakt astronomisch sind.",
+  "glossary": [
+    {
+      "term": "Elliptische Bahn",
+      "definition": "Eine ovale Umlaufbahn, die nicht perfekt rund ist, was dazu führt, dass die Entfernung zum Mittelpunkt (hier: Erde) schwankt."
+    },
+    {
+      "term": "Perigäum",
+      "definition": "Der nächstgelegene Punkt in der Umlaufbahn eines Mondes zu seinem Planeten (hier: Erde)."
+    },
+    {
+      "term": "Mondtäuschung",
+      "definition": "Ein optischer Effekt, bei dem Objekte, die nahe am Horizont erscheinen, größer wirken als sie tatsächlich sind."
+    }
+  ],
+  "quiz": {
+    "question": "Was beschreibt ein Supermond im Kern?",
+    "options": [
+      "Ein Vollmond, der zufällig sehr nah an der Erde ist.",
+      "Ein Mond, der immer nur am Horizont sichtbar ist.",
+      "Ein Mond, der sich besonders weit von der Erde entfernt hat."
+    ],
+    "answerIndex": 0,
+    "explanation": "Ein Supermond ist ein Vollmond, dessen Nähe zur Erde durch die elliptische Umlaufbahn besonders ausgeprägt ist."
+  },
+  "discussion": [
+    "Wie beeinflusst die Form der Umlaufbahn (elliptisch vs. kreisförmig) die langfristige Stabilität von Planetenbahnen im Sonnensystem?",
+    "Welche Rolle spielt die menschliche Wahrnehmung (wie die Mondtäuschung) im Vergleich zu den tatsächlichen physikalischen Gegebenheiten, wenn wir Himmelserscheinungen beobachten?"
+  ],
+  "publishedAt": "2026-12-23T08:59:32.746Z",
+  "sources": [
+    {
+      "title": "Ein Supermond zu Weihnachten",
+      "url": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

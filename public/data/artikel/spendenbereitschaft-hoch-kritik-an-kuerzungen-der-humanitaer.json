@@ -1,0 +1,88 @@
+{
+  "id": "spendenbereitschaft-hoch-kritik-an-kuerzungen-der-humanitaer",
+  "category": "politik",
+  "title": "Spendenbereitschaft hoch, Kritik an Kürzungen der humanitären Hilfe",
+  "teaser": "Deutsche spenden weiterhin großzügig für Menschen in Not. Gleichzeitig mahnen Hilfsorganisationen die Bundesregierung wegen Kürzungen bei der weltweiten Hilfe an.",
+  "tags": [
+    "Hilfe",
+    "Entwicklung",
+    "Soziales",
+    "Solidarität"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Deutsche Hilfsorganisationen berichten von einer weiterhin hohen Spendenbereitschaft der Bevölkerung, auch in wirtschaftlich schwierigen Zeiten.",
+    "Organisationen wie Diakonie Katastrophenhilfe und Caritas international kritisieren jedoch die Kürzungen der Bundesregierung bei der humanitären Hilfe.",
+    "Sie fordern, dass die staatlichen Mittel für Krisenregionen nicht gekürzt werden dürfen, da die Not dort weiter wächst."
+  ],
+  "sections": [
+    {
+      "heading": "Die Solidarität der Menschen bleibt stark",
+      "paragraphs": [
+        "Trotz wirtschaftlicher Unsicherheiten zeigen die Menschen in Deutschland weiterhin eine große Bereitschaft, Menschen weltweit zu helfen. Große Hilfsorganisationen wie die Diakonie Katastrophenhilfe, Caritas international und Welthungerhilfe verzeichnen hohe Spendeneingänge.",
+        "Die Präsidentin der Diakonie Katastrophenhilfe, Dagmar Pruin, bestätigte, dass das evangelische Hilfswerk im Vorjahr fast 30 Millionen Euro erhalten hat. Oliver Müller von Caritas international betonte, dass diese Solidarität in wirtschaftlich schwierigen Zeiten besonders bemerkenswert sei.",
+        "Die Welthungerhilfe meldete für 2025 rund 102 Millionen Euro an Spenden. Diese Unterstützung wird von den Organisationen als entscheidend angesehen, gerade weil staatliche Gelder zurückgefahren werden."
+      ]
+    },
+    {
+      "heading": "Kritik an den staatlichen Kürzungen",
+      "paragraphs": [
+        "Parallel zur großen Spendenbereitschaft gibt es eine deutliche Kritik an der politischen Ebene. Dagmar Pruin kritisierte die drastischen Kürzungen der Bundesregierung bei den Ausgaben für humanitäre Hilfe.",
+        "Sie argumentiert, dass diese Kürzungen kurzsichtig seien, weil sie immer mehr Menschen zurücklassen und die Folgen globaler Krisen verschärfen. Die Antwort vieler Staaten auf diese Krisen sei laut Pruin leider oft eine Reduzierung der Hilfe.",
+        "Auch Caritas international nutzte die Unterstützung der Spender, um die Bundesregierung zu appellieren. Müller sagte, die Spender signalisierten der Regierung klar, dass sie mehr Hilfe wünschen, nicht weniger. Die Organisationen betonen, dass freie Spenden besonders wichtig sind, um in Regionen helfen zu können, wo die Not am größten ist und staatliche Mittel fehlen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie das Verhältnis zwischen staatlicher Verantwortung und privater Hilfsbereitschaft funktioniert. Es ist wichtig zu wissen, dass Entscheidungen der Regierung direkte Auswirkungen auf Menschen in Krisenregionen haben.",
+  "glossary": [
+    {
+      "term": "Humanitäre Hilfe",
+      "definition": "Unterstützung für Menschen, die durch Naturkatastrophen oder Konflikte bedroht sind, um ihnen das Überleben zu sichern."
+    },
+    {
+      "term": "Entwicklungszusammenarbeit",
+      "definition": "Internationale Zusammenarbeit, die darauf abzielt, die Lebensbedingungen und die Wirtschaft in Entwicklungsländern langfristig zu verbessern."
+    },
+    {
+      "term": "Solidarität",
+      "definition": "Das Gefühl, dass man für andere verantwortlich ist und gemeinsam mit ihnen handelt, besonders in schwierigen Zeiten."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Organisation erhielt laut Quelle 2025 rund 102 Millionen Euro an Spenden?",
+    "options": [
+      "Welthungerhilfe",
+      "Caritas international",
+      "Diakonie Katastrophenhilfe"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Welthungerhilfe erhielt laut Quelle 2025 rund 102 Millionen Euro an Spenden."
+  },
+  "discussion": [
+    "Wie kann eine Gesellschaft sicherstellen, dass staatliche Entscheidungen zur humanitären Hilfe nicht von kurzfristigen politischen oder wirtschaftlichen Zwängen beeinflusst werden?",
+    "Welche Rolle spielt die private Spendengemeinschaft im Vergleich zu staatlichen Hilfsleistungen bei der Bewältigung globaler Krisen?"
+  ],
+  "publishedAt": "2026-12-23T09:26:26.879Z",
+  "sources": [
+    {
+      "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/spendenbereitschaft-hoch-kritik-an-kuerzungen-der-humanitaer.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "Lager mit humanitärer Hilfe für Bürger. Zeigt die Verteilung von Hilfsgütern.",
+    "credit": {
+      "title": "Warehouse with humanitarian aid to citizens.jpg",
+      "author": "Governor of the Kursk Oblast Alexey Smirnov",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warehouse_with_humanitarian_aid_to_citizens.jpg"
+    }
+  }
+}

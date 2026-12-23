@@ -1,0 +1,83 @@
+{
+  "id": "serbien-studentenbewegung-nominiert-wirtschaftsexperten-zum-",
+  "category": "politik",
+  "title": "Serbien: Studentenbewegung nominiert Wirtschaftsexperten zum Regierungschef",
+  "teaser": "Nach Parlamentswahl setzt sich die serbische Studentenbewegung für einen neuen Ministerpräsidenten ein. Der Kandidat soll Rechtsstaat und Korruptionsbekämpfung vorantreiben.",
+  "tags": [
+    "Serbien",
+    "Wirtschaft",
+    "Rechtsstaat",
+    "EU-Beziehungen"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die serbische Studentenbewegung hat Dejan Soskic, einen ehemaligen Notenbankchef, zum Ministerpräsidenten nominiert.",
+    "Er soll die Hauptziele der Bewegung verfolgen: die Wiederherstellung der Justiz und die Bekämpfung von Korruption.",
+    "Die Bewegung plant zudem, die Anzahl der Ministerien von 30 auf 20 zu reduzieren."
+  ],
+  "sections": [
+    {
+      "heading": "Wer soll das Ruder übernehmen?",
+      "paragraphs": [
+        "In Serbien hat sich die politische Landschaft nach den Parlamentswahlen im Oktober verändert. Die Studentenbewegung hat sich nun für einen Kandidaten für das höchste Regierungsposten entschieden: Dejan Soskic.",
+        "Soskic ist ein Wirtschaftsprofessor an der Universität Belgrad. Er wurde bereits auf der Liste der Studentenbewegung ins neue Parlament gewählt. Die Liste gewann bei der Wahl mit 140 von 250 Mandaten die absolute Mehrheit.",
+        "Nach seiner Nominierung könnte die neue Parlamentsmehrheit Soskic bald zum Ministerpräsidenten wählen. Die Studentenbewegung möchte aber zuerst das Ministeriengesetz ändern lassen, um die Zahl der Ministerien von derzeit 30 auf 20 zu reduzieren."
+      ]
+    },
+    {
+      "heading": "Was sind die Ziele des neuen Kurses?",
+      "paragraphs": [
+        "Als Regierungschef will Soskic die zentralen Forderungen der Studentenbewegung umsetzen. Dazu gehören die Wiederherstellung einer funktionierenden Justiz und Behörden in Serbien. Ein Hauptfokus liegt auf der Bekämpfung von Korruption und der Etablierung eines funktionierenden Rechtsstaates.",
+        "Soskic war bereits früher in der serbischen Politik aktiv. Er war von Juli 2010 bis August 2012 Gouverneur der Serbischen Nationalbank. Er trat von diesem Amt zurück, nachdem die damalige Regierung die Unabhängigkeit der Notenbank per Gesetz eingeschränkt hatte.",
+        "Außenpolitisch strebt er eine Annäherung an die Europäische Union an. Gleichzeitig soll Serbien seinen freundschaftlichen Kurs zu Russland beibehalten."
+      ]
+    },
+    {
+      "heading": "Hintergrund: Die Studentenbewegung",
+      "paragraphs": [
+        "Die Studentenbewegung entstand in Serbien ursprünglich als Protestbewegung. Sie bildete sich nach dem Einsturz eines Bahnhofsvordachs in Novi Sad im November 2024, bei dem 16 Menschen ums Leben kamen.",
+        "Die Bewegung ist basisdemokratisch organisiert. Das bedeutet, dass Entscheidungen auf sogenannten Vollversammlungen der Fakultäten und der Gesamtbewegung getroffen werden."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Veränderungen sind für junge Menschen oft sehr relevant, da sie direkt beeinflussen, wie Gerechtigkeit und Wirtschaft in einem Land funktionieren. Ein Fokus auf Rechtsstaatlichkeit und Korruptionsbekämpfung kann die Zukunft aller Bürger sichern.",
+  "glossary": [
+    {
+      "term": "Rechtsstaatlichkeit",
+      "definition": "Das Prinzip, dass staatliche Macht durch Gesetze begrenzt ist und jeder Bürger vor dem Gesetz gleich behandelt wird."
+    },
+    {
+      "term": "Notenbank",
+      "definition": "Die zentrale Bank eines Landes, die für die Geldpolitik und die Stabilität des Finanzsystems zuständig ist."
+    },
+    {
+      "term": "Mandat",
+      "definition": "Ein Wahlrecht, das einem gewählten Vertreter die Befugnis gibt, im Parlament Entscheidungen zu treffen."
+    }
+  ],
+  "quiz": {
+    "question": "Wie viele Mandate erhielt die Studentenliste bei der Parlamentswahl in Serbien?",
+    "options": [
+      "140",
+      "160",
+      "250"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Studentenliste gewann die Wahl mit 140 von 250 Mandaten."
+  },
+  "discussion": [
+    "Wie wichtig ist es, dass die Regierung sich explizit gegen Korruption einsetzt, und welche Maßnahmen könnten hier am effektivsten sein?",
+    "Wie kann eine basisdemokratisch organisierte Bewegung wie die Studentenliste politische Entscheidungen auf nationaler Ebene durchsetzen?"
+  ],
+  "publishedAt": "2026-12-23T09:21:59.663Z",
+  "sources": [
+    {
+      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
