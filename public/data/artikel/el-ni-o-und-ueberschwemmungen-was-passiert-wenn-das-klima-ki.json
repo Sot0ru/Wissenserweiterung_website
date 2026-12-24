@@ -1,0 +1,76 @@
+{
+  "id": "el-ni-o-und-ueberschwemmungen-was-passiert-wenn-das-klima-ki",
+  "category": "wissenschaft",
+  "title": "El Niño und Überschwemmungen: Was passiert, wenn das Klima kippt?",
+  "teaser": "Ein Unglück in Bolivien zeigt die heftigen Folgen von El Niño. Wir erklären dir, was dieses globale Wetterphänomen ist und wie es unser Leben beeinflusst.",
+  "tags": [
+    "Klima",
+    "Wetter",
+    "Erdbeben",
+    "Geografie",
+    "Naturphänomene"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Das Klimaphänomen El Niño führt zur Erwärmung des Oberflächenwassers im tropischen Pazifik.",
+    "Diese Erwärmung kann extreme Wetterereignisse wie heftige Regenfälle und Überschwemmungen in anderen Teilen der Welt auslösen.",
+    "In Bolivien zeigen diese Auswirkungen, wie stark die Naturkräfte unter den aktuellen klimatischen Bedingungen sein können."
+  ],
+  "sections": [
+    {
+      "heading": "Von der Mine zum Pazifik: Was ist El Niño?",
+      "paragraphs": [
+        "Stell dir vor, die Ozeane unseres Planeten sind wie ein riesiges globales Thermometer. El Niño ist ein natürliches, aber sehr mächtiges Wetterphänomen, das diese Temperaturverteilung durcheinanderbringt. Es bezeichnet eine Phase, in der sich das Oberflächenwasser im zentralen und östlichen tropischen Pazifik erwärmt. Das ist keine einfache Erwärmung, sondern ein tiefgreifender Zustandswechsel im Ozean.",
+        "Diese Erwärmung verändert die globalen Wettersysteme. Wenn das Wasser im Pazifik ungewöhnlich warm wird, beeinflusst das die Luftströmungen und damit das Wetter in weit entfernten Regionen. Es kann dazu führen, dass manche Gebiete extremen Starkregen erleben, während andere Regionen unter Dürre leiden."
+      ]
+    },
+    {
+      "heading": "Wenn das Klima kippt: Die Folgen in Bolivien",
+      "paragraphs": [
+        "Die Auswirkungen von El Niño sind nicht nur theoretisch – sie zeigen sich in realen Katastrophen. In Bolivien, wie auch in Paraguay, hat dieses Phänomen zu massiven Wetterereignissen geführt. Heftige Regenfälle haben Flüsse über die Ufer getreten und Sturzfluten ausgelöst.",
+        "Ein aktuelles Beispiel ist das Unglück in einer Goldmine im Westen Boliviens. Durch die Überflutung der Mine wurden mehr als 30 Bergleute eingeschlossen. Rettungskräfte mussten eine aufwendige Aktion starten, um mindestens 25 Personen zu befreien. Auch wenn es in diesem Fall noch ein Todesopfer gab, verdeutlicht die Situation die zerstörerische Kraft, die durch diese klimatischen Veränderungen verstärkt wird.",
+        "Die Weltmeteorologieorganisation (WMO) hat betont, dass dieses Phänomen noch nie so stark aufgetreten ist, wie seit Beginn der Aufzeichnungen vor über 75 Jahren. Solche starken Ereignisse warnen die Länder, da sie landesweit zu gefährlichen Situationen führen können, wie etwa Überschwemmungen in vielen Gemeinden."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es zeigt, wie eng unser Wetter mit globalen Prozessen verbunden ist. Wenn du verstehst, was El Niño ist, verstehst du besser, warum extreme Wetterereignisse wie Hitzewellen oder starke Regenfälle häufiger werden.",
+  "glossary": [
+    {
+      "term": "El Niño",
+      "definition": "Ein natürliches Klimaphänomen, bei dem sich das Oberflächenwasser im tropischen Pazifik ungewöhnlich stark erwärmt."
+    },
+    {
+      "term": "Sturzflut",
+      "definition": "Eine plötzliche, sehr heftige Flut, die durch extrem starke Regenfälle entsteht und schnell abwärts fließt."
+    },
+    {
+      "term": "WMO",
+      "definition": "Die Weltmeteorologieorganisation, eine internationale Organisation, die Wetterdaten sammelt und globale Wetterphänomene überwacht."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Hauptfolge von El Niño im zentralen und östlichen tropischen Pazifik?",
+    "options": [
+      "Die Abkühlung der Ozeanoberfläche",
+      "Die Verringerung der Niederschläge",
+      "Die Erwärmung des Oberflächenwassers"
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut der Quelle führt El Niño dazu, dass sich das Oberflächenwasser im zentralen und östlichen tropischen Pazifik erwärmt."
+  },
+  "discussion": [
+    "Welche langfristigen Anpassungsstrategien könnten Länder entwickeln, um mit den zunehmenden Extremwetterereignissen, die durch El Niño verstärkt werden, umzugehen?",
+    "Inwiefern beeinflusst die globale Erwärmung die Häufigkeit und Intensität von Phänomenen wie El Niño?"
+  ],
+  "publishedAt": "2026-12-24T09:41:07.429Z",
+  "sources": [
+    {
+      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
+      "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

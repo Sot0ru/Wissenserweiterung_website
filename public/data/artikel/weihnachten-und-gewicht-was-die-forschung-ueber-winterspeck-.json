@@ -1,0 +1,77 @@
+{
+  "id": "weihnachten-und-gewicht-was-die-forschung-ueber-winterspeck-",
+  "category": "medizin",
+  "title": "Weihnachten und Gewicht: Was die Forschung über Winterspeck weiß",
+  "teaser": "Feiertagsessen – ein Fest der Kalorien? Wir schauen uns an, was Studien über die tatsächliche Gewichtszunahme während der Weihnachtszeit sagen.",
+  "tags": [
+    "Ernährung",
+    "Gesundheit",
+    "Stoffwechsel",
+    "Ernährungsgewohnheiten"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die durchschnittliche Gewichtszunahme während der Weihnachtszeit liegt laut einer Übersichtsarbeit bei Erwachsenen zwischen 400 und 900 Gramm.",
+    "Die kalte Jahreszeit allein ist kein Hauptgrund für Winterspeck; Umfeld und Bewegung spielen eine größere Rolle.",
+    "Langfristig können Gewohnheiten und Alterungsprozesse die Gewichtszunahme beeinflussen, aber Geduld beim Abnehmen ist wichtig."
+  ],
+  "sections": [
+    {
+      "heading": "Ist Weihnachtsessen automatisch ein Dickmacher?",
+      "paragraphs": [
+        "Plätzchen, Glühwein und üppige Festessen – die Vorweihnachtszeit ist oft ein Fest der Kalorien. Aber führt das automatisch zu einer großen Gewichtszunahme? Forschende haben das untersucht. Die Ergebnisse zeigen, dass die Zunahme im Durchschnitt geringer ist, als viele annehmen.",
+        "Laut einer Übersichtsarbeit aus dem Jahr 2017 nehmen Erwachsene während der Weihnachtszeit im Schnitt zwischen 400 und 900 Gramm zu. Allerdings gibt es große Unterschiede: Während manche Menschen ihr Gewicht stabil halten, nehmen andere tatsächlich zwei bis fünf Kilo zu.",
+        "Auch die kalte Jahreszeit selbst ist nicht der alleinige Schuldige. Eine australische Studie aus dem Jahr 2023 zeigte, dass Teilnehmer dort selbst im Hochsommer nach Weihnachten und Neujahr durchschnittlich 0,65 Prozent ihres Körpergewichts zunahmen. Ein möglicher Grund dafür ist das soziale Umfeld: Menschen essen in Gesellschaft tendenziell mehr."
+      ]
+    },
+    {
+      "heading": "Was beeinflusst unser Gewicht wirklich?",
+      "paragraphs": [
+        "Neben der Menge der Kalorien gibt es weitere Faktoren. Alkohol ist ein wichtiger Energieträger; ein Gramm liefert fast so viele Kilokalorien wie ein Gramm Fett. Zudem kann Alkohol das Essverhalten beeinflussen.",
+        "Kurzfristige Gewichtsschwankungen können auch durch den Wasserhaushalt oder den Inhalt unseres Verdauungstrakts entstehen. Eine Studie aus dem Jahr 2025 deutet aber darauf hin, dass auch die Fettmasse zunehmen kann.",
+        "Langfristig spielen auch andere Prozesse eine Rolle. Eine Langzeitstudie zeigte, dass nach Weihnachten bei 120 Erwachsenen typischerweise gut ein Kilo mehr auf die Waage ging und dieses Gewicht sogar ein Jahr später noch vorhanden war. Hinzu kommen Alterungsprozesse: Weniger Bewegung und der Verlust von Muskelmasse senken den Grundumsatz.",
+        "Wenn du Gewicht verlieren möchtest, raten Experten zur Geduld. Während bis zu 50 Prozent des zusätzlichen Gewichts kurz nach den Feiertagen wieder abnehmen können, kann der Rest länger bleiben. Statt radikaler Diäten empfehlen Ernährungsexperten, kleine, bewusste Änderungen vorzunehmen, wie zum Beispiel mehr Gemüse beim Festmahl."
+      ]
+    }
+  ],
+  "whyItMatters": "Da viele junge Menschen in der Weihnachtszeit mehr essen, ist es wichtig, zwischen kurzfristigen Gewichtsschwankungen und tatsächlicher Fettzunahme zu unterscheiden. Dieses Wissen hilft dir, gesündere Gewohnheiten langfristig zu etablieren, anstatt dich von kurzfristigen Trends unter Druck setzen zu lassen.",
+  "glossary": [
+    {
+      "term": "Adipositas",
+      "definition": "Medizinischer Begriff für Fettleibigkeit oder Übergewicht."
+    },
+    {
+      "term": "Grundumsatz",
+      "definition": "Die Energiemenge, die dein Körper in Ruhe braucht, um lebenswichtige Funktionen aufrechtzuerhalten."
+    },
+    {
+      "term": "Untersuchungsarbeit",
+      "definition": "Eine wissenschaftliche Zusammenfassung, die Ergebnisse verschiedener Studien zu einem bestimmten Thema zusammenfasst."
+    }
+  ],
+  "quiz": {
+    "question": "Laut einer Übersichtsarbeit aus dem Jahr 2017, wie hoch ist die durchschnittliche Gewichtszunahme während der Weihnachtszeit bei Erwachsenen?",
+    "options": [
+      "rund 500 Gramm",
+      "zwischen 400 und 900 Gramm",
+      "mehr als 2 Kilogramm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Übersichtsarbeit aus dem Jahr 2017 ergab eine durchschnittliche Zunahme zwischen 400 und 900 Gramm."
+  },
+  "discussion": [
+    "Wie kann man soziale Zusammenkünfte, die oft mit reichhaltigem Essen verbunden sind, genießen und gleichzeitig das Bewusstsein für die eigenen Gewohnheiten behalten?",
+    "Welchen Einfluss hat die gesellschaftliche Wahrnehmung von „Weihnachtskilos“ auf das Essverhalten von jungen Menschen?"
+  ],
+  "publishedAt": "2026-12-24T09:04:46.818Z",
+  "sources": [
+    {
+      "title": "Warum Weihnachten kein Dickmacher sein muss",
+      "url": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
