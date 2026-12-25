@@ -1,0 +1,84 @@
+{
+  "id": "tsunamis-im-mittelmeer-was-du-ueber-diese-naturgefahr-wissen",
+  "category": "wissenschaft",
+  "title": "Tsunamis im Mittelmeer: Was du über diese Naturgefahr wissen musst",
+  "teaser": "Das Mittelmeer wirkt friedlich, doch unter der Oberfläche lauern gefährliche Naturereignisse. Wir erklären, was Tsunamis sind und warum die Gefahr in der Region ernst genommen wird.",
+  "tags": [
+    "Erdbeben",
+    "Geologie",
+    "Naturgefahren",
+    "Ozeanographie"
+  ],
+  "readingMinutes": 5,
+  "tldr": [
+    "Ein Tsunami ist nicht wie eine normale Brandung, sondern eine große Wasserverlagerung, die meist durch unterseeische Erdbeben ausgelöst wird.",
+    "Die UNESCO hat bereits 2022 eine hohe Wahrscheinlichkeit für Tsunamis im Mittelmeer innerhalb der nächsten 30 Jahre festgestellt.",
+    "In manchen Fällen kann eine Welle so schnell an Land kommen, dass die Warnzeit extrem kurz ist."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist ein Tsunami und wie entsteht er?",
+      "paragraphs": [
+        "Wenn du an einen Tsunami denkst, stell dir wahrscheinlich riesige, brechende Wellen vor. Das ist oft nicht ganz richtig. Ein Tsunami ist eigentlich eine große Wasserverlagerung, die das gesamte Wasservolumen betrifft. Er hat nichts mit normalen Gezeiten zu tun.",
+        "Die Hauptursache sind meist unterseeische Erdbeben. Aber auch unterseeische Erdrutsche oder vulkanische Eruptionen können diese zerstörerischen Wellen auslösen. Im tiefen Wasser kann ein Tsunami fast unbemerkt passieren. Erst wenn er in flachere Küstengewässer kommt, verlangsamt er sich und kann dramatisch an Höhe gewinnen.",
+        "Es ist wichtig zu wissen: Ein Tsunami sieht nicht immer aus wie die riesige Welle aus den Katastrophenfilmen. Manchmal kommt er als schnell ansteigende Flut oder als ungewöhnlich starker Wasseransturm."
+      ]
+    },
+    {
+      "heading": "Die Gefahr im Mittelmeer: Was sagen Experten?",
+      "paragraphs": [
+        "Obwohl man Tsunamis oft mit dem Pazifik assoziiert, hat das Mittelmeer eine überraschend lange Geschichte solcher Ereignisse. Die UNESCO hat 2022 bereits gewarnt, dass die Wahrscheinlichkeit eines Tsunamis, der einen Meter übersteigt, im Mittelmeer innerhalb der nächsten 30 Jahre nahe 100 Prozent beträgt.",
+        "Historisch gesehen gab es in der Region viele solcher Ereignisse. Allein entlang der französischen Riviera wurden zwischen dem 16. und dem frühen 21. Jahrhundert rund 20 zerstörerische Wellen dokumentiert, die oft über zwei Meter hoch waren.",
+        "Die Gefahr ist so real, dass einige Küstenregionen, wie die Côte d'Azur, offiziell als „Tsunami Ready“ eingestuft wurden. Das bedeutet, dass die lokalen Behörden Pläne haben, um die Bevölkerung im Ernstfall schnell zu warnen und zu evakuieren."
+      ]
+    },
+    {
+      "heading": "Die Herausforderung der schnellen Ankunft",
+      "paragraphs": [
+        "Die größte Herausforderung für die Küstengemeinden ist die extrem kurze Vorwarnzeit. Wenn ein Erdbeben oder ein Erdrutsch nahe der Küste auftritt, können die ersten Wellen in weniger als zehn Minuten eintreffen.",
+        "Wissenschaftliche Analysen beschäftigen sich auch mit den geologischen Strukturen. Beispielsweise untersucht man Faultlines wie die Ligurische Verwerfung, um zu prüfen, ob diese Erdbeben gleicher Stärke wie historische Ereignisse auslösen könnten. Die Modelle zeigen, dass solche großen Beben sehr selten vorkommen, mit geschätzten Wiederkehrperioden von etwa 2.350 bis 9.500 Jahren.",
+        "Diese Ereignisse zeigen, dass selbst wenn die Wahrscheinlichkeit gering ist, die Konsequenzen enorm sein können. Die Bevölkerung an den Küsten ist gewachsen, was die Auswirkungen seltener, aber mächtiger Naturereignisse noch gravierender macht."
+      ]
+    }
+  ],
+  "whyItMatters": "Da die Welt immer stärker vernetzt ist, sind Naturereignisse, die große Menschenansammlungen treffen, ein wichtiges Thema. Dieses Wissen hilft dir zu verstehen, wie Wissenschaftler Risiken einschätzen und wie Gesellschaften sich auf extreme Wetter- und Erdbebenereignisse vorbereiten müssen.",
+  "glossary": [
+    {
+      "term": "Tsunami",
+      "definition": "Eine große Wasserverlagerung, die meist durch unterseeische Erdbeben ausgelöst wird und sich über weite Strecken ausbreitet."
+    },
+    {
+      "term": "Gezeiten",
+      "definition": "Der regelmäßige An- und Abgang des Meeresspiegels, der durch den Einfluss von Mond und Sonne verursacht wird – dies ist kein Tsunami."
+    },
+    {
+      "term": "Faultline (Verwerfung)",
+      "definition": "Eine Bruchlinie in der Erdkruste, entlang der sich Gesteinsmassen gegeneinander bewegen können und Erdbeben verursachen."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Hauptursache für die Entstehung eines Tsunamis?",
+    "options": [
+      "Die Bewegung großer Wassermassen durch unterseeische Erdbeben",
+      "Die regelmäßigen An- und Abgänge des Mondes",
+      "Starke Winde, die über das Meer wehen"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tsunamis entstehen durch eine plötzliche Verdrängung einer großen Wassermenge, am häufigsten durch Erdbeben."
+  },
+  "discussion": [
+    "Wie kann die öffentliche Aufklärung dazu beitragen, dass Menschen in Küstenregionen die Gefahr von Tsunamis besser einschätzen und sich besser vorbereiten?",
+    "Welche Rolle spielen moderne computergestützte Modelle bei der Vorhersage und Risikobewertung von Naturkatastrophen wie Tsunamis?"
+  ],
+  "publishedAt": "2026-12-25T09:16:39.042Z",
+  "sources": [
+    {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

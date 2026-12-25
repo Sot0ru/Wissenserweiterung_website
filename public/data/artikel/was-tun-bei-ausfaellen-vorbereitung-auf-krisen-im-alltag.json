@@ -1,0 +1,81 @@
+{
+  "id": "was-tun-bei-ausfaellen-vorbereitung-auf-krisen-im-alltag",
+  "category": "politik",
+  "title": "Was tun bei Ausfällen? Vorbereitung auf Krisen im Alltag",
+  "teaser": "Politiker fordern mehr Vorsorge für Gesundheitssystem und Bürger. Was bedeutet ein „hybrider Angriff“ für deine Apotheke oder deinen Haushalt?",
+  "tags": [
+    "Krisenmanagement",
+    "Gesundheit",
+    "Infrastruktur",
+    "Vorsorge"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Ein Gesundheitspolitiker fordert eine bessere Vorbereitung von Bevölkerung und Gesundheitswesen auf mögliche hybride Angriffe.",
+    "Er betont, dass jeder Haushalt einen Notfallplan braucht, der auch die Versorgung mit Medikamenten und Stromausfällen abdeckt.",
+    "Medizinische Einrichtungen müssen sich auf längere Ausfälle vorbereiten, beispielsweise ohne Internet oder Gas."
+  ],
+  "sections": [
+    {
+      "heading": "Hybride Angriffe: Was steckt dahinter?",
+      "paragraphs": [
+        "Ein Gesundheitspolitiker hat kürzlich die Notwendigkeit einer besseren Vorbereitung auf mögliche hybride Angriffe hervorgehoben. Was genau sind diese Angriffe? Hybride Angriffe beziehen sich auf eine Kombination aus verschiedenen Bedrohungen. Dabei geht es nicht nur um einen direkten Angriff, sondern um eine Mischung aus Cyberangriffen, Informationsmanipulation und potenziellen Versorgungsengpässen.",
+        "Die Warnung lautet: Die Gefahr solcher Angriffe auf kritische Infrastrukturen steigt. Dazu gehören nicht nur Krankenhäuser und Apotheken, sondern auch die gesamte Versorgungskette, die für unser tägliches Leben wichtig ist."
+      ]
+    },
+    {
+      "heading": "Vorsorge beginnt im eigenen Haushalt",
+      "paragraphs": [
+        "Die Forderung geht über die staatlichen Institutionen hinaus. Der Politiker betont, dass „hybride Verteidigung am Küchentisch beginnt“. Das bedeutet, dass jeder private Haushalt einen Plan für den Ernstfall haben sollte. Dieser Plan muss konkrete Dinge beinhalten.",
+        "Du solltest also überlegen, eine gut ausgestattete Hausapotheke zu führen. Ebenso wichtig ist ein ausreichender Vorrat an regelmäßig benötigten Medikamenten – auch wenn diese verschreibungspflichtig sind. Außerdem solltest du wichtige Telefonnummern von Angehörigen oder Pflegediensten griffbereit haben."
+      ]
+    },
+    {
+      "heading": "Was müssen Kliniken und Apotheken planen?",
+      "paragraphs": [
+        "Auch medizinische Einrichtungen selbst müssen sich auf längere Ausfälle einstellen. Viele Kliniken haben bereits Notfallpläne für einen kompletten Stromausfall. Allerdings muss die Vorbereitung noch weiter gehen.",
+        "Arztpraxen, Apotheken und Pflegedienste sollen durchspielen, wie sie mindestens sieben Tage ohne Strom, Gas oder Internet auskommen könnten. Ein konkretes Beispiel: Ein Pflegedienst muss wissen, was zu tun ist, wenn die Sauerstofflieferung ausfällt. Das Ziel dieser Maßnahmen ist laut den Forderungen nicht, Angst zu verbreiten, sondern sicherzustellen, dass Menschen und ihre Liebsten gut versorgt sind."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es dir zeigt, wie anfällig unsere modernen Systeme sind. Wenn Strom oder Internet ausfallen, kann das deinen Alltag und deine Gesundheit direkt beeinflussen. Wissen, wie man vorbereitet ist, gibt dir Sicherheit.",
+  "glossary": [
+    {
+      "term": "Hybride Angriffe",
+      "definition": "Eine Bedrohung, die verschiedene Angriffsformen (z. B. Cyberangriffe und Versorgungsausfälle) kombiniert, um kritische Systeme zu stören."
+    },
+    {
+      "term": "Kritische Infrastruktur",
+      "definition": "Systeme und Einrichtungen, deren Ausfall große Auswirkungen auf die Gesellschaft hat, wie z. B. Krankenhäuser, Stromnetze oder Wasserversorgung."
+    },
+    {
+      "term": "Notfallplan",
+      "definition": "Ein vordefinierter Plan, der festlegt, welche Schritte unternommen werden müssen, wenn eine Krise eintritt."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Dauer soll laut den Forderungen medizinische Einrichtungen ohne Strom, Gas oder Internet durchspielen können?",
+    "options": [
+      "drei Tage",
+      "zwanzig Tage",
+      "sieben Tage"
+    ],
+    "answerIndex": 2,
+    "explanation": "Der Politiker empfahl, dass Praxen und Apotheken durchspielen, wie sie mindestens sieben Tage ohne Strom, Gas oder Internet zurechtkommen könnten."
+  },
+  "discussion": [
+    "Welche persönlichen Vorbereitungen (außerhalb von Medikamenten) hältst du für am wichtigsten, wenn du denkst, dass die Infrastruktur lange ausfallen könnte?",
+    "Wie kann die Gesellschaft besser auf Krisen vorbereitet sein, wenn die Verantwortung zwischen staatlichen Stellen und einzelnen Bürgern liegt?"
+  ],
+  "publishedAt": "2026-12-25T09:09:43.598Z",
+  "sources": [
+    {
+      "title": "Streeck: Gesundheitssystem besser auf hybride Angriffe vorbereiten",
+      "url": "https://www.aerzteblatt.de/news/streeck-gesundheitssystem-besser-auf-hybride-angriffe-vorbereiten-d5323886-0c59-4ce5-a63a-4770f998e728",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

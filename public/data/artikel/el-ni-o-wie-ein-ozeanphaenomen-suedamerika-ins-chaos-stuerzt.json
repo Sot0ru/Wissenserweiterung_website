@@ -1,0 +1,94 @@
+{
+  "id": "el-ni-o-wie-ein-ozeanphaenomen-suedamerika-ins-chaos-stuerzt",
+  "category": "wissenschaft",
+  "title": "El Niño: Wie ein Ozeanphänomen Südamerika ins Chaos stürzt",
+  "teaser": "Massive Regenfälle und Überschwemmungen in Südamerika werden durch ein globales Klimaphänomen verstärkt. Erfahre, was El Niño ist und warum es so große Auswirkungen hat.",
+  "tags": [
+    "Klima",
+    "Wetter",
+    "Ozean",
+    "Extreme Ereignisse"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "El Niño ist ein natürliches Phänomen, bei dem sich das Oberflächenwasser im zentralen und östlichen tropischen Pazifik erwärmt.",
+    "Diese Erwärmung führt weltweit zu Wetterveränderungen, darunter heftige Regenfälle und Überschwemmungen in Südamerika.",
+    "Das Phänomen kann die Auswirkungen des menschengemachten Klimawandels zusätzlich verstärken."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist El Niño überhaupt?",
+      "paragraphs": [
+        "Stell dir vor, das Meer im tropischen Pazifik erwärmt sich ungewöhnlich stark. Das ist im Grunde die Definition von El Niño. Es ist ein natürliches Wetterphänomen, das alle zwei bis sieben Jahre auftritt.",
+        "Wenn das Oberflächenwasser im zentralen und östlichen tropischen Pazifik wärmer wird, verändert sich das globale Wettersystem. Diese Veränderung kann weltweit zu extremen Wetterereignissen führen – mal zu heftigen Regenfällen, mal zu Dürren."
+      ]
+    },
+    {
+      "heading": "Die Folgen in Südamerika",
+      "paragraphs": [
+        "Die Auswirkungen von El Niño sind oft dramatisch. In Südamerika erleben wir gerade die Folgen von massivem Starkregen und Überschwemmungen. In Paraguay beispielsweise wurden Notstände ausgerufen, weil die Pegelstände großer Flüsse stark anstiegen.",
+        "Die Wetterlage ist nicht nur dort kritisch. Auch in Nordargentinien mussten Tausende ihre Häuser verlassen, und in Ecuador gab es Berichte über zerstörte Wohnhäuser und Brücken durch Unwetter.",
+        "Diese extremen Niederschläge führen nicht nur zu Überschwemmungen, sondern auch zu Erdrutschen, wie sie in Bolivien und Peru beobachtet wurden. Die Behörden führen diese heftigen Regenfälle auf El Niño zurück."
+      ]
+    },
+    {
+      "heading": "Klimawandel und Wetterextreme",
+      "paragraphs": [
+        "El Niño ist ein natürlicher Vorgang, aber die Wissenschaft sieht einen Zusammenhang: Dieses Phänomen kann die Auswirkungen des menschengemachten Klimawandels verstärken. Das bedeutet, dass die Wetterextreme, die durch El Niño ausgelöst werden, durch den Klimawandel noch intensiver werden könnten.",
+        "Die Weltwetterorganisation (WMO) berichtet, dass El Niño dieses Mal Rekorde bricht. Das zeigt, wie stark diese natürlichen Zyklen sein können und wie wichtig es ist, die Entwicklung genau zu beobachten."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Generation bist du von diesen Wetterereignissen direkt betroffen, egal wo du lebst. Das Verständnis für El Niño hilft dir, die Nachrichten besser einzuordnen und die langfristigen Auswirkungen des Klimawandels zu verstehen.",
+  "glossary": [
+    {
+      "term": "El Niño",
+      "definition": "Ein natürliches Klimaphänomen, bei dem sich das Oberflächenwasser im zentralen und östlichen tropischen Pazifik ungewöhnlich stark erwärmt."
+    },
+    {
+      "term": "Pegelstand",
+      "definition": "Die Höhe des Wassers in einem Fluss. Steigt der Pegelstand, kommt das Wasser näher an die Ufer."
+    },
+    {
+      "term": "Klimaphänomen",
+      "definition": "Ein großräumiger, oft langfristiger Vorgang in der Atmosphäre oder im Ozean, der das Klima beeinflusst."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Phänomen führt laut Quelle zu der Erwärmung des Oberflächenwassers im tropischen Pazifik?",
+    "options": [
+      "Die Regenzeit",
+      "Der globale Klimawandel",
+      "El Niño"
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut Quelle ist El Niño das natürliche Phänomen, bei dem sich das Oberflächenwasser im zentralen und östlichen tropischen Pazifik erwärmt."
+  },
+  "discussion": [
+    "Wie kann die Vorhersage von Wetterextremen wie El Niño helfen, Katastrophen besser zu verhindern oder Schäden zu minimieren?",
+    "Welche Rolle spielt die Anpassung an solche natürlichen Klimaschwankungen im Vergleich zur Bekämpfung des menschengemachten Klimawandels?"
+  ],
+  "publishedAt": "2026-12-25T09:49:17.072Z",
+  "sources": [
+    {
+      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/el-ni-o-wie-ein-ozeanphaenomen-suedamerika-ins-chaos-stuerzt.jpg",
+    "width": 960,
+    "height": 480,
+    "alt": "Globus, die die Anomalien der Meeresoberflächentemperatur im tropischen Pazifik für El Niño vergleichen.",
+    "credit": {
+      "title": "El Niño 2026- Sea Surface Temperature Anomaly (2025 vs 2026) – Updated Daily (SVS5688).jpg",
+      "author": "NASA's Scientific Visualization Studio - Science and Technology Corporation/Kel Elkins",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Ni%C3%B1o_2026-_Sea_Surface_Temperature_Anomaly_(2025_vs_2026)_%E2%80%93_Updated_Daily_(SVS5688).jpg"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "bilanz-2026-was-hat-die-schwarz-rote-koalition-erreicht",
+  "category": "politik",
+  "title": "Bilanz 2026: Was hat die schwarz-rote Koalition erreicht?",
+  "teaser": "Ein Blick auf die politischen Erfolge und Herausforderungen der Bundesregierung. Welche großen Reformen warten noch auf uns?",
+  "tags": [
+    "Bundespolitik",
+    "Gesetzgebung",
+    "Wirtschaft",
+    "Soziales",
+    "Reform"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die schwarz-rote Koalition verzeichnete im Jahr 2026 über 150 verabschiedete Gesetze, was Fraktionschefs als Zeichen hoher Handlungsfähigkeit sehen.",
+    "Wichtige Themen waren die Beschleunigung von Asylverfahren, der Schutz kritischer Infrastruktur und die Anpassung der Grundsicherung zum Bürgergeld.",
+    "Kritiker bemängeln jedoch, dass große Reformen wie die Rente oder die Steuergesetzgebung noch ausstehen."
+  ],
+  "sections": [
+    {
+      "heading": "Zwischen Kompromiss und Fortschritt",
+      "paragraphs": [
+        "Die politische Arbeit der schwarz-roten Koalition wird oft von langen Verhandlungen und mühsamen Kompromissen begleitet. Dennoch bilanzieren einige Politiker das Jahr 2026 als erfolgreich. Fraktionschefs betonen, dass die Regierung in diesem Jahr viele Dinge auf den Weg gebracht hat.",
+        "Matthias Miersch, Fraktionschef der SPD, hebt hervor, dass mehr als 150 Gesetze in den zurückliegenden zwölf Monaten verabschiedet wurden. Dies soll zeigen, dass die Koalition nicht nur handlungswillig, sondern auch handlungsfähig ist.",
+        "Zu den erreichten Zielen gehören unter anderem die Beschleunigung und Vereinfachung von Asylverfahren im Rahmen des Gemeinsamen Europäischen Asylsystems (GEAS). Zudem wurde das Kritis-Dachgesetz beschlossen, das die Widerstandsfähigkeit wichtiger Infrastrukturen stärkt."
+      ]
+    },
+    {
+      "heading": "Wesentliche Änderungen im Alltag und in der Wirtschaft",
+      "paragraphs": [
+        "Auch im sozialen und wirtschaftlichen Bereich gab es wichtige Anpassungen. Das Bürgergeld wurde neu als Grundsicherung definiert. Die private Altersvorsorge wurde durch die Reform des Altersvorsorgedepots angepasst. Zudem wurden neue Verpackungsregeln beschlossen.",
+        "Ein umstrittenes Sparprogramm für die gesetzliche Krankenversicherung wurde verabschiedet, um die Krankenhauslandschaft zu verändern. Parallel dazu endete das „Heizungsgesetz“ der früheren Regierung, was vorerst den Neueinbau von Öl- und Gasheizungen ermöglicht.",
+        "Weitere Maßnahmen umfassen die Modernisierung des Bundespolizeigesetzes von 1994 und die Einführung eines Spritpreisdeckels sowie eine Stromsteuersenkung – allerdings nur für ein Jahr.",
+        "Einige Punkte, die noch offen sind, betreffen große Reformen. Die Lösungen für eine Rentenreform und umfassende Änderungen im Arbeitsmarkt oder der Steuergesetzgebung warten laut einigen politischen Akteuren noch auf weitere Überlegungen."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Entscheidungen in diesen Bereichen betreffen deinen Alltag direkt – von den Kosten für Strom bis zur Höhe deiner zukünftigen Rente. Es ist wichtig zu wissen, welche Gesetze beschlossen werden und welche noch diskutiert werden.",
+  "glossary": [
+    {
+      "term": "Kritische Infrastruktur",
+      "definition": "Einrichtungen und Systeme, deren Ausfall schwerwiegende Folgen für die Gesellschaft hätte, wie z.B. Stromnetze oder Krankenhäuser."
+    },
+    {
+      "term": "Bürgergeld",
+      "definition": "Eine staatliche Grundsicherung, die Menschen in Not finanziell unterstützt."
+    },
+    {
+      "term": "GEAS",
+      "definition": "Das Gemeinsame Europäische Asylsystem, das Regeln für Asylverfahren in der EU festlegt."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist laut der Quelle ein Ergebnis der Reform der privaten Altersvorsorge?",
+    "options": [
+      "Die Reform des Altersvorsorgedepots.",
+      "Die Einführung eines neuen Rentensystems für alle Bürger.",
+      "Die Abschaffung des Bürgergeldes."
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Text erwähnt, dass die private Altersvorsorge mit der Reform des Altersvorsorgedepots angepasst wurde."
+  },
+  "discussion": [
+    "Wie balancierst du als Bürger die Notwendigkeit schneller politischer Entscheidungen mit dem Anspruch auf gründliche und umfassende Planung?",
+    "Welche Themen – Gesundheit, Klima oder Wirtschaft – sollte die Politik in den nächsten Jahren mit der größten Dringlichkeit angehen?"
+  ],
+  "publishedAt": "2026-12-25T09:55:58.721Z",
+  "sources": [
+    {
+      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
