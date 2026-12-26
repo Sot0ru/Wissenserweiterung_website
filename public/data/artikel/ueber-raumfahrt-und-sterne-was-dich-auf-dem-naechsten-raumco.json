@@ -1,0 +1,87 @@
+{
+  "id": "ueber-raumfahrt-und-sterne-was-dich-auf-dem-naechsten-raumco",
+  "category": "astronomie",
+  "title": "Über Raumfahrt und Sterne: Was dich auf dem nächsten Raumcon erwartet",
+  "teaser": "Ein großes Treffen für alle, die sich für das Universum und die Technik dahinter begeistern. Wir erklären, was solche Veranstaltungen ausmacht.",
+  "tags": [
+    "Weltall",
+    "Technik",
+    "Universum",
+    "Wissenschaft",
+    "Raumfahrt"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Das Raumcon-Treffen ist eine Veranstaltung für alle, die sich für Raumfahrt und Astronomie interessieren, und findet in Potsdam statt.",
+    "Dort treffen sich Enthusiasten, Vereinsmitglieder und Experten, um Vorträge zu hören und sich auszutauschen.",
+    "Die Treffen bieten Einblicke in Institutionen, Firmen und Highlights der Astronomie."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist das Raumcon-Treffen?",
+      "paragraphs": [
+        "Stell dir vor, du triffst Gleichgesinnte, die genauso fasziniert sind von Sternen, Planeten und der Technik, die uns in den Weltraum bringt. Genau das ist das Raumcon-Treffen. Es ist eine Veranstaltung, die schon seit vielen Jahren stattfindet und alle begeistert, die sich für Astronomie und Raumfahrt interessieren.",
+        "Dort kommen Enthusiasten, Vereinsmitglieder und auch Experten zusammen. Die Treffen sind nicht nur zum gemütlichen Beisammensein da, sondern bieten auch viel Inhalt. Man besucht Institutionen, Firmen und Highlights aus dem Bereich der Raumfahrt und Astronomie."
+      ]
+    },
+    {
+      "heading": "Mehr als nur ein Treffen: Was dich erwartet",
+      "paragraphs": [
+        "Das Programm ist vielfältig. Neben Diskussionen und Filmen im Konferenzraum gibt es auch Vorträge zu aktuellen Themen. Die Organisatoren planen, den Großraum Berlin bei den Exkursionen einzubeziehen. Das bedeutet, du kannst nicht nur Theorie lernen, sondern auch Orte besuchen, die für die Raumfahrt wichtig sind.",
+        "Solche Treffen sind wichtig, weil sie eine Gemeinschaft schaffen. Sie bieten eine Plattform, auf der Leute mit ähnlichen Interessen zusammenkommen können. Du kannst eigene Vorträge einbringen oder einfach nur die Erfahrungen anderer mitnehmen. Das fördert den Austausch zwischen Laien und Profis."
+      ]
+    }
+  ],
+  "whyItMatters": "Wenn du dich für das Universum interessierst, ist es wichtig zu wissen, wer die Forschung vorantreibt. Solche Treffen zeigen dir, wie Wissenschaftler und Ingenieure zusammenarbeiten, um neue Dinge zu entdecken. Es hilft dir, ein besseres Verständnis für die große Forschung weltweit zu bekommen.",
+  "glossary": [
+    {
+      "term": "Astronomie",
+      "definition": "Die Wissenschaft, die sich mit Himmelskörpern wie Sternen, Planeten und Galaxien beschäftigt."
+    },
+    {
+      "term": "Raumfahrt",
+      "definition": "Die Technik und Wissenschaft, die sich mit dem Reisen und Arbeiten im Weltraum beschäftigt."
+    },
+    {
+      "term": "Exkursion",
+      "definition": "Ein Ausflug oder eine Besichtigung zu einem bestimmten Ort, oft im Rahmen einer Veranstaltung."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Veranstaltung ist das Raumcon-Treffen hauptsächlich?",
+    "options": [
+      "Ein Treffen für Raumfahrt- und Astronomiebegeisterte",
+      "Ein politisches Gipfeltreffen",
+      "Ein Sportwettbewerb"
+    ],
+    "answerIndex": 0,
+    "explanation": "Das Raumcon-Treffen ist ein Treffen für alle, die sich für Raumfahrt und Astronomie interessieren."
+  },
+  "discussion": [
+    "Welche aktuellen wissenschaftlichen Entdeckungen im Bereich der Astronomie findest du am spannendsten und warum?",
+    "Wie wichtig ist es, dass Laien und Experten durch Veranstaltungen wie Raumcon zusammenkommen, um Wissen auszutauschen?"
+  ],
+  "publishedAt": "2026-12-26T08:50:53.650Z",
+  "sources": [
+    {
+      "title": "Raumcon-Treffen 2027 in Berlin/Potsdam: Anmeldeseite geöffnet",
+      "url": "https://www.raumfahrer.net/raumcon-treffen-2027-in-berlin-potsdam-anmeldeseite-geoeffnet/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/ueber-raumfahrt-und-sterne-was-dich-auf-dem-naechsten-raumco.jpg",
+    "width": 960,
+    "height": 641,
+    "alt": "Teilnehmer diskutieren auf einer Ausstellung während der IAU General Assembly in Busan.",
+    "credit": {
+      "title": "Exploring astronomy (IMG5197).jpg",
+      "author": "IAU/GA2022 NOC",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exploring_astronomy_(IMG5197).jpg"
+    }
+  }
+}

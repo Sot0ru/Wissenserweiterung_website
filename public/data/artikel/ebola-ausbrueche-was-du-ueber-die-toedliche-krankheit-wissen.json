@@ -1,0 +1,81 @@
+{
+  "id": "ebola-ausbrueche-was-du-ueber-die-toedliche-krankheit-wissen",
+  "category": "medizin",
+  "title": "Ebola-Ausbrüche: Was du über die tödliche Krankheit wissen musst",
+  "teaser": "Ebola ist eine gefährliche Viruserkrankung. Wir erklären dir, wie sie übertragen wird und welche Symptome sie verursacht.",
+  "tags": [
+    "Virus",
+    "Infektionskrankheit",
+    "Epidemie",
+    "Gesundheit"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Ebola ist eine schwere Viruserkrankung, die durch direkten Kontakt mit den Körperflüssigkeiten infizierter Personen übertragen wird.",
+    "Die Krankheit kann Symptome wie hohes Fieber, starke Muskelschmerzen und Durchfall verursachen, bis hin zu schweren Blutungen.",
+    "Regionale Ausbrüche, wie in Kenia oder der Demokratischen Republik Kongo, zeigen, wie sich solche Epidemien entwickeln und kontrollieren lassen."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist Ebola und wie verbreitet es sich?",
+      "paragraphs": [
+        "Ebola ist eine schwere Viruserkrankung. Sie wird durch das Ebola-Virus ausgelöst. Das Virus überträgt sich hauptsächlich durch direkten Kontakt mit den Körperflüssigkeiten von infizierten Personen.",
+        "Wenn eine Person mit Ebola infiziert ist, kann die Krankheit sehr schwer verlaufen. Die Symptome beginnen oft mit Fieber und starken Muskelschmerzen. Dazu kommen häufig Durchfall und andere Beschwerden. In schweren Fällen kann Ebola zu inneren Blutungen und letztendlich zum Organversagen führen."
+      ]
+    },
+    {
+      "heading": "Epidemien: Wie breiten sich solche Krankheiten aus?",
+      "paragraphs": [
+        "Wenn sich eine Krankheit wie Ebola ausbreitet, spricht man von einer Epidemie. Die Situation in West- und Zentralafrika zeigt, wie komplex solche Ausbrüche sind. Beispielsweise gab es einen großen Ausbruch in der Demokratischen Republik Kongo, der Mitte Mai offiziell festgestellt wurde.",
+        "Diese Ausbrüche sind oft nicht plötzlich. Fachleute vermuten, dass sich das Virus schon monatelang unbemerkt ausgebreitet haben kann, bevor es offiziell erkannt wird. Die Verbreitung kann sich dann auf Nachbarländer ausbreiten, wie etwa Uganda, Nigeria oder Kenia."
+      ]
+    },
+    {
+      "heading": "Kontrolle und Genesung: Der Weg zur Ebola-Freiheit",
+      "paragraphs": [
+        "Die Bekämpfung einer Epidemie erfordert intensive Maßnahmen. Ein Land wird als Ebola-frei erklärt, wenn über einen bestimmten Zeitraum hinweg keine neuen Fälle mehr gemeldet werden. In Kenia wurde beispielsweise nach der ersten Meldung am 6. Oktober eine Phase erreicht, in der seit 42 Tagen kein neuer Fall mehr auftrat, woraufhin das Gesundheitsministerium das Land offiziell als frei erklärte.",
+        "Diese Meldungen zeigen, dass durch strenge Überwachung und medizinische Maßnahmen die Ausbreitung eingedämmt werden kann. Die Erfahrung aus solchen Ausbrüchen hilft dabei, die epidemiologische Lage besser einzuschätzen."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Menschen sind ihr Gesundheitsbewusstsein wichtig. Das Wissen über Infektionskrankheiten wie Ebola hilft dir, Risiken im Alltag besser einzuschätzen und zu verstehen, wie globale Gesundheitskrisen entstehen und bekämpft werden.",
+  "glossary": [
+    {
+      "term": "Epidemie",
+      "definition": "Ein plötzlicher und starker Anstieg einer Krankheit in einer bestimmten Bevölkerung oder Region."
+    },
+    {
+      "term": "Virus",
+      "definition": "Ein winziges Krankheitserreger, der Zellen infizieren und Krankheiten auslösen kann."
+    },
+    {
+      "term": "Infektionsepidemiologie",
+      "definition": "Die Lehre von der Verbreitung von Infektionskrankheiten in Bevölkerungsgruppen."
+    }
+  ],
+  "quiz": {
+    "question": "Wie wird Ebola hauptsächlich übertragen?",
+    "options": [
+      "Durch das Atmen von Aerosolen in geschlossenen Räumen",
+      "Durch direkten Kontakt mit Körperflüssigkeiten infizierter Personen",
+      "Durch das Trinken kontaminierten Wassers"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut der Quelle wird Ebola durch direkten Kontakt mit Körperflüssigkeiten infizierter Personen übertragen."
+  },
+  "discussion": [
+    "Welche Rolle spielen internationale Gesundheitsorganisationen bei der Eindämmung grenzüberschreitender Virusepidemien?",
+    "Wie kann die öffentliche Aufklärung dazu beitragen, die Angst vor Infektionskrankheiten zu reduzieren und gleichzeitig die notwendige Vorsicht zu erhöhen?"
+  ],
+  "publishedAt": "2026-12-26T08:42:19.069Z",
+  "sources": [
+    {
+      "title": "Gesundheitsministerium: Kenia offiziell Ebola-frei",
+      "url": "https://www.aerzteblatt.de/news/gesundheitsministerium-kenia-offiziell-ebola-frei-9641fff8-7dfd-4c58-87d1-a97364cb01c6",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

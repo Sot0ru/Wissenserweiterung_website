@@ -1,0 +1,76 @@
+{
+  "id": "bewegung-hilft-wie-sport-herzrhythmusstoerungen-reduzieren-k",
+  "category": "medizin",
+  "title": "Bewegung hilft: Wie Sport Herzrhythmusstörungen reduzieren kann",
+  "teaser": "Atriale Fibrillation ist eine häufige Herzstörung. Eine neue Studie zeigt, dass strukturiertes Training dabei helfen kann, die Häufigkeit dieser unregelmäßigen Herzschläge zu senken.",
+  "tags": [
+    "Herzgesundheit",
+    "Kardio",
+    "Bewegung",
+    "Rhythmusstörung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Eine einjährige norwegische Studie mit 295 Patienten zeigte, dass ein strukturiertes Trainingsprogramm die Zeit, in der Patienten an Atrialer Fibrillation (AF) litten, um 45 % reduzierte.",
+    "Die Teilnehmer der Trainingsgruppe zeigten zudem eine verbesserte kardiorespiratorische Fitness und benötigten weniger Krankenhausaufenthalte im Vergleich zur Standardbehandlung.",
+    "Obwohl die Trainingsgruppe besser fitter wurde, gab es keinen statistisch signifikanten Unterschied in der durch die AF empfundenen Lebensqualität."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist Atriale Fibrillation (AF)?",
+      "paragraphs": [
+        "Atriale Fibrillation (AF) ist eine häufige Herzrhythmusstörung. Dabei schlägt das Herz unregelmäßig und oft zu schnell. Wenn das Herz nicht richtig pumpt, kann das zu ernsthaften Problemen führen. Ohne Behandlung besteht das Risiko für Blutgerinnsel, einen Schlaganfall oder Herzinsuffizienz.",
+        "AF ist nicht nur eine zufällige Erscheinung. Risikofaktoren dafür sind unter anderem Bluthochdruck, Übergewicht, Diabetes und mangelnde körperliche Aktivität. Die Zahl der Menschen, die von dieser Erkrankung betroffen sind, wird voraussichtlich in den nächsten Jahrzehnten stark zunehmen."
+      ]
+    },
+    {
+      "heading": "Die Kraft des Trainings: Was die Studie ergab",
+      "paragraphs": [
+        "Forscher untersuchten, ob gezieltes Training die Belastung durch AF senken kann. Sie rekrutierten 295 Patienten mit nicht-permanenter AF (durchschnittlich 64 Jahre alt). Diese Patienten hatten in den drei Monaten vor der Studie nicht die empfohlenen Aktivitätsziele erreicht.",
+        "Die Teilnehmer wurden zufällig aufgeteilt: Eine Gruppe erhielt zusätzlich zur Standardmedizin ein 12-monatiges Trainingsprogramm (mit überwachten Sitzungen und E-Health-Training). Die andere Gruppe erhielt nur die übliche medizinische Versorgung.",
+        "Über den Beobachtungszeitraum dokumentierten die Forscher 45.759 AF-Episoden. Bei den Patienten, die das Training absolvierten, betrug die Gesamtzeit in AF 3,9 %. Im Vergleich dazu lag dieser Wert bei den Patienten der Standardbehandlung bei 7,1 %. Das entspricht einer relativen Reduktion der AF-Zeit um 45 %.",
+        "Darüber hinaus zeigten die Teilnehmer der Trainingsgruppe nach einem Jahr eine höhere kardiorespiratorische Fitness und mussten seltener wegen AF ins Krankenhaus. Die Studie zeigte jedoch, dass es keinen signifikanten Unterschied gab, was die Lebensqualität im Zusammenhang mit AF betrifft."
+      ]
+    }
+  ],
+  "whyItMatters": "Da die Zahl der Herzrhythmusstörungen steigt, ist es wichtig zu wissen, welche präventiven Maßnahmen helfen können. Sport ist eine einfache, aber mächtige Säule in der Gesundheitsvorsorge. Dieses Wissen kann dir helfen, deine eigenen Gesundheitsentscheidungen besser zu treffen.",
+  "glossary": [
+    {
+      "term": "Atriale Fibrillation (AF)",
+      "definition": "Eine Herzrhythmusstörung, bei der die Vorhöfe des Herzens unregelmäßig und oft zu schnell schlagen."
+    },
+    {
+      "term": "Kardiorespiratorische Fitness",
+      "definition": "Die Fähigkeit des Körpers, Sauerstoff effizient zu nutzen, was die Ausdauer und die Funktion von Herz und Lunge beschreibt."
+    },
+    {
+      "term": "Relative Reduktion",
+      "definition": "Ein Prozentsatz, der angibt, wie viel kleiner ein Wert im Verhältnis zu einem Ausgangswert ist (hier: 45 % weniger AF-Zeit im Vergleich zur Kontrollgruppe)."
+    }
+  ],
+  "quiz": {
+    "question": "Wie hoch war die relative Reduktion der Zeit in Atrialer Fibrillation bei den Patienten, die das Trainingsprogramm absolvierten?",
+    "options": [
+      "3,9 %",
+      "45 %",
+      "7,1 %"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Studie dokumentierte eine relative Reduktion der AF-Zeit um 45 % im Vergleich zur Standardbehandlung."
+  },
+  "discussion": [
+    "Wie lässt sich strukturiertes Training in den Alltag vieler Menschen integrieren, die bereits chronische Erkrankungen haben?",
+    "Welche Rolle spielen neben körperlicher Aktivität auch Ernährung und Stressmanagement bei der Prävention von Herzrhythmusstörungen?"
+  ],
+  "publishedAt": "2026-12-26T08:40:02.141Z",
+  "sources": [
+    {
+      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

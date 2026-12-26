@@ -1,0 +1,93 @@
+{
+  "id": "spacex-landet-raketenstufen-wieder-ein-schritt-zur-guenstige",
+  "category": "wissenschaft",
+  "title": "SpaceX landet Raketenstufen wieder: Ein Schritt zur günstigeren Raumfahrt",
+  "teaser": "Die riesige Starship-Rakete von SpaceX hat einen großen Erfolg gefeiert. Es gelang, beide Teile nach dem Flug wieder auf der Erde einzufangen.",
+  "tags": [
+    "Raumfahrt",
+    "Technik",
+    "Weltraum",
+    "Innovation"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "SpaceX konnte bei einem Testflug der Starship-Rakete erstmals beide Stufen wieder auf der Erde einfangen.",
+    "Dieses Wiederauffangen ist entscheidend, um Raketen mehrfach nutzen und so die Kosten der Raumfahrt senken zu können.",
+    "Mit dieser Entwicklung verfolgt SpaceX das Ziel, eines Tages den Mars zu erreichen."
+  ],
+  "sections": [
+    {
+      "heading": "Warum Wiederverwendbarkeit so wichtig ist",
+      "paragraphs": [
+        "Stell dir vor, du müsstest für jeden Flug ein komplettes Flugzeug neu bauen. Das wäre extrem teuer. Genau das ist bei Raketen der Fall. Traditionelle Raketen sind meist Einwegsysteme. Um in den Weltraum zu gelangen, braucht man riesige, teure Maschinen.",
+        "Das Ziel von SpaceX ist es, die Starship-Rakete so zu entwickeln, dass sie wiederverwendbar ist. Das bedeutet, nach dem Flug soll sie – oder zumindest ihre Teile – wieder landen und für den nächsten Einsatz vorbereitet werden. Das ist ein riesiger technischer Sprung."
+      ]
+    },
+    {
+      "heading": "Der Durchbruch: Beide Stufen landen",
+      "paragraphs": [
+        "Bei einem jüngsten Testflug gelang SpaceX ein bedeutender Erfolg. Es konnte erstmals gezeigt werden, dass beide Raketenstufen der Starship wieder sicher zur Erde zurückfliegen und eingefangen werden. Die Rakete, die größer ist als die Freiheitsstatue, wurde in Texas getestet.",
+        "Der Vorgang lief so ab: Zuerst trennte sich die untere Stufe, der sogenannte Booster namens Super Heavy, von der oberen Raketenstufe. Der Booster wurde mithilfe von Greifarmen am Startturm wieder aufgefangen. Die obere Stufe flog weiter ins All, umrundete die Erde etwa 24 Stunden lang und konnte anschließend ebenfalls von Greifarmen am Startturm in Texas wieder eingefangen werden."
+      ]
+    },
+    {
+      "heading": "Was bedeutet das für die Zukunft?",
+      "paragraphs": [
+        "Dieser Erfolg ist ein wichtiger Meilenstein für die gesamte Raumfahrtindustrie. Wenn Raketen wiederverwendbar werden, sinken die Kosten für den Transport ins All drastisch. Elon Musk betonte, dass diese Wiederverwendbarkeit der „grundlegende Durchbruch“ sei, der notwendig sei, um das Leben auf mehreren Planeten möglich zu machen.",
+        "Obwohl die Starship-Tests noch nicht perfekt verlaufen sind – bei einem früheren Test explodierte das System nach wenigen Minuten –, zeigt dieser Erfolg, dass die Technologie funktioniert. Die NASA plant, Starship eventuell für Missionen zum Mond zu nutzen, während SpaceX selbst das ultimative Ziel des Marsbesuchs verfolgt."
+      ]
+    }
+  ],
+  "whyItMatters": "Die Entwicklung von wiederverwendbaren Raketen verändert, wie wir Zugang zum Weltall erhalten. Für junge Menschen bedeutet das, dass zukünftig mehr wissenschaftliche Forschung, mehr Satelliten und vielleicht sogar Reisen zu anderen Planeten zugänglich werden könnten.",
+  "glossary": [
+    {
+      "term": "Raketenstufen",
+      "definition": "Die verschiedenen Teile einer Rakete, die nacheinander abgetrennt werden, da sie für unterschiedliche Aufgaben im Flug zuständig sind."
+    },
+    {
+      "term": "Wiederverwendbarkeit",
+      "definition": "Die Fähigkeit eines Objekts, nach einer Nutzung wieder in einen Betriebszustand gebracht und erneut verwendet zu werden."
+    },
+    {
+      "term": "Booster",
+      "definition": "Die untere, leistungsstärkste Stufe einer Rakete, die den Großteil des Starttriebwerks liefert."
+    }
+  ],
+  "quiz": {
+    "question": "Was war das Hauptziel des jüngsten Testflugs der Starship-Rakete?",
+    "options": [
+      "Die Rakete komplett zerstören, um neue Daten zu sammeln.",
+      "Erstmals beide Raketenstufen wieder zur Erde zurückfliegen und einfangen zu lassen.",
+      "Die Rakete direkt zum Mars fliegen zu lassen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Der Erfolg bestand darin, dass sowohl die untere Stufe (Super Heavy) als auch die obere Stufe nach dem Flug wieder eingefangen wurden."
+  },
+  "discussion": [
+    "Welche Auswirkungen könnte eine drastische Senkung der Kosten für den Zugang zum Weltall auf die wissenschaftliche Forschung haben?",
+    "Welche ethischen oder technischen Herausforderungen ergeben sich, wenn wir versuchen, riesige Maschinen wie Raketen wiederholt zu nutzen?"
+  ],
+  "publishedAt": "2026-12-26T08:48:27.873Z",
+  "sources": [
+    {
+      "title": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/spacex-landet-raketenstufen-wieder-ein-schritt-zur-guenstige.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "SpaceX Super Heavy Booster wird am Kennedy Space Center entladen und transportiert.",
+    "credit": {
+      "title": "SpaceX Super Heavy Booster KSC Arrival (KSC-20261212-PH-KLS01 0133).jpg",
+      "author": "NASA Kennedy Space Center / NASA/Kim Shiflett",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SpaceX_Super_Heavy_Booster_KSC_Arrival_(KSC-20261212-PH-KLS01_0133).jpg"
+    }
+  }
+}
