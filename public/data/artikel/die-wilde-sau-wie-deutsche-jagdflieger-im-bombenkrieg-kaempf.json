@@ -1,0 +1,74 @@
+{
+  "id": "die-wilde-sau-wie-deutsche-jagdflieger-im-bombenkrieg-kaempf",
+  "category": "geschichte",
+  "title": "Die „Wilde Sau“: Wie deutsche Jagdflieger im Bombenkrieg kämpften",
+  "teaser": "Als die Radar-Nachtjagd zusammenbrach, kam eine neue Taktik ins Spiel. Er erfährst, wie die „Wilde Sau“ die Bomber über den Städten bekämpfte.",
+  "tags": [
+    "Zweiter Weltkrieg",
+    "Luftkrieg",
+    "Militärgeschichte"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Mitte 1943 brach die deutsche Radar-Nachtjagd zusammen, was zur Entstehung des Jagdgeschwaders 300 „Wilde Sau“ führte.",
+    "Diese Einheiten nutzten Tagjäger, um britische Bomber über brennenden Städten anzugreifen, indem sie Funkfeuer und Flak-Scheinwerfer als Orientierungspunkte nutzten.",
+    "Die Kämpfe waren extrem gefährlich; Piloten wie Oberleutnant Kurt Gabler erlitten hohe Verluste, obwohl sie große Erfolge feierten."
+  ],
+  "sections": [
+    {
+      "heading": "Als die Radar-Nachtjagd versagte",
+      "paragraphs": [
+        "Mitte 1943 geriet die deutsche Luftwaffe in eine schwierige Lage. Die frühere, radargestützte Nachtjagd gegen die britischen Bomber funktionierte nicht mehr zuverlässig. Die Bomber der Royal Air Force (RAF) wurden immer stärker und flogen in größeren Schwärmen.",
+        "Als Reaktion darauf entstand das Jagdgeschwader 300, bekannt als die „Wilde Sau“. Anstatt sich auf Radar verlassen zu müssen, setzten diese Einheiten eine neue, riskante Taktik ein. Sie nutzten normale Tagjäger – also Flugzeuge, die tagsüber kämpften – um die Bomber in der Nacht anzugreifen."
+      ]
+    },
+    {
+      "heading": "Der Kampf im Schein der Stadtbrände",
+      "paragraphs": [
+        "Die Taktik der „Wilden Sau“ basierte auf der Umgebung. Anstatt auf Radar zu warten, nutzten die Piloten das Licht von Flak-Scheinwerfern und den riesigen Bränden in den Städten als Wegweiser. Die Jagdflugzeuge kurvten so zwischen den feindlichen Bomber herum, um Abschüsse zu erzielen.",
+        "Diese Art des Kampfes war brutal. Die Bomber waren gut bewaffnet, und die Jagdflieger mussten bei Nullsicht navigieren, wobei sie nur auf Zielflugempfänger und Funkmeldungen vertrauten. Die Landungen waren besonders gefährlich, da die Einmotoren keine Bordradar hatten.",
+        "Piloten wie Oberleutnant Kurt Gabler, der zu diesen Einheiten gehörte, erlebten den Krieg hautnah. Er berichtete von seinen Einsätzen, bei denen er Bomber mit seinen Bordkanonen traf. Trotz der großen Erfolge waren die Verluste enorm; Zehntausende junge Männer aus allen beteiligten Ländern zahlten mit ihrem Leben."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Kapitel der Geschichte zeigt, wie sich militärische Taktiken unter extremem Druck entwickeln müssen. Es illustriert, dass Innovation – auch wenn sie riskant ist – oft der Schlüssel zum Überleben ist.",
+  "glossary": [
+    {
+      "term": "Jagdgeschwader (JG)",
+      "definition": "Eine Einheit der Luftwaffe, die hauptsächlich für den Luftkampf (Jäger) zuständig war."
+    },
+    {
+      "term": "Flak-Scheinwerfer",
+      "definition": "Große, helle Scheinwerfer, die die Nacht in Städten beleuchteten und von den Piloten als Orientierungshilfe genutzt wurden."
+    },
+    {
+      "term": "Nullsicht",
+      "definition": "Bedingung, bei der keine Sicht vorhanden ist, wie in völliger Dunkelheit oder starkem Nebel."
+    }
+  ],
+  "quiz": {
+    "question": "Was war der Hauptgrund für den Zusammenbruch der ursprünglichen Radar-Nachtjagd der deutschen Luftwaffe?",
+    "options": [
+      "Die deutschen Radargeräte wurden durch Sabotage zerstört.",
+      "Die Piloten wurden zu viele, um sie alle zu koordinieren.",
+      "Die britischen Bomber flogen in größeren Schwärmen und waren nicht mehr verstreut."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Bomber der RAF flogen in größeren Schwärmen, was die bisherigen Radar-Verfahren überforderte."
+  },
+  "discussion": [
+    "Wie beeinflusst die Notwendigkeit, unter extremen Bedingungen (wie Nullsicht oder feindlicher Überlegenheit) neue, unkonventionelle Taktiken zu entwickeln, den Verlauf eines Konflikts?",
+    "Welche ethischen Fragen ergeben sich aus dem Einsatz von militärischer Technologie, die zwar erfolgreich ist, aber extrem hohe menschliche Kosten verursacht?"
+  ],
+  "publishedAt": "2026-12-27T09:42:06.299Z",
+  "sources": [
+    {
+      "title": "Wilde Sau: Wie deutsche Jagdflieger im Bombenkrieg kämpften",
+      "url": "https://www.mdr.de/geschichte/ns-zeit/zweiter-weltkrieg/verlauf/luftwaffe-jaeger-bomber-jg-300-goering-luftkrieg,jagdflieger-100.html",
+      "publisher": "MDR Geschichte"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

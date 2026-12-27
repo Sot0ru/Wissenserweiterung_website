@@ -1,0 +1,83 @@
+{
+  "id": "von-machiavelli-zu-popper-was-die-philosophie-ueber-macht-un",
+  "category": "politik",
+  "title": "Von Machiavelli zu Popper: Was die Philosophie über Macht und Wissen sagt",
+  "teaser": "Große Denker wie Machiavelli und Karl Popper haben unser Verständnis von Politik und Wahrheit geprägt. Wir erklären dir, wie ihre Ideen heute noch relevant sind.",
+  "tags": [
+    "Denken",
+    "Wissen",
+    "Gesellschaft",
+    "Geschichte"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Artikel beleuchtet wichtige Denker der politischen Philosophie, darunter Niccolò Machiavelli und Karl Popper.",
+    "Machiavelli analysierte Machtpolitik wertneutral, während Popper betonte, dass wissenschaftliche Theorien immer widerlegbar sein müssen.",
+    "Diese Theorien helfen uns zu verstehen, wie Gesellschaften funktionieren und wie wir Wissen erlangen."
+  ],
+  "sections": [
+    {
+      "heading": "Wer Macht analysiert: Machiavelli und die Politik",
+      "paragraphs": [
+        "Wenn es um Macht geht, ist Niccolò Machiavelli ein zentraler Name. Er verfasste Anfang des 16. Jahrhunderts sein Werk „Il principe“, das wir heute als „Der Fürst“ kennen. Dieses Buch gilt als eines der ersten Werke der modernen politischen Philosophie.",
+        "Machiavellis Ansatz ist bemerkenswert scharf: Er analysiert Machtpolitik wertneutral. Das heißt, er beschreibt, wie Macht funktioniert, ohne dabei moralische Urteile zu fällen. Seine Betrachtungen haben tiefen Einfluss auf das Verständnis von Staatsführung und Machtstrukturen.",
+        "Seine Ideen sind bis heute relevant. Vertreter der sogenannten realistischen Schule der internationalen Beziehungen stützen sich auf seine Ansätze. Auch moderne Theoretiker der Macht, wie Michel Foucault, haben sich von seinen Überlegungen beeinflussen lassen."
+      ]
+    },
+    {
+      "heading": "Karl Popper: Wie wir Wissen überprüfen müssen",
+      "paragraphs": [
+        "Karl Popper brachte einen anderen wichtigen Blickwinkel ins Spiel. In seinem Werk „Die offene Gesellschaft und ihre Feinde“ entwickelte er eine Theorie über Wissenschaft und Gesellschaft. Sein Kerngedanke lautet: Wissenschaftliche Theorien können nicht endgültig bewiesen werden.",
+        "Stattdessen müssen sie an der Erfahrung widerlegt werden. Die Qualität einer Theorie ist für Popper also daran zu messen, wie anspruchsvoll sie ist und wie viele überprüfbare Vorhersagen sie macht, ohne dass diese Vorhersagen widerlegt wurden. Man spricht hier von Falsifizierbarkeit.",
+        "Diese Idee überträgt Popper auch auf die Gesellschaft. Nach ihm kann es keine perfekte Gesellschaft geben, die man endgültig beweisen kann. Eine gute Gesellschaft muss offen sein und in der Lage sein, ihre eigenen Fehler und Unzulänglichkeiten zu diskutieren und zu korrigieren."
+      ]
+    },
+    {
+      "heading": "Philosophie im Wandel: Von alten Ideen zu neuen Fragen",
+      "paragraphs": [
+        "Neben diesen großen Namen gibt es auch andere Denker, die unser Verständnis von Gesellschaften prägen. Niklas Luhmann, ein bedeutender Soziologe, beschreibt Gesellschaften als ein Zusammenspiel von verschiedenen Systemen – wie Wirtschaft, Politik oder Wissenschaft. Diese Systeme kommunizieren zwar, aber sie tun dies auf eine komplexe, gekoppelte Weise.",
+        "Die Philosophie beschäftigt sich damit, wie wir überhaupt Wissen erlangen und welche Strukturen unsere Welt formen. Ob es um die Machtpolitik von Machiavelli geht oder um die Notwendigkeit der Selbstkritik nach Popper – diese klassischen Fragen sind immer noch aktuell und beeinflussen unsere Diskussion über Demokratie und Gesellschaft."
+      ]
+    }
+  ],
+  "whyItMatters": "Philosophie ist keine trockene akademische Sache. Ihre Ideen bestimmen, wie wir über Politik sprechen, wie wir Entscheidungen treffen und was wir unter „Wahrheit“ verstehen. Wenn du über Gesellschaft oder Demokratie diskutieren willst, helfen dir diese Denker, eine fundierte Argumentation zu führen.",
+  "glossary": [
+    {
+      "term": "Wertneutral",
+      "definition": "Wenn etwas wertneutral ist, bedeutet das, dass es Fakten beschreibt, ohne dabei moralisch zu urteilen oder zu bewerten."
+    },
+    {
+      "term": "Falsifizierbarkeit",
+      "definition": "Ein Kriterium der Wissenschaft nach Karl Popper: Eine Theorie ist nur wissenschaftlich, wenn es prinzipiell möglich ist, sie durch Beobachtungen oder Experimente zu widerlegen."
+    },
+    {
+      "term": "Realistische Schule",
+      "definition": "Ein Ansatz in den internationalen Beziehungen, der die Machtpolitik und das Streben nach nationalem Interesse in den Mittelpunkt stellt."
+    }
+  ],
+  "quiz": {
+    "question": "Nach Karl Popper kann eine wissenschaftliche Theorie nur dann als wissenschaftlich gelten, wenn...",
+    "options": [
+      "sie immer an der Erfahrung widerlegt werden kann (Falsifizierbarkeit).",
+      "sie moralisch einwandfrei sein muss.",
+      "sie von Experten endgültig bewiesen werden kann."
+    ],
+    "answerIndex": 0,
+    "explanation": "Poppers Kerngedanke ist, dass Theorien nicht bewiesen, sondern durch die Möglichkeit ihrer Widerlegung (Falsifizierbarkeit) qualifiziert werden."
+  },
+  "discussion": [
+    "Inwiefern ist die Trennung zwischen wertneutraler Beschreibung (wie bei Machiavelli) und moralischer Bewertung in der Politik heute noch möglich?",
+    "Wenn eine Gesellschaft nach Poppers Maßstäben immer selbstkritisch sein muss: Was passiert, wenn eine Gesellschaft ihre eigenen Fehler nicht mehr benennen kann?"
+  ],
+  "publishedAt": "2026-12-27T09:09:01.513Z",
+  "sources": [
+    {
+      "title": "Warkus’ Welt: 2027 – ein Jubeljahr der Philosophie",
+      "url": "https://www.spektrum.de/kolumne/philosophie-2027-ein-jahr-mit-vielen-grossen-jubilaeen/2359226",
+      "publisher": "Spektrum der Wissenschaft"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

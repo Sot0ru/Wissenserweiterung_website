@@ -1,0 +1,70 @@
+{
+  "id": "diskussion-um-social-media-verbot-fuer-junge-menschen-in-deu",
+  "category": "politik",
+  "title": "Diskussion um Social-Media-Verbot für junge Menschen in Deutschland",
+  "teaser": "Eine neue Umfrage zeigt, dass die Mehrheit der Deutschen ein strengeres Online-Verhalten für Kinder befürwortet. Was steckt hinter der Forderung nach einem Verbot?",
+  "tags": [
+    "Jugendschutz",
+    "Digitalisierung",
+    "Mediennutzung",
+    "Gesetzgebung"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "81 Prozent der Befragten in Deutschland unterstützen ein Social-Media-Verbot für Kinder unter 13 Jahren.",
+    "Auch ein Drittel befürwortet eine eingeschränkte, beaufsichtigte Nutzung für Jugendliche zwischen 13 und 17 Jahren.",
+    "Die Forderung kommt aus der Überforderung von Eltern und der wahrgenommenen Unzulänglichkeit der Plattform-Betreiber."
+  ],
+  "sections": [
+    {
+      "heading": "Die Mehrheit fordert strengere Regeln für Kinder",
+      "paragraphs": [
+        "Eine aktuelle Umfrage zeigt, dass in Deutschland eine deutliche Mehrheit ein strengeres Regelwerk für Kinder in sozialen Netzwerken wünscht. Laut der Erhebung, die im Auftrag des Instituts der deutschen Wirtschaft (IW) durchgeführt wurde, stimmen 81 Prozent der Befragten einem Verbot von Social Media für Kinder unter 13 Jahren voll und ganz oder eher zu.",
+        "Nicht nur das Verbot wird diskutiert. Ebenso befürwortet jeder dritte Befragte eine Regelung, die die Nutzung von Plattformen wie TikTok, Snapchat oder Instagram für Jugendliche zwischen 13 und 17 Jahren einschränkt und diese Nutzung unter Aufsicht erlaubt sieht."
+      ]
+    },
+    {
+      "heading": "Warum wird ein Verbot gefordert?",
+      "paragraphs": [
+        "Die Befürworter dieser strengeren Maßnahmen sehen zwei Hauptprobleme. Erstens fühlen sich viele Eltern überfordert, wenn es darum geht, die Mediennutzung ihrer Kinder adäquat zu kontrollieren. Zweitens wird kritisiert, dass die Betreiber der Social-Media-Plattformen nicht ausreichend handeln, um Kinder und Jugendliche vor Missbrauch und psychischen Beeinträchtigungen zu schützen.",
+        "Die Forderung geht daher an die Politik: Es soll ein Verbot beschlossen, die Regeln konsequent durchgesetzt und die Plattformen stärker in die Pflicht genommen werden. Diese Debatte ist international präsent. Länder wie Australien haben bereits Gesetze verabschiedet, um Heranwachsende unter 16 Jahren von bestimmten Online-Plattformen fernzuhalten. Auch in Europa gibt es Bestrebungen, den Zugang von Kindern und Jugendlichen zu Onlinediensten einzuschränken, und es wird ein EU-weites Gesetz geplant."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Diskussion zeigt, wie stark die Digitalisierung unser Alltagsleben verändert hat. Es geht darum, wie wir als Gesellschaft Regeln für eine Welt schaffen, die sich schneller entwickelt, als wir sie kontrollieren können.",
+  "glossary": [
+    {
+      "term": "Social Media",
+      "definition": "Online-Plattformen, die es Nutzern ermöglichen, Inhalte zu erstellen, zu teilen und mit anderen zu interagieren (z. B. Instagram, TikTok)."
+    },
+    {
+      "term": "IW",
+      "definition": "Das Institut der deutschen Wirtschaft, eine Organisation, die Umfragen und Analysen für politische und gesellschaftliche Fragen erstellt."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Prozentsatz der Befragten unterstützte laut der Umfrage ein Social-Media-Verbot für Kinder unter 13 Jahren?",
+    "options": [
+      "Ein Drittel",
+      "81 Prozent",
+      "Rund vier von fünf"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Umfrage ergab, dass 81 Prozent der Befragten dem Verbot voll und ganz oder eher zustimmten."
+  },
+  "discussion": [
+    "Welche Balance zwischen Freiheit der Kinder und dem Schutz vor potenziellen Risiken sollte in digitalen Räumen gefunden werden?",
+    "Wie kann die Verantwortung für die Sicherheit im Netz gerecht zwischen Eltern, Plattformbetreibern und Politik aufgeteilt werden?"
+  ],
+  "publishedAt": "2026-12-27T08:56:55.600Z",
+  "sources": [
+    {
+      "title": "Umfrage: 81 Prozent der Deutschen unterstützten Social-Media-Verbot für unter 13-Jährige",
+      "url": "https://www.aerzteblatt.de/news/umfrage-81-prozent-der-deutschen-unterstutzten-social-media-verbot-fur-unter-13-jahrige-88fa46b4-b296-4109-b5ff-ea4edb00c01f",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

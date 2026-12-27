@@ -1,0 +1,81 @@
+{
+  "id": "ki-liefert-beweis-fuer-wichtiges-mathe-raetsel-aber-kein-men",
+  "category": "wissenschaft",
+  "title": "KI liefert Beweis für wichtiges Mathe-Rätsel – aber kein Mensch versteht ihn",
+  "teaser": "Ein jahrhundertealtes mathematisches Problem könnte gelöst sein. Doch die Lösung ist so komplex, dass selbst Experten sie nicht vollständig nachvollziehen können.",
+  "tags": [
+    "Mathematik",
+    "Künstliche Intelligenz",
+    "Zahlentheorie",
+    "Wissenschaftsfortschritt"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Ein Mathematiker hat mithilfe von Künstlicher Intelligenz (KI) einen Beweis für die verallgemeinerte Riemannsche Vermutung vorgelegt.",
+    "Diese Vermutung ist ein zentrales, seit über 165 Jahren ungelöstes Problem der Zahlentheorie.",
+    "Obwohl Experten die Richtigkeit des Beweises für sehr wahrscheinlich halten, ist er extrem lang und wird derzeit nicht vollständig menschlich verstanden."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist die Riemannsche Vermutung überhaupt?",
+      "paragraphs": [
+        "Stell dir vor, es gibt ein tiefes Geheimnis über die Primzahlen – die Zahlen, die nur durch 1 und sich selbst teilbar sind (wie 2, 3, 5, 7). Dieses Geheimnis ist Gegenstand der Riemannschen Vermutung. Sie wurde 1859 vom deutschen Mathematiker Bernhard Riemann aufgestellt.",
+        "Die Vermutung bezieht sich auf eine mathematische Funktion, die als Riemannsche Zeta-Funktion bezeichnet wird. Diese Funktion ist wichtig, weil sie uns hilft, zu schätzen, wie viele Primzahlen kleiner als eine bestimmte Zahl sind. Im Kern besagt die Vermutung, dass alle wichtigen Lösungen dieser Funktion auf einer ganz bestimmten vertikalen Geraden liegen müssen."
+      ]
+    },
+    {
+      "heading": "Die Rolle der KI bei der Lösung",
+      "paragraphs": [
+        "Kürzlich hat der türkisch-amerikanische Mathematiker Levent Alpöge mithilfe eines KI-Modells einen angeblichen Beweis für die erweiterte Version dieser Vermutung vorgelegt. Die Lösung ist enorm: Sie wurde als über 17 Millionen Zeilen Code in einer speziellen mathematischen Formalisierungssoftware namens Lean veröffentlicht.",
+        "Lean erlaubt es, einen Beweis so zu schreiben, dass ein Computer jeden einzelnen Schritt überprüfen und bestätigen kann. Das ist ein großer Unterschied zu herkömmlichen, nur menschlich lesbaren Beweisen. Alpöge begründete die rein technische Veröffentlichung damit, dass ein menschlich lesbarer Versuch über 250.000 Seiten hätte werden können."
+      ]
+    },
+    {
+      "heading": "Der aktuelle Stand: Wahrscheinlich richtig, aber nicht verstanden",
+      "paragraphs": [
+        "Obwohl die Vermutung über ein halbes Jahrhundert lang von vielen Mathematikern versucht wurde, ist ein vollständiger Beweis bisher entwischt. Bisher wurden über 12 Billionen Lösungen der Funktion überprüft und lagen auf der kritischen Linie. Dennoch fehlte der allgemeingültige Beweis.",
+        "Experten sind sich einig, dass der Beweis von Alpöge sehr wahrscheinlich korrekt ist. Allerdings betont Daniel Litt von der Kanadischen Universität, dass er zwar „äußerst wahrscheinlich richtig“ ist, aber „noch nicht von einem Menschen verstanden wird“. Die mathematische Gemeinschaft muss diesen Beweis nun sorgfältig prüfen, um die Richtigkeit endgültig zu bestätigen."
+      ]
+    }
+  ],
+  "whyItMatters": "Mathematik ist die Sprache, in der die Naturgesetze beschrieben werden. Wenn wir große, fundamentale Probleme lösen, wie die Riemannsche Vermutung, bekommen wir tiefere Einblicke in die Struktur des Universums und die grundlegendsten Zahlen. Das zeigt uns auch, wie KI unser Verständnis von Wissen verändern kann.",
+  "glossary": [
+    {
+      "term": "Primzahlen",
+      "definition": "Natürliche Zahlen, die nur durch 1 und sich selbst teilbar sind (z. B. 2, 3, 5, 7)."
+    },
+    {
+      "term": "Riemannsche Zeta-Funktion",
+      "definition": "Eine spezielle mathematische Funktion, die im Zusammenhang mit der Verteilung der Primzahlen steht."
+    },
+    {
+      "term": "Formalisierungssoftware (Lean)",
+      "definition": "Eine Software, die es erlaubt, mathematische Beweise so zu schreiben, dass ein Computer jeden Schritt automatisch überprüfen kann."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist das Hauptproblem, das der Beweis von Levent Alpöge angeblich löst?",
+    "options": [
+      "Die Frage, wie viele Primzahlen kleiner als eine bestimmte Zahl sind.",
+      "Die Riemannsche Vermutung, die die Lage der Lösungen der Zeta-Funktion beschreibt.",
+      "Wie man die KI-Modelle für mathematische Aufgaben am besten trainiert."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Riemannsche Vermutung ist das zentrale, seit langer Zeit ungelöste Problem, das der Beweis adressiert."
+  },
+  "discussion": [
+    "Wie verändert die Möglichkeit, Beweise nur noch maschinell überprüfen zu lassen, die Rolle des menschlichen Mathematikers?",
+    "Welche ethischen oder wissenschaftlichen Herausforderungen entstehen, wenn komplexe Forschungsergebnisse primär von KI generiert werden?"
+  ],
+  "publishedAt": "2026-12-27T09:02:12.674Z",
+  "sources": [
+    {
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

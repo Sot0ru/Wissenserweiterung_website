@@ -1,0 +1,90 @@
+{
+  "id": "facharzttermine-warum-die-7-tage-garantie-fuer-patienten-nic",
+  "category": "medizin",
+  "title": "Facharzttermine: Warum die 7-Tage-Garantie für Patienten nicht reicht",
+  "teaser": "Der Gesundheitsminister will, dass du schneller zum Spezialisten kommst. Doch die Krankenkassen sehen die Pläne als unzureichend an. Was steckt hinter der langen Wartezeit?",
+  "tags": [
+    "Gesundheit",
+    "Versicherung",
+    "Patientenrechte",
+    "Arztbesuch"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Gesundheitsminister strebt eine Garantie für Facharzttermine innerhalb von sieben Tagen an, wenn ein Hausarzt einen dringenden Bedarf feststellt.",
+    "Der Spitzenverband der gesetzlichen Krankenkassen kritisiert diese Regelung, da sie nur die dringendsten Fälle abdeckt und die meisten Patienten weiterhin warten müssten.",
+    "Aktuell warten gesetzlich Versicherte im Schnitt zwei Wochen auf einen Facharzttermin, was viele als zu lange empfinden."
+  ],
+  "sections": [
+    {
+      "heading": "Der Plan: Schneller zum Spezialisten?",
+      "paragraphs": [
+        "Der Bundesgesundheitsminister Carsten Linnemann möchte, dass Patienten, die gesetzlich versichert sind, schneller einen Termin bei einem Facharzt bekommen. Das Ziel: Eine Garantie für einen Termin innerhalb von sieben Werktagen, wenn die Hausarztpraxis einen dringenden Bedarf feststellt. Diese Regelung soll zunächst in zwei bis drei Bundesländern als Modellprojekt getestet werden, bevor sie bundesweit eingeführt wird."
+      ]
+    },
+    {
+      "heading": "Die Kritik: Was die Kassen sehen",
+      "paragraphs": [
+        "Doch die gesetzlichen Krankenkassen sind skeptisch. Stefanie Stoff-Ahnis, Vize-Chefin des GKV-Spitzenverbandes, hält die Garantie von sieben Tagen für nicht ausreichend. Ihr Hauptargument: Da die Regelung nur die wirklich dringenden Fälle abdecken würde, würden rund 95 Prozent aller Fälle davon ausgeschlossen. Sie fordert eine breitere Palette an Terminfristen."
+      ]
+    },
+    {
+      "heading": "Mehr als nur Dringlichkeit",
+      "paragraphs": [
+        "Die Krankenkassen argumentieren, dass eine pauschale Frist nicht zum individuellen medizinischen Bedarf passt. Sie weisen darauf hin, dass manche Fälle sehr schnell (innerhalb von 24 Stunden) behandelt werden müssen, während andere, wie zum Beispiel anhaltende Knieschmerzen, vielleicht auch 20 Tage warten könnten. Eine Patientenumfrage des Spitzenverbands ergab zudem, dass gesetzlich Versicherte im Durchschnitt zwei Wochen auf einen Facharzttermin warten und mehr als jeder dritte Patient diese Wartezeit als zu lang empfindet."
+      ]
+    }
+  ],
+  "whyItMatters": "Die Wartezeiten auf medizinische Versorgung betreffen jeden von uns. Es geht darum, wie das Gesundheitssystem organisiert ist und wer wann welche Behandlung bekommt. Diese Debatte zeigt, wie schwierig es ist, zwischen „dringend“ und „nicht dringend“ zu unterscheiden.",
+  "glossary": [
+    {
+      "term": "Gesetzlich Versicherte",
+      "definition": "Personen, die in Deutschland über eine gesetzliche Krankenversicherung abgesichert sind und bestimmte Leistungen von Krankenkassen erhalten."
+    },
+    {
+      "term": "Facharzt",
+      "definition": "Ein Arzt, der eine spezielle Ausbildung in einem bestimmten medizinischen Bereich (z.B. Augenheilkunde oder Orthopädie) absolviert hat."
+    },
+    {
+      "term": "GKV-Spitzenverband",
+      "definition": "Der Dachverband der gesetzlichen Krankenkassen in Deutschland, der die Interessen der Versicherten und der Kassen vertritt."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Prozentsatz der Fälle würde laut Kritik der Krankenkassen bei einer 7-Tage-Garantie für Facharzttermine wahrscheinlich auf der Strecke bleiben?",
+    "options": [
+      "rund 5 Prozent",
+      "rund 95 Prozent",
+      "über 50 Prozent"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut der Vize-Chefin des GKV-Spitzenverbandes würden bei einer 7-Tage-Garantie rund 95 Prozent der Fälle auf der Strecke bleiben."
+  },
+  "discussion": [
+    "Wie kann ein Gesundheitssystem die Notwendigkeit schneller Behandlung für alle Patienten gewährleisten, ohne dass die Versorgung für weniger dringende Fälle komplett zusammenbricht?",
+    "Welche Rolle sollte der Hausarzt bei der Priorisierung von Facharztterminen spielen, wenn die Wartezeiten zu lang sind?"
+  ],
+  "publishedAt": "2026-12-27T09:28:50.522Z",
+  "sources": [
+    {
+      "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/facharzttermine-warum-die-7-tage-garantie-fuer-patienten-nic.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Wartezimmer in einer medizinischen Einrichtung, Arztpraxis oder einem Krankenhaus.",
+    "credit": {
+      "title": "A waiting room at a medical healthcare clinic, doctor's office, hospital.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_waiting_room_at_a_medical_healthcare_clinic,_doctor%27s_office,_hospital.jpg"
+    }
+  }
+}

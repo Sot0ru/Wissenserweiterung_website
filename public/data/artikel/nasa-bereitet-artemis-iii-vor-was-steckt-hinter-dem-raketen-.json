@@ -1,0 +1,87 @@
+{
+  "id": "nasa-bereitet-artemis-iii-vor-was-steckt-hinter-dem-raketen-",
+  "category": "astronomie",
+  "title": "NASA bereitet Artemis III vor: Was steckt hinter dem Raketen-Betankungstest?",
+  "teaser": "Die NASA testet die riesige Rakete für die Rückkehr zum Mond. Wir erklären dir, was dieser komplexe Test bedeutet.",
+  "tags": [
+    "Raumfahrt",
+    "Mondmission",
+    "Raketentechnik",
+    "NASA"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die NASA bereitet sich auf die Mission Artemis III vor, die Astronauten zum Mond zurückbringen soll. Dafür werden Komponenten der Space Launch System (SLS) Rakete getestet.",
+    "Ein wichtiger Schritt ist der Transport und der Betankungstest der Rakete. Dabei werden Kryotreibstoffe in die Hauptstufe gefüllt, um die Schnellkupplungen zu prüfen.",
+    "Diese Tests sind entscheidend, um sicherzustellen, dass die Systeme für die Reise zum Mond zuverlässig funktionieren."
+  ],
+  "sections": [
+    {
+      "heading": "Der Weg zum Mond: Artemis und die SLS Rakete",
+      "paragraphs": [
+        "Die NASA plant die Mission Artemis III, die darauf abzielt, Menschen wieder auf dem Mond zu landen. Dafür ist die Space Launch System (SLS) Rakete das wichtigste Transportmittel. Die SLS ist eine sehr große Rakete, die aus einer Hauptstufe und mehreren Feststoffraketen-Boostern besteht. Sie ist dafür gebaut, schwere Lasten in den Weltraum zu befördern.",
+        "Bevor eine solche Mission starten kann, muss alles perfekt funktionieren. Ein wichtiger Vorgang ist der Transport der Rakete. Die etwa 65 Meter hohe Hauptstufe wird mit einem speziellen Crawler-Transporter vom Bauort zur Startrampe 39B im Kennedy Space Center in Florida gebracht. Dieser Transport dauert mehrere Stunden."
+      ]
+    },
+    {
+      "heading": "Was passiert beim Betankungstest?",
+      "paragraphs": [
+        "Nach dem Transport folgt ein entscheidender Test: die Betankung. Die Teams befüllen die Tanks der Hauptstufe mit kryogenen Treibstoffen. Kryogene Treibstoffe sind Stoffe, die bei extrem tiefen Temperaturen flüssig werden.",
+        "Der Hauptzweck dieses Tests ist es, die neu entwickelten Schnellkupplungskomponenten zu überprüfen. Bei früheren Missionen, wie Artemis I und II, gab es Probleme mit Lecks an genau diesen Stellen. Der Test simuliert also die Bedingungen des Weltraums am Boden, um solche Fehler zu vermeiden.",
+        "Der Test beinhaltet auch einen Probedurchlauf des sogenannten „Terminal Count“. Das sind die letzten 10 Minuten vor dem eigentlichen Start. Dabei wird geprüft, ob die Druckleitungen des Systems dicht sind und keine Verunreinigungen eindringen können. Nur durch solche sorgfältigen Prüfungen kann die Sicherheit für die Astronauten gewährleistet werden."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Tests zeigen, wie fortschrittliche Ingenieurskunst funktioniert. Sie sind ein Beispiel dafür, wie Wissenschaft und Technik zusammenarbeiten, um menschliche Ziele wie die Erkundung des Weltraums zu erreichen. Auch für dich ist es spannend zu sehen, wie komplexe Systeme funktionieren, bevor sie in den Weltraum geschickt werden.",
+  "glossary": [
+    {
+      "term": "SLS",
+      "definition": "Space Launch System: Die Hauptrakete der NASA, die für die Mondmissionen genutzt wird."
+    },
+    {
+      "term": "Kryogene Treibstoffe",
+      "definition": "Treibstoffe, die bei sehr tiefen Temperaturen flüssig sind und für Raketenantriebe benötigt werden."
+    },
+    {
+      "term": "Crawler-Transporter",
+      "definition": "Ein spezielles, großes Fahrzeug, das die riesige Rakete vom Bauort zur Startrampe fährt."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist das Hauptziel des Betankungstests an der SLS Rakete?",
+    "options": [
+      "Die neu konzipierten Schnellkupplungskomponenten auf Lecks zu prüfen.",
+      "Die Rakete auf die Umlaufbahn zu bringen.",
+      "Die Astronauten für die Reise zu trainieren."
+    ],
+    "answerIndex": 0,
+    "explanation": "Der Test dient dazu, die Schnellkupplungen zu prüfen, da es bei früheren Missionen an diesen Stellen zu Wasserstofflecks kam."
+  },
+  "discussion": [
+    "Welche Rolle spielt die sorgfältige Vorbereitung und das Testen von Systemen bei großen wissenschaftlichen oder technischen Projekten?",
+    "Wie beeinflusst die internationale Zusammenarbeit (wie mit der ESA) den Erfolg großer Weltraummissionen?"
+  ],
+  "publishedAt": "2026-12-27T09:14:41.277Z",
+  "sources": [
+    {
+      "title": "NASA plant Rollout des „Short Stack“ für Artemis III sowie Berichterstattung zum Betankungstest",
+      "url": "https://www.raumfahrer.net/nasa-plant-rollout-des-short-stack-fuer-artemis-iii-sowie-berichterstattung-zum-betankungstest/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/nasa-bereitet-artemis-iii-vor-was-steckt-hinter-dem-raketen-.jpg",
+    "width": 960,
+    "height": 638,
+    "alt": "Barges an Teststand mit NASA SLS Raketenstufe während Vorbereitung für Testflug",
+    "credit": {
+      "title": "Barges are docked at the B-2 Test Stand at Stennis Space Center near Bay St Louis, Mississippi, during preparations for a wet dress rehearsal exercise with the core stage of NASA’s Space Launch System rocket (DSC 8781).jpg",
+      "author": "NASA Stennis Space Center",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barges_are_docked_at_the_B-2_Test_Stand_at_Stennis_Space_Center_near_Bay_St_Louis,_Mississippi,_during_preparations_for_a_wet_dress_rehearsal_exercise_with_the_core_stage_of_NASA%E2%80%99s_Space_Launch_System_rocket_(DSC_8781).jpg"
+    }
+  }
+}
