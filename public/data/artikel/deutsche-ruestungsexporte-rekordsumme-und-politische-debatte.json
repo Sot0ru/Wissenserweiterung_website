@@ -1,0 +1,80 @@
+{
+  "id": "deutsche-ruestungsexporte-rekordsumme-und-politische-debatte",
+  "category": "politik",
+  "title": "Deutsche Rüstungsexporte: Rekordsumme und politische Debatten",
+  "teaser": "Die Bundesregierung genehmigt Rekordwerte bei Waffenexporten. Was treibt diesen Anstieg an und welche Länder sind die größten Empfänger?",
+  "tags": [
+    "Außenpolitik",
+    "Verteidigung",
+    "Wirtschaft",
+    "Konflikt"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Bundesregierung hat für 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro genehmigt, was einen deutlichen Anstieg darstellt.",
+    "Die Ukraine ist weiterhin der größte Empfänger, während die Ausfuhren nach Israel besonders kontrovers diskutiert werden.",
+    "Die Regierung begründet den Anstieg mit der wachsenden Zahl globaler Krisen, sieht aber auch politische Kritik."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Rekordjahr bei Waffenlieferungen",
+      "paragraphs": [
+        "Die Bundesregierung hat in diesem Jahr eine historisch hohe Zahl von Rüstungsexporten genehmigt. Bis zum 3. Dezember wurden Ausfuhren im Wert von 20,71 Milliarden Euro erlaubt. Diese Zahlen sind vorläufig, aber sie übertreffen den bisherigen Höchstwert von 13,4 Milliarden Euro aus dem Jahr 2024 um rund 55 Prozent.",
+        "Der Anstieg ist laut Außenminister Johann Wadephul auf die zunehmende Zahl von Krisen und Konflikten weltweit zurückzuführen. Er betont, dass Deutschland ein Interesse daran hat, dass Waffensysteme veräußert werden können, solange Friedensdiplomatie nicht alle Konflikte löst."
+      ]
+    },
+    {
+      "heading": "Wer bekommt die deutschen Waffen?",
+      "paragraphs": [
+        "Die Ukraine bleibt mit Abstand das wichtigste Empfängerland. Auf sie entfallen Genehmigungen für 6,23 Milliarden Euro. Weitere wichtige Käufer sind die USA (1,60 Milliarden Euro), die Niederlande (1,33 Milliarden Euro), Tschechien (1,23 Milliarden Euro) und Litauen (1,22 Milliarden Euro).",
+        "Besonders umstritten sind die Ausfuhren nach Israel. Israel zählt wieder zu den zehn wichtigsten Empfängerländern mit Genehmigungen für 976 Millionen Euro. Die Ausfuhren sind seit Beginn des Gaza-Kriegs im Herbst 2023 kritisch beäugt. Die Bundesregierung verteidigt diese Exporte, indem sie auf eine gegenseitige Verpflichtung verweist: Deutschland profitiere von israelischen Rüstungslieferungen, wie zum Beispiel dem Luftverteidigungssystem Arrow 3."
+      ]
+    },
+    {
+      "heading": "Kontroverse und Forderungen nach Frieden",
+      "paragraphs": [
+        "Nicht alle Politiker sehen diesen Trend positiv. Der Abgeordnete Ulrich Thoden von der Linken kritisiert die Exportpolitik scharf. Er wirft der Bundesregierung vor, die Lage im Nahen Osten zu destabilisieren. Seine Partei fordert stattdessen, alle Rüstungsexporte einzustellen, besonders an Staaten, die völkerrechtswidrige Kriege führen oder unterstützen. Stattdessen setze sie auf „aktive Friedensdiplomatie“."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie globale Konflikte die Wirtschaft und die Außenpolitik eines Landes direkt beeinflussen. Für junge Menschen ist es wichtig zu verstehen, wie Entscheidungen über Waffenexporte internationale Beziehungen formen und welche ethischen Fragen dabei aufkommen.",
+  "glossary": [
+    {
+      "term": "Rüstungsexporte",
+      "definition": "Der Verkauf von Waffen, Munition und anderen militärischen Ausrüstungsgegenständen an andere Staaten."
+    },
+    {
+      "term": "Bundesregierung",
+      "definition": "Die Regierung Deutschlands, bestehend aus dem Bundeskanzler und den einzelnen Fachministerien."
+    },
+    {
+      "term": "Völkerrechtswidrig",
+      "definition": "Ein Handeln, das gegen das geltende internationale Recht verstößt."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Land ist laut der Meldung der größte Empfänger deutscher Rüstungsexporte für 2026?",
+    "options": [
+      "Die Ukraine",
+      "Israel",
+      "Die USA"
+    ],
+    "answerIndex": 0,
+    "explanation": "Die Ukraine ist mit Genehmigungen für 6,23 Milliarden Euro das wichtigste Empfängerland."
+  },
+  "discussion": [
+    "Wie balanciert ein Staat das eigene Sicherheitsinteresse mit der Verantwortung, Konflikte nicht durch Waffenlieferungen zu verlängern?",
+    "Welche Rolle sollte die internationale Diplomatie im Vergleich zu militärischen Hilfen bei der Lösung globaler Krisen spielen?"
+  ],
+  "publishedAt": "2026-12-28T10:36:07.545Z",
+  "sources": [
+    {
+      "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

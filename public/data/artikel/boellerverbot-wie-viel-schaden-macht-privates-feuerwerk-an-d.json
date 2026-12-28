@@ -1,0 +1,76 @@
+{
+  "id": "boellerverbot-wie-viel-schaden-macht-privates-feuerwerk-an-d",
+  "category": "medizin",
+  "title": "Böllerverbot: Wie viel Schaden macht privates Feuerwerk an den Augen?",
+  "teaser": "Ärzte warnen vor steigenden Augenverletzungen durch Silvesterböllern. Was sagen die Zahlen zu den Risiken?",
+  "tags": [
+    "Gesundheit",
+    "Verletzung",
+    "Pyrotechnik",
+    "Prävention"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Zahl der Augenverletzungen durch Silvesterfeuerwerk ist seit der Corona-Pandemie sprunghaft angestiegen, laut einer Auswertung der Deutschen Ophthalmologischen Gesellschaft.",
+    "Von den Betroffenen seit 2016 sind rund 40 Prozent Minderjährige, wobei Kinder unter zwölf Jahren besonders häufig betroffen sind.",
+    "Die Ärzte fordern mehr Länderrechte für Verbote, da die aktuelle Situation zu vielen Verletzungen führt."
+  ],
+  "sections": [
+    {
+      "heading": "Die Zahlen sprechen eine deutliche Sprache",
+      "paragraphs": [
+        "Die Deutschen Ärzte warnen eindringlich vor den Gefahren von privatem Feuerwerk, besonders rund um Silvester. Eine Auswertung der Deutschen Ophthalmologischen Gesellschaft zeigt, dass die Zahl der Augenverletzungen durch Pyrotechnik seit der Corona-Pandemie stark zugenommen hat. Früher gab es im Schnitt etwa 500 Betroffene pro Jahreswechsel; heute liegt diese Zahl bei 800 bis 900 Fällen pro Jahr.",
+        "Die Verletzungen betreffen nicht nur Erwachsene. Laut der Erhebung sind rund 40 Prozent der seit 2016 dokumentierten Betroffenen Minderjährige. Dabei zeigen sich Kinder unter zwölf Jahren häufiger betroffen als Jugendliche zwischen zwölf und 17 Jahren. Über die Hälfte der Verletzten berichtete zudem, als Zuschauer oder Passant verletzt worden zu sein.",
+        "Es ist wichtig zu wissen, dass schwere Verletzungen nicht nur durch illegal erworbenes Feuerwerk passieren. Beim letzten Jahreswechsel gingen bei 775 Verletzten nur in 24 Fällen inoffiziell erworbenes oder selbst gebautes Feuerwerk verloren. In 317 Fällen konnte die genaue Herkunft der Ursache nicht benannt werden."
+      ]
+    },
+    {
+      "heading": "Risiken und Forderungen der Ärzteschaft",
+      "paragraphs": [
+        "Die Fachgesellschaft fordert daher ein generelles Verbot von privatem Feuerwerk. Oberarzt Hansjürgen Agostini betont, dass „Offiziell erworbenes Feuerwerk nicht automatisch ungefährlich ist. Es ist nur dann sicherer, wenn es sachgerecht verwendet wird.“",
+        "Die Ärzte weisen auch auf ernste Folgen hin: Rund jeder vierte Betroffene musste stationär behandelt werden. Zudem erlitten in etwa zehn bis 20 Prozent der Fälle Begleitverletzungen an Händen oder im Gesicht. In den letzten zwei Jahren gab es sogar drei Fälle, bei denen Augenverletzungen im Zusammenhang mit Feuerwerk zu tödlichen Kopfverletzungen führten.",
+        "Auf politischer Ebene drängt die Bundesärztekammer (BÄK) auf mehr Spielraum für die Bundesländer. Der Präsident der BÄK fordert eine Öffnungsklausel im Sprengstoffrecht des Bundes, damit die Länder eigene Verbote von Silvesterböllern erlassen können. Die BÄK kritisiert, dass Deutschland im Vergleich zu Nachbarländern wie den Niederlanden oder der Schweiz, wo bereits weitreichende Verbote gelten, zu zögerlich sei."
+      ]
+    }
+  ],
+  "whyItMatters": "Da Pyrotechnik zu einer messbaren Gesundheitsgefahr wird, ist das Thema für dich relevant. Es geht um deine Sicherheit und die deiner Freunde, wenn du an öffentlichen Feierlichkeiten teilnimmst. Es zeigt auch, wie wichtig es ist, dass Politik auf Gesundheitsrisiken reagiert.",
+  "glossary": [
+    {
+      "term": "Pyrotechnik",
+      "definition": "Bezieht sich auf Feuerwerkskörper und andere pyrotechnische Materialien, die bei der Entzündung kontrollierte chemische Reaktionen zeigen."
+    },
+    {
+      "term": "Öffnungsklausel",
+      "definition": "Ein gesetzlicher Zusatz, der es einzelnen Untereinheiten (wie den Bundesländern) erlaubt, ein bundesweit geltendes Gesetz in bestimmten Bereichen anzupassen oder zu ergänzen."
+    },
+    {
+      "term": "Ophthalmologische Gesellschaft",
+      "definition": "Eine Fachgesellschaft, die sich mit der Augenheilkunde beschäftigt und Daten zu Augenerkrankungen und -verletzungen sammelt."
+    }
+  ],
+  "quiz": {
+    "question": "Wie hoch war die Zahl der Betroffenen durch Silvesterfeuerwerk pro Jahreswechsel, bevor die Pandemie begann?",
+    "options": [
+      "rund 40 Prozent",
+      "800 bis 900",
+      "etwa 500"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Quelle nennt die Zahl von etwa 500 Betroffenen pro Jahreswechsel vor der Pandemie."
+  },
+  "discussion": [
+    "Welche Verantwortung sollte ein Einzelner bei öffentlichen Feierlichkeiten übernehmen, wenn die Risiken durch Pyrotechnik bekannt sind?",
+    "Wie kann eine Balance zwischen individueller Freiheit (z.B. das Recht, Feuerwerk zu nutzen) und dem Schutz der öffentlichen Gesundheit gefunden werden?"
+  ],
+  "publishedAt": "2026-12-28T09:51:40.784Z",
+  "sources": [
+    {
+      "title": "Böllerverbot: Ärzteschaft drängt auf mehr Länderrechte, steigende Zahl an Augenverletzungen",
+      "url": "https://www.aerzteblatt.de/news/bollerverbot-arzteschaft-drangt-auf-mehr-landerrechte-steigende-zahl-an-augenverletzungen-f2961472-1296-4f68-8e6b-922da2c01293",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

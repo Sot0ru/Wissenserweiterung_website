@@ -1,0 +1,76 @@
+{
+  "id": "wartung-im-orbit-so-reparieren-astronauten-die-raumstation",
+  "category": "wissenschaft",
+  "title": "Wartung im Orbit: So reparieren Astronauten die Raumstation",
+  "teaser": "Ein defektes Pumpenmodul an der Internationalen Raumstation muss ersetzt werden. Erfahre, welche Schritte Astronauten bei solchen Reparaturen unternehmen.",
+  "tags": [
+    "Weltraum",
+    "Technik",
+    "Raumfahrt",
+    "ISS"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Astronauten führen komplexe Wartungsarbeiten an der Internationalen Raumstation (ISS) durch, um defekte Komponenten zu ersetzen.",
+    "Bei diesen Außeneinsätzen müssen sie mechanische Teile lösen, Leitungen trennen und Ersatzteile installieren.",
+    "Nach dem Austausch wird das neue Modul durch Funktionstests der Bodenkontrolle überprüft."
+  ],
+  "sections": [
+    {
+      "heading": "Was passiert bei einem Außeneinsatz?",
+      "paragraphs": [
+        "Wenn etwas an der Internationalen Raumstation (ISS) kaputtgeht, müssen Astronauten oft draußen arbeiten. Diese Außenbordeinsätze, oder „Spacewalks“, sind extrem anspruchsvolle Operationen. Im vorliegenden Fall ersetzten NASA-Astronaut Anil Menon und CSA-Astronaut Joshua Kutryk ein defektes Pumpenmodul in einem Kühlkreislauf der Station.",
+        "Die Arbeit begann damit, spezielle mechanische Hilfsmittel zu nutzen. Sie demontierten zunächst einen sogenannten „Bail Handle“. Dieser Hebel ist wichtig, weil er hilft, Flüssigkeitsleitungen unter Druck zu verbinden oder zu lösen, ohne dass es zu Problemen kommt.",
+        "Anschließend musste die Besatzung eine Positionierungsvorrichtung entfernen. Danach lösten sie die verbleibenden Flüssigkeitsleitungen und elektrische Verbindungen, bevor sie das defekte Pumpenmodul herausnahmen und vorübergehend verstauten."
+      ]
+    },
+    {
+      "heading": "Der Austausch und die Kontrolle",
+      "paragraphs": [
+        "Die eigentliche Reparatur begann dann: Die Astronauten bereiteten das Ersatz-Pumpenmodul vor. Sie transportierten es zum Gittermast der Station und bauten es an die Stelle des alten Moduls ein. Anschließend schraubten sie das Ersatzteil fest und schlossen die fünf elektrischen Kabel an.",
+        "Die Arbeit war nicht vorbei, sobald sie zurück in die Luftschleuse waren. Die Bodenkontrolle führte einen wichtigen Funktionstest durch. Dabei wurden die Motoren des neuen Pumpenmoduls kurzzeitig in Betrieb genommen. Das bestätigte, dass die Reparatur erfolgreich war.",
+        "Solche Einsätze sind Teil eines großen Wartungsplans. Insgesamt gab es bereits 288 Außeneinsätze zur Montage und Aufrüstung der ISS. Es sind weitere Einsätze geplant, um die Installation abzuschließen und das alte, defekte Modul an seinen endgültigen Lagerplatz zu verlagern."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Einsätze zeigen, wie hochkomplex die Aufrechterhaltung einer Weltraumstation ist. Sie verdeutlichen, dass selbst in der Schwerelosigkeit präzise mechanische und technische Fähigkeiten benötigt werden, um lebenswichtige Systeme am Laufen zu halten.",
+  "glossary": [
+    {
+      "term": "Außenbordeinsatz",
+      "definition": "Eine geplante Tätigkeit, bei der Astronauten außerhalb des Raumschiffes oder der Raumstation arbeiten."
+    },
+    {
+      "term": "Pumpenmodul",
+      "definition": "Ein mechanisches Bauteil, das Flüssigkeiten oder Gase in einem geschlossenen System, wie einem Kühlkreislauf, bewegt."
+    },
+    {
+      "term": "Bail Handle",
+      "definition": "Ein mechanisches Hilfsmittel, das dazu dient, unter Druck stehende Leitungen sicher zu koppeln oder zu trennen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Funktion erfüllt das „Bail Handle“ während eines Außeneinsatzes an der ISS?",
+    "options": [
+      "Es hilft, Flüssigkeitsleitungen unter Druck zu verbinden oder zu lösen.",
+      "Es dient als Transportmittel für Ersatzteile.",
+      "Es steuert die Motoren des Pumpenmoduls."
+    ],
+    "answerIndex": 0,
+    "explanation": "Das Bail Handle ist ein mechanisches Hilfsmittel, das dazu dient, unter Druck stehende Leitungen sicher zu koppeln oder zu trennen."
+  },
+  "discussion": [
+    "Welche Herausforderungen siehst du bei der Durchführung von Wartungsarbeiten in einer Umgebung ohne normale Erdanziehung und unter extremen Bedingungen?",
+    "Wie wichtig ist die sorgfältige Dokumentation und Planung bei komplexen technischen Reparaturen, wie sie in der Raumfahrt notwendig sind?"
+  ],
+  "publishedAt": "2026-12-28T10:16:11.340Z",
+  "sources": [
+    {
+      "title": "Astronauten schließen zweiten Außenbordeinsatz zum Austausch eines Pumpenmoduls ab",
+      "url": "https://www.raumfahrer.net/astronauten-schliessen-zweiten-aussenbordeinsatz-zum-austausch-eines-pumpenmoduls-ab/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

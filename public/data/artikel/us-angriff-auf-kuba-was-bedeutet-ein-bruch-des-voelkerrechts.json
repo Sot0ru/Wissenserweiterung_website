@@ -1,0 +1,85 @@
+{
+  "id": "us-angriff-auf-kuba-was-bedeutet-ein-bruch-des-voelkerrechts",
+  "category": "politik",
+  "title": "US-Angriff auf Kuba: Was bedeutet ein Bruch des Völkerrechts?",
+  "teaser": "Die USA haben Ziele in Kuba angegriffen. Was steckt hinter der militärischen Eskalation und warum wird das Völkerrecht infrage gestellt?",
+  "tags": [
+    "Internationales Recht",
+    "Souveränität",
+    "USA",
+    "Kuba",
+    "Militär"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die USA haben gezielte Schläge gegen militärische Anlagen in Havanna, Kuba, durchgeführt, um das dortige Drohnen- und Raketenprogramm zu treffen.",
+    "Die kubanische Regierung bezeichnet diesen Angriff als einen klaren Verstoß gegen das Völkerrecht und fordert Respekt vor der Souveränität Kubas.",
+    "Die Situation ist von politischen Spannungen geprägt, wobei beide Seiten Drohungen und militärischen Druck äußern."
+  ],
+  "sections": [
+    {
+      "heading": "Gezielte Schläge in Havanna",
+      "paragraphs": [
+        "Kürzlich gab es Berichte über einen militärischen Angriff der USA auf Kuba. Im Hafen von Havanna wurden laut Meldungen militärische Anlagen getroffen. US-Präsident Donald Trump bezeichnete die Schläge als gezielte Aktionen gegen das Drohnen- und Raketenprogramm des kubanischen Staates.",
+        "Außenminister Marco Rubio erklärte, die Angriffe zielten auf das Drohnenprogramm ab, da dieses eine Bedrohung für die nationale Sicherheit der USA darstelle. US-Verteidigungsminister Pete Hegseth ergänzte, dass Kuba heimlich Kampfdrohnen beschafft, gebaut und getestet habe.",
+        "Die US-Armee soll diesen Angriff mit Tarnkappenjets vom Typ F-35 durchgeführt haben. Trump gab an, dass die kubanische Regierung kurz zuvor gewarnt wurde."
+      ]
+    },
+    {
+      "heading": "Kuba reagiert: Verstoß gegen Völkerrecht",
+      "paragraphs": [
+        "Die kubanische Regierung hat den Angriff bestätigt und ihn als einen Verstoß gegen das Völkerrecht bezeichnet. Das Kommunikationsministerium forderte „Respekt vor der Souveränität Kubas“.",
+        "Vizeaußenminister Carlos Fernández de Cossío zitierte einen bekannten Spruch aus der kubanischen Revolution von 1953 bis 1959, um die Entschlossenheit der Nation zu unterstreichen. Präsident Miguel Díaz-Canel warnte bereits vor dem Angriff, dass sich Kuba nicht ergeben werde, sondern entschlossen kämpfen werde.",
+        "Die Spannungen sind hoch: Trump drohte Kuba mit einem härteren Angriff, falls es offensive Schritte gegen die USA unternehmen sollte. Gleichzeitig gab er an, dass die USA momentan keine weiteren Angriffe planen."
+      ]
+    },
+    {
+      "heading": "Der politische Hintergrund des Konflikts",
+      "paragraphs": [
+        "Der Konflikt ist Teil eines länger andauernden Drucks der US-Regierung auf Kuba. Seit Januar gelten faktische Ölembargos und Sanktionen wurden von Washington weiter verschärft.",
+        "Neben den militärischen Spannungen gibt es auch politische Bedenken innerhalb der USA. Einige Demokraten und Republikaner im Kongress warnten vor militärischen Vorgehen, da ein Angriff ohne Kongresszustimmung illegal sei.",
+        "Auch Kanada hat sich zu einem respektvollen Umgang mit dem internationalen Recht und der Souveränität Kubas geäußert. Die Debatte dreht sich somit nicht nur um militärische Kapazitäten, sondern stark um die Einhaltung internationaler Regeln."
+      ]
+    }
+  ],
+  "whyItMatters": "Internationale Konflikte wie dieser zeigen, wie wichtig Regeln zwischen Staaten sind. Du lernst dabei, was „Souveränität“ bedeutet und wie das Völkerrecht versucht, Frieden zu sichern, selbst wenn große Mächte sich widersprechen.",
+  "glossary": [
+    {
+      "term": "Völkerrecht",
+      "definition": "Das Regelwerk, das die Beziehungen zwischen Staaten regelt. Es legt fest, was Staaten dürfen und was nicht."
+    },
+    {
+      "term": "Souveränität",
+      "definition": "Die höchste und unabhängige Macht eines Staates über sein eigenes Territorium und seine Einwohner, ohne Einmischung von außen."
+    },
+    {
+      "term": "Tarnkappenjets",
+      "definition": "Flugzeuge, deren Radar-Signatur (die von Radaren erfasst wird) stark reduziert ist, um sie schwerer zu erkennen."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Programmen soll laut US-Angaben durch die gezielten Schläge in Kuba getroffen werden?",
+    "options": [
+      "Ein Ölimportnetzwerk",
+      "Die Hafenlogistik",
+      "Das Drohnen- und Raketenprogramm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut US-Präsident Trump und Außenminister Rubio waren die Angriffe gezielt gegen das Drohnen- und Raketenprogramm gerichtet."
+  },
+  "discussion": [
+    "Inwiefern kann das Völkerrecht in Situationen helfen, in denen mächtige Staaten ihre nationalen Sicherheitsinteressen als Grund für militärische Aktionen anführen?",
+    "Wie sollte die internationale Gemeinschaft reagieren, wenn ein Staat die Souveränität eines anderen Staates verletzt, aber gleichzeitig seine eigenen Sicherheitsbedürfnisse geltend macht?"
+  ],
+  "publishedAt": "2026-12-28T10:29:25.759Z",
+  "sources": [
+    {
+      "title": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
