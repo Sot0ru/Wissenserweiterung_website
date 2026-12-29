@@ -1,0 +1,82 @@
+{
+  "id": "rentenreform-wer-bekommt-was-bei-der-fruehrente",
+  "category": "politik",
+  "title": "Rentenreform: Wer bekommt was bei der Frührente?",
+  "teaser": "Die Debatte um die abschlagsfreie Frührente ist heiß. Was wollen die Parteien, und wie wirkt sich das auf deine Zukunft aus?",
+  "tags": [
+    "Soziales",
+    "Wirtschaft",
+    "Rente",
+    "Versorgung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die Rentenreform ist in der Koalition festgefahren und wurde auf das nächste Jahr verschoben.",
+    "Arbeitsminister Schweitzer hält an der abschlagsfreien Frührente fest, will aber die Zahl der Berechtigten senken.",
+    "Ökonomen kritisieren die Vorschläge, da sie nicht weit genug gehen, um Milliarden zu sparen."
+  ],
+  "sections": [
+    {
+      "heading": "Der Streit um die Frührente",
+      "paragraphs": [
+        "Die Frage, wie die Altersvorsorge in Deutschland aussehen soll, sorgt für große Diskussionen. Im Zentrum steht die abschlagsfreie Frührente, also die Möglichkeit, früher in Rente zu gehen, wenn man eine bestimmte Anzahl von Beitragsjahren erreicht hat.",
+        "Diese vorzeitige Rentenart ist beliebt, aber sie ist auch teuer. Ursprünglich gab es Vorschläge, diese Regelung ganz abzuschaffen. Doch sowohl in der SPD als auch bei Teilen der CDU gab es Widerstand dagegen."
+      ]
+    },
+    {
+      "heading": "Kompromissbereitschaft versus Sparzwang",
+      "paragraphs": [
+        "Aktuell gibt es in der Regierung keine Einigung mehr über die Rentenreform, weshalb die Entscheidungen auf das nächste Jahr verschoben wurden. Arbeitsminister Alexander Schweitzer betont, dass er an der abschlagsfreien Frührente festhalten will, die komplett abzuschaffen, kommt für ihn nicht infrage.",
+        "Er sagt, dass wer lange und fleißig gearbeitet hat, davon profitieren muss. Er ist bereit, Kompromisse zu suchen, allerdings soll die Zahl der Menschen, die diese Frührente bekommen, reduziert werden.",
+        "Gegen diese Pläne sprechen Ökonomen. Laut Wissenschaftlern könnten durch die Abschaffung der abschlagsfreien Frührente Milliarden eingespart werden. Zudem wird kritisiert, dass die Reformen bisher nicht weit genug gehen."
+      ]
+    },
+    {
+      "heading": "Zukunftssicherung: Kapitalrente und Beiträge",
+      "paragraphs": [
+        "Ein zentraler Baustein der Reform ist die Einführung einer Kapitalrente, die wie geplant zum 1. Januar 2028 starten soll. Schweitzer räumt ein, dass die Rentenbeiträge steigen werden, sieht aber darin eine Maßnahme für mehr Generationengerechtigkeit.",
+        "Die Politik ringt momentan darum, einen Konsens zu finden. Während einige Experten die Reform als zu zögerlich bezeichnen, möchte der Arbeitsminister betonen, dass Rente kein Thema für „harte parteipolitische Auseinandersetzung“ sein dürfe."
+      ]
+    }
+  ],
+  "whyItMatters": "Da du selbst irgendwann in Rente gehen wirst, ist dieses Thema direkt relevant für deine finanzielle Zukunft. Es geht darum, wie sicher und fair deine Altersvorsorge gestaltet wird.",
+  "glossary": [
+    {
+      "term": "Abschlagsfreie Frührente",
+      "definition": "Die Möglichkeit, früher in Rente zu gehen, ohne dass der Rentenbetrag gekürzt wird, weil man eine bestimmte Anzahl von Beitragsjahren erreicht hat."
+    },
+    {
+      "term": "Beitragsjahre",
+      "definition": "Die Jahre, in denen du aktiv Beiträge in die Rentenversicherung einzahlen musst."
+    },
+    {
+      "term": "Kapitalrente",
+      "definition": "Eine geplante zukünftige Form der Altersvorsorge, bei der Teile der Rentenansprüche durch Kapitalanlagen statt durch reine Umlage finanziert werden sollen."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist das Hauptziel der Kapitalrente, die in die Rentenreform einfließt?",
+    "options": [
+      "Die Erhöhung der Beiträge für alle Arbeitnehmer ab 2028.",
+      "Die Sicherstellung der Rentenfinanzierung in Zukunft.",
+      "Die sofortige Abschaffung aller Frührentenregelungen."
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut dem Text soll der Start der Kapitalrente zum 1. Januar 2028 sichergestellt sein, um die Rentenfinanzierung zukunftsfähig zu machen."
+  },
+  "discussion": [
+    "Wie findest du die Balance zwischen dem Wunsch nach einer frühzeitigen Rente und der Notwendigkeit, das Rentensystem langfristig finanzierbar zu halten?",
+    "Welche Rolle sollte der Staat bei der Gestaltung der Altersvorsorge spielen – sollen Bürger mehr selbst entscheiden oder mehr staatliche Vorgaben gelten?"
+  ],
+  "publishedAt": "2026-12-29T10:14:40.050Z",
+  "sources": [
+    {
+      "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

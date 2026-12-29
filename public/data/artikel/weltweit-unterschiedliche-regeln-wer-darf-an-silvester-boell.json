@@ -1,0 +1,86 @@
+{
+  "id": "weltweit-unterschiedliche-regeln-wer-darf-an-silvester-boell",
+  "category": "politik",
+  "title": "Weltweit unterschiedliche Regeln: Wer darf an Silvester böllern?",
+  "teaser": "In Deutschland ist die Debatte um ein Böllerverbot immer wieder präsent. Aber wie sehen die Regeln für Feuerwerk in anderen Ländern aus?",
+  "tags": [
+    "Feiertage",
+    "Regeln",
+    "Umwelt",
+    "Gesetze",
+    "Kultur"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "In vielen Ländern gibt es strenge Regeln zum privaten Feuerwerk an Silvester, während die Situation in anderen Ländern variiert.",
+    "Niederlande verbieten privates Feuerwerk komplett, während Irland nur bestimmte, kleinere Knaller erlaubt.",
+    "Die Gründe für diese Unterschiede reichen von Sicherheitsbedenken bis hin zum Schutz der Umwelt."
+  ],
+  "sections": [
+    {
+      "heading": "Von Deutschland bis Sydney: Die globale Feuerwerks-Debatte",
+      "paragraphs": [
+        "Die Diskussion über ein generelles Böllerverbot an Silvester ist in Deutschland ein wiederkehrendes Thema. Während in Deutschland die Debatte weitergeht, zeigen andere Länder sehr unterschiedliche Ansätze, wie das neue Jahr gefeiert werden darf.",
+        "In den Niederlanden gilt zum Jahreswechsel erstmals ein landesweites Verbot für privates Feuerwerk. Raketen, Böller und Batterien sind tabu. Trotz dieser Regel gibt es großen Widerstand, denn eine Umfrage des öffentlich-rechtlichen Rundfunks zeigte, dass drei Viertel von über 4.000 Befragten trotzdem Feuerwerk zünden wollten.",
+        "Die Behörden in den Niederlanden reagieren mit verstärkten Kontrollen an den Grenzen und gegen illegale Online-Händler. Das Ziel dieser Verbote ist es, Verletzte, Brände und Angriffe auf Rettungskräfte zu verhindern. Professionelle Feuerwerke bleiben allerdings erlaubt."
+      ]
+    },
+    {
+      "heading": "Strenge Regeln und Traditionen im Vergleich",
+      "paragraphs": [
+        "Die Regeln sind weltweit sehr unterschiedlich. In Irland ist das Böllern für Privatpersonen extrem eingeschränkt; es sind nur Wunderkerzen und kleinere Partyknaller erlaubt. Hier dürfen Raketen nur von ausgebildeten Pyrotechnikern bei öffentlichen Veranstaltungen verwendet werden.",
+        "Australien zeigt ein anderes Bild. In Sydney wird das Feuerwerk zwar nicht privat gezündet, aber die Stadt organisiert ein riesiges öffentliches Spektakel am Hafen. Dies dient auch dazu, die Waldbrandgefahr im Hochsommer zu minimieren.",
+        "In China hängt die Regelung von der Stadt ab. Während in Peking seit 2022 das private Feuerwerk im gesamten Stadtgebiet untersagt ist, ist die Einschränkung auf dem Land lockerer. In Metropolen wie Shenzhen oder Shanghai gelten jedoch ebenfalls Verbote wegen Feinstaub, Lärm und Brandgefahr.",
+        "Singapur folgt einem klaren Muster: Privates Böllern ist landesweit untersagt. Stattdessen gibt es große, organisierte öffentliche Feuerwerke. Man darf jedoch kleinere, nicht zu große Wunderkerzen oder Konfettikanonen verwenden."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema zeigt, wie stark kulturelle Traditionen und staatliche Sicherheitsinteressen aufeinandertreffen. Es geht darum, wie Gesellschaften Entscheidungen treffen, die das öffentliche Leben und die Umwelt betreffen.",
+  "glossary": [
+    {
+      "term": "Pyrotechniker",
+      "definition": "Eine speziell ausgebildete Fachkraft, die Feuerwerke sicher entzünden und abbrennen darf."
+    },
+    {
+      "term": "Feinstaubbelastung",
+      "definition": "Sehr kleine Partikel in der Luft, die durch Verbrennungsprozesse entstehen und die Atemwege belasten können."
+    }
+  ],
+  "quiz": {
+    "question": "Welches Land erlaubt in der Regel nur Wunderkerzen und kleinere Partyknaller für Privatpersonen?",
+    "options": [
+      "Australien",
+      "Irland",
+      "China"
+    ],
+    "answerIndex": 1,
+    "explanation": "Irland hat eines der strengsten Böllerverbote weltweit und erlaubt nur Wunderkerzen und kleinere Partyknaller."
+  },
+  "discussion": [
+    "Inwieweit sollte ein Staat das Recht auf kulturelle Traditionen (wie das Böllern) einschränken, wenn dadurch Sicherheits- oder Umweltrisiken entstehen?",
+    "Welche Rolle spielt die öffentliche Wahrnehmung und die Akzeptanz von Regeln, wenn ein Verbot von vielen Menschen nicht gewünscht wird?"
+  ],
+  "publishedAt": "2026-12-29T10:10:01.739Z",
+  "sources": [
+    {
+      "title": "In welchen Ländern privates Böllern an Silvester verboten ist",
+      "url": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/weltweit-unterschiedliche-regeln-wer-darf-an-silvester-boell.jpg",
+    "width": 960,
+    "height": 640,
+    "alt": "Silvesterfeuerwerk über San Francisco, aufgenommen von Treasure Island.",
+    "credit": {
+      "title": "Happy New Year From Sf (136221587).jpeg",
+      "author": "Jakob Nilsson Ehle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Happy_New_Year_From_Sf_(136221587).jpeg"
+    }
+  }
+}

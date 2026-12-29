@@ -1,0 +1,96 @@
+{
+  "id": "was-ist-el-ni-o-wie-ein-klimaphaenomen-das-wetter-weltweit-v",
+  "category": "wissenschaft",
+  "title": "Was ist El Niño? Wie ein Klimaphänomen das Wetter weltweit verändert",
+  "teaser": "El Niño ist ein natürliches Phänomen im Pazifik, das aber massive Auswirkungen auf das Wetter – von Dürre bis Überschwemmung – hat. Wir erklären, wie es funktioniert und warum es so wichtig ist.",
+  "tags": [
+    "Klima",
+    "Wetter",
+    "Ozean",
+    "Erdwärmung"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "El Niño ist eine starke Erwärmung des Meerwassers im tropischen Pazifik, die das globale Wettergeschehen beeinflusst.",
+    "Die Folgen sind vielfältig: Es kann zu Dürren und Waldbränden in einigen Regionen sowie zu Starkregen in anderen führen.",
+    "Die Wissenschaft zeigt, dass die Stärke dieses Phänomens durch den menschengemachten Klimawandel zusätzlich verstärkt wird."
+  ],
+  "sections": [
+    {
+      "heading": "Das Phänomen: Was passiert im Pazifik?",
+      "paragraphs": [
+        "El Niño ist ein natürliches Klimaphänomen, das seinen Ursprung im tropischen Pazifik hat. Im Kern geht es um eine ungewöhnliche und starke Erwärmung des Meerwassers in dieser Region. Meteorologen beobachten diese Veränderungen sehr genau, da sie weitreichende Folgen für das Wetter weltweit haben.",
+        "Wenn El Niño aktiv ist, verändert sich die normale Wetterdynamik in großen Teilen Asiens und Ozeaniens. Diese Veränderungen führen zu extremen Wetterereignissen. In manchen Gebieten, wie beispielsweise in Nordaustralien, kommt es zu Dürren und Waldbränden. In anderen Regionen, die normalerweise reichlich Niederschlag erhalten, bleibt der Regen aus.",
+        "Gleichzeitig kann El Niño auch zu extremem Regen und Überschwemmungen in anderen Teilen der Welt führen, wie zum Beispiel in Südamerika oder Kalifornien. Es ist also kein Einheitsphänomen, sondern ein Treiber für Wetterextreme in verschiedenen Regionen gleichzeitig."
+      ]
+    },
+    {
+      "heading": "Die doppelte Herausforderung: El Niño trifft auf Klimawandel",
+      "paragraphs": [
+        "Was die Situation zusätzlich kompliziert, ist, dass El Niño auf einen Planeten trifft, der sich durch den menschengemachten Klimawandel ohnehin immer weiter erwärmt. Forscher stellen fest, dass diese beiden Phänomene sich gegenseitig verstärken.",
+        "Studien, die alte Korallen aus den Galapagosinseln analysiert haben, zeigen, dass eine wärmere Welt die El-Niño-Ereignisse stärker macht. Das bedeutet, dass die Extremwetterereignisse – egal ob Dürre oder Starkregen – durch die allgemeine Erwärmung intensiver werden.",
+        "Ein weiterer Effekt ist die Temperaturerhöhung: Während eines El Niño steigt die globale Mitteltemperatur um etwa 0,1 bis 0,2 Grad. Obwohl die Temperaturen nach einem El Niño normalerweise wieder sinken, hält der allgemeine Aufwärtstrend durch den Klimawandel an."
+      ]
+    },
+    {
+      "heading": "Folgen für Menschen und Wirtschaft",
+      "paragraphs": [
+        "Die Auswirkungen von El Niño sind nicht nur meteorologisch, sondern haben auch massive Konsequenzen für Menschen und Wirtschaft. Dürren und Ernteausfälle gefährden die Ernährungssicherheit, besonders in Entwicklungsländern. Bei Grundnahrungsmitteln wie Weizen oder Mais können dadurch Preissteigerungen entstehen.",
+        "Die angespannte Versorgungslage kann auch politische Spannungen verstärken. Studien deuten darauf hin, dass die Wahrscheinlichkeit für Konflikte in den betroffenen Regionen während El-Niño-Jahren doppelt so hoch sein kann wie in normalen Jahren.",
+        "Die Prognosen der Vereinten Nationen zeigen, dass durch die zusätzlichen Auswirkungen von El Niño möglicherweise 49 Millionen Menschen zusätzlich unter akutem Hunger leiden könnten. Deshalb sind Frühwarnsysteme und internationale Hilfsmaßnahmen extrem wichtig."
+      ]
+    }
+  ],
+  "whyItMatters": "Als junge Generation bist du direkt von den Auswirkungen des Klimawandels betroffen. El Niño zeigt, wie natürliche Prozesse durch menschliche Einflüsse verstärkt werden. Das Verständnis dieser Zusammenhänge hilft dir, die globale Klimadebatte besser einzuordnen.",
+  "glossary": [
+    {
+      "term": "El Niño",
+      "definition": "Ein natürliches Klimaphänomen, das durch eine starke Erwärmung des Meerwassers im tropischen Pazifik gekennzeichnet ist."
+    },
+    {
+      "term": "Dürre",
+      "definition": "Eine längere Periode mit sehr wenig Niederschlag, die zu Austrocknung von Böden und Pflanzen führt."
+    },
+    {
+      "term": "Klimawandel",
+      "definition": "Langfristige Veränderungen des globalen Klimas, die maßgeblich durch menschliche Aktivitäten verursacht werden."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Folge von El Niño wird in manchen Regionen zu Waldbränden führen?",
+    "options": [
+      "Abkühlung der globalen Mitteltemperatur",
+      "Ausbleibender Niederschlag und Dürre",
+      "Starkregen und Überschwemmungen"
+    ],
+    "answerIndex": 1,
+    "explanation": "El Niño kann zu Dürren führen, was die Bedingungen für Waldbrände schafft."
+  },
+  "discussion": [
+    "Wie kann eine globale Wetterphänomene wie El Niño die Ernährungssicherheit in verschiedenen Ländern gleichzeitig bedrohen?",
+    "Welche Rolle sehen wir bei der Bewältigung solcher Krisen: Sollten Industrienationen mehr Verantwortung für die Unterstützung von Entwicklungsländern übernehmen?"
+  ],
+  "publishedAt": "2026-12-29T09:47:19.949Z",
+  "sources": [
+    {
+      "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
+      "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/was-ist-el-ni-o-wie-ein-klimaphaenomen-das-wetter-weltweit-v.jpg",
+    "width": 960,
+    "height": 491,
+    "alt": "Diagramm, das die Bewegung der Oberflächenwässer während eines El Niño-Ereignisses im Pazifik zeigt.",
+    "credit": {
+      "title": "Movement of surface waters during El Nino.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Movement_of_surface_waters_during_El_Nino.jpg"
+    }
+  }
+}

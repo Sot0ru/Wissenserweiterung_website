@@ -1,0 +1,94 @@
+{
+  "id": "wie-satelliten-die-erde-beobachten-einblicke-in-erdbeobachtu",
+  "category": "wissenschaft",
+  "title": "Wie Satelliten die Erde beobachten: Einblicke in Erdbeobachtungs-Konstellationen",
+  "teaser": "Du hast schon mal über Satelliten nachgedacht? Diese riesigen Maschinen helfen uns, die Erde aus dem Orbit zu studieren. Wir erklären, wie das funktioniert.",
+  "tags": [
+    "Weltraum",
+    "Technik",
+    "Umwelt",
+    "Erdbeobachtung",
+    "Satelliten"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Die IRIDE-Konstellation ist ein italienisches System zur Erdbeobachtung, das mit neuen Radar-Satelliten erweitert wird.",
+    "Diese Satelliten nutzen Technologien wie Synthetic Aperture Radar (SAR), um hochauflösende Bilder der Erde zu erstellen.",
+    "Die Mission wird von der ESA koordiniert und dient der Unterstützung öffentlicher Dienste und Forschung."
+  ],
+  "sections": [
+    {
+      "heading": "Mehr als nur Bilder: Was ist Erdbeobachtung?",
+      "paragraphs": [
+        "Wenn wir von Satelliten reden, denken viele an Fotos von Planeten oder Galaxien. Aber viele Satelliten sind für die Erdbeobachtung zuständig. Das ist ein riesiges Feld, bei dem Technik und Wissenschaft zusammenkommen, um unseren Planeten zu überwachen. Ein typisches Beispiel ist die IRIDE-Konstellation, ein System, das von der italienischen Regierung initiiert wurde und von der Italienischen Weltraumagentur (ASI) betrieben wird.",
+        "Diese Systeme sammeln Daten über die Erde. Das reicht von Wetterinformationen über die Überwachung von Umweltveränderungen bis hin zur Unterstützung wirtschaftlicher Aktivitäten. Die Daten werden genutzt, um öffentliche Dienste und Forschung zu verbessern."
+      ]
+    },
+    {
+      "heading": "Radar-Augen im Orbit: Die Rolle von SAR",
+      "paragraphs": [
+        "Um die Erde so detailliert wie möglich zu studieren, nutzen diese Satelliten oft spezielle Sensoren. Eine wichtige Technologie dabei ist das Synthetic Aperture Radar (SAR). SAR-Satelliten erstellen hochauflösende Radaraufnahmen. Anders als normale Kameras, die Licht einfangen, senden Radar-Satelliten eigene elektromagnetische Wellen aus und messen, wie diese von der Oberfläche reflektiert werden. Das erlaubt ihnen, auch bei schlechtem Wetter oder in der Dunkelheit Daten zu sammeln.",
+        "Die Erweiterung der IRIDE-Konstellation durch neue Nimbus-SAR-Satelliten steigert die Fähigkeit des Systems, diese detaillierten Radarbilder zu liefern. Die gesamte Konstellation wächst dabei auf 45 Satelliten an."
+      ]
+    },
+    {
+      "heading": "Wem gehört das und wer hilft mit?",
+      "paragraphs": [
+        "Auch wenn IRIDE ein nationales italienisches System ist, ist es eng mit Europa verbunden. Die European Space Agency (ESA) koordiniert das Programm und leistet technische Unterstützung. Die Entwicklung wird dabei von der ASI und über 70 Unternehmen in Italien unterstützt. Die Finanzierung kommt unter anderem aus dem Konjunkturpaket der Europäischen Union („NextGenerationEU“).",
+        "Die Satelliten selbst werden mithilfe von Raketen wie der Vega-C in den Orbit gebracht. Diese Raketen sind darauf spezialisiert, Nutzlasten wie Erdbeobachtungssatelliten präzise in ihre Umlaufbahn zu bringen. Solche Startvorgänge sind komplexe Operationen, die von verschiedenen internationalen Akteuren koordiniert werden."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Technologie ist entscheidend für unser Verständnis der Umwelt. Durch präzise Erdbeobachtungen können Wissenschaftler Veränderungen wie Klimawandeln oder Naturgefahren frühzeitig erkennen. Für dich bedeutet das: Du verstehst, wie moderne Technik direkt hilft, unseren Planeten besser zu schützen und zu managen.",
+  "glossary": [
+    {
+      "term": "SAR",
+      "definition": "Synthetic Aperture Radar: Eine Radartechnologie, die eigene elektromagnetische Wellen aussendet und die Reflexion misst, um detaillierte Bilder von der Erdoberfläche zu erstellen, unabhängig von Lichtverhältnissen."
+    },
+    {
+      "term": "Konstellation",
+      "definition": "Eine Gruppe von Satelliten, die in einer bestimmten Umlaufbahn angeordnet sind, um eine kontinuierliche Überwachung zu gewährleisten."
+    },
+    {
+      "term": "ESA",
+      "definition": "European Space Agency: Die europäische Weltraumagentur, die internationale Projekte und die technische Entwicklung von Weltraumsystemen koordiniert."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Technologie nutzen die neuen Satelliten der IRIDE-Konstellation, um hochauflösende Radaraufnahmen zu erstellen?",
+    "options": [
+      "Optische Teleskope",
+      "Gravimetrische Messungen",
+      "Synthetic Aperture Radar (SAR)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Nimbus-Satelliten nutzen SAR, um detaillierte Radaraufnahmen zu erstellen."
+  },
+  "discussion": [
+    "Welche Arten von Umweltproblemen glaubst du, könnten durch die kontinuierliche Überwachung der Erde mittels Satelliten am besten erkannt werden?",
+    "Wie würdest du die Balance zwischen der Nutzung von Weltraumressourcen für Forschung und der Notwendigkeit, diese Ressourcen für andere Zwecke zu nutzen, beurteilen?"
+  ],
+  "publishedAt": "2026-12-29T09:56:34.115Z",
+  "sources": [
+    {
+      "title": "Live verfolgen: Italien erweitert IRIDE-Konstellation",
+      "url": "https://www.raumfahrer.net/live-verfolgen-italien-erweitert-iride-konstellation/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wie-satelliten-die-erde-beobachten-einblicke-in-erdbeobachtu.jpg",
+    "width": 960,
+    "height": 808,
+    "alt": "Radardar-Bild des Donaudeltas, das die Beobachtung der Erde durch Satelliten zeigt.",
+    "credit": {
+      "title": "Radar image of the Danube Delta ESA223752.jpg",
+      "author": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radar_image_of_the_Danube_Delta_ESA223752.jpg"
+    }
+  }
+}

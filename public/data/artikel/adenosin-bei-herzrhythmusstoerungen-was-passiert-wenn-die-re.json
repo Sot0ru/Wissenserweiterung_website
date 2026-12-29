@@ -1,0 +1,97 @@
+{
+  "id": "adenosin-bei-herzrhythmusstoerungen-was-passiert-wenn-die-re",
+  "category": "medizin",
+  "title": "Adenosin bei Herzrhythmusstörungen: Was passiert, wenn die Reaktion nicht gemessen wird?",
+  "teaser": "Adenosin wird bei bestimmten Herzrhythmusstörungen eingesetzt, um die Ursache zu finden. Aber was passiert, wenn die Reaktion des Patienten nicht dokumentiert wird?",
+  "tags": [
+    "Herzgesundheit",
+    "EKG",
+    "Therapie",
+    "Sicherheit"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Adenosin ist ein Stoff, der bei bestimmten Herzrhythmusstörungen (Tachykardien) eingesetzt wird, um die Ursache zu klären.",
+    "Um die Wirkung richtig einschätzen zu können, ist eine kontinuierliche Überwachung des Herzrhythmus (EKG) während der Gabe zwingend notwendig.",
+    "Fehlt diese Dokumentation, kann der diagnostische Nutzen der Behandlung verloren gehen und die weitere Therapieentscheidung wird erschwert."
+  ],
+  "sections": [
+    {
+      "heading": "Was ist Adenosin und wofür wird es genutzt?",
+      "paragraphs": [
+        "Stell dir vor, dein Herz schlägt zu schnell – das nennt man Tachykardie. Bei bestimmten Formen davon kann man Adenosin als Medikament einsetzen. Adenosin ist eigentlich ein Stoff, der natürlich im Körper vorkommt, ein sogenanntes endogenes Nukleosid.",
+        "Wenn Adenosin mit speziellen Rezeptoren im Körper interagiert, kann es verschiedene Wirkungen entfalten, darunter kardiovaskuläre (Herz-Kreislauf-bezogene), neurologische und entzündungshemmende Effekte. Klinisch wird es eingesetzt, um bestimmte Arten von supraventrikulären Tachykardien zu diagnostizieren und zu behandeln."
+      ]
+    },
+    {
+      "heading": "Warum ist die Überwachung so wichtig?",
+      "paragraphs": [
+        "Die Gabe von Adenosin ist kein Selbstläufer. Es ist entscheidend, wie der Patient darauf reagiert. Deshalb muss während der Verabreichung eine kontinuierliche Kontrolle des Herzrhythmus erfolgen. Das geschieht mithilfe eines EKG (Elektrokardiogramm), das die elektrische Aktivität des Herzens aufzeichnet.",
+        "Forschende weisen darauf hin, dass Herzrhythmusstörungen durch die Gabe selbst auftreten können. Dazu gehören unter anderem ein totaler atrioventrikulärer Block, ventrikuläre Tachykardien oder Kammerflimmern. Aus diesem Grund darf Adenosin nur in Kliniken verwendet werden, wo Überwachungs- und Wiederbelebungsgeräte sofort einsatzbereit sind."
+      ]
+    },
+    {
+      "heading": "Wenn die Reaktion nicht gemessen wird, geht Wissen verloren",
+      "paragraphs": [
+        "Ein Beispiel aus dem klinischen Alltag zeigt die Gefahr, wenn die Reaktion nicht dokumentiert ist. Wenn Adenosin verabreicht wird, aber keine EKG-Aufzeichnung gemacht wird und die Reaktion weder mündlich noch schriftlich festgehalten wird, ist der diagnostische Wert der Behandlung fast verloren.",
+        "Die Reaktion auf Adenosin liefert wichtige Hinweise darauf, welchen Mechanismus die Tachykardie hat. Durch die vorübergehende Verlangsamung der Signalübertragung im Herzen können zum Beispiel Vorhofaktivitäten sichtbar werden, die vorher nicht eindeutig erkennbar waren. Ohne diese Daten kann man nicht nachvollziehen, ob die Behandlung erfolgreich war oder welche weitere Therapie nötig ist."
+      ]
+    }
+  ],
+  "whyItMatters": "Medizinische Entscheidungen basieren auf genauen Daten. Wenn du später selbst gesundheitliche Probleme hast, ist es wichtig zu verstehen, wie Diagnosen gestellt und Therapien überwacht werden.",
+  "glossary": [
+    {
+      "term": "Nukleosid",
+      "definition": "Ein Baustein der DNA und RNA, der für die genetische Information wichtig ist."
+    },
+    {
+      "term": "Tachykardie",
+      "definition": "Ein Zustand, bei dem das Herz schneller als normal schlägt."
+    },
+    {
+      "term": "EKG",
+      "definition": "Ein medizinisches Verfahren, das die elektrische Aktivität des Herzens aufzeichnet, um den Herzrhythmus zu prüfen."
+    },
+    {
+      "term": "Supraventrikulär",
+      "definition": "Bezieht sich auf eine Herzrhythmusstörung, die oberhalb der Herzkammern entsteht."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Art von Kontrolle ist während der Adenosingabe laut Experten zwingend erforderlich?",
+    "options": [
+      "Eine mündliche Besprechung mit dem Pflegepersonal",
+      "Eine Blutentnahme zur Messung des Blutdrucks",
+      "Eine kontinuierliche EKG-Kontrolle"
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut dem CIRS-Team ist während der Verabreichung eine kontinuierliche EKG-Kontrolle erforderlich."
+  },
+  "discussion": [
+    "Wie wichtig ist in der modernen Medizin die lückenlose Dokumentation von Behandlungsmaßnahmen, auch wenn die unmittelbare Reaktion nicht sofort messbar ist?",
+    "Welche Verantwortung trägt das medizinische Team, wenn technische oder kommunikative Fehler dazu führen, dass wichtige Patientendaten nicht erfasst werden?"
+  ],
+  "publishedAt": "2026-12-29T09:38:19.506Z",
+  "sources": [
+    {
+      "title": "Adenosin verabreicht – aber Wirkung nicht dokumentiert",
+      "url": "https://www.aerzteblatt.de/news/adenosin-verabreicht-aber-wirkung-nicht-dokumentiert-b235edbc-7d42-4c7a-8fe4-c653ad9ad862",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/adenosin-bei-herzrhythmusstoerungen-was-passiert-wenn-die-re.jpg",
+    "width": 960,
+    "height": 630,
+    "alt": "Klinisches 12-Kanal-Elektrokardiogramm (EKG) zur Darstellung von Herzaktivität.",
+    "credit": {
+      "title": "12 lead ECG.jpg",
+      "author": "Peterhcharlton",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:12_lead_ECG.jpg"
+    }
+  }
+}
