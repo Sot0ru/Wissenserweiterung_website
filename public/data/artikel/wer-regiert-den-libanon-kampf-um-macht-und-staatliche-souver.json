@@ -1,0 +1,86 @@
+{
+  "id": "wer-regiert-den-libanon-kampf-um-macht-und-staatliche-souver",
+  "category": "politik",
+  "title": "Wer regiert den Libanon? Kampf um Macht und staatliche Souveränität",
+  "teaser": "Im Libanon kämpfen verschiedene Akteure um die Kontrolle. Die Regierung steht unter Druck, während eine mächtige Miliz die Frage stellt, wer das Gewaltmonopol besitzt.",
+  "tags": [
+    "Nahost",
+    "Staat",
+    "Konflikt",
+    "Souveränität"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Im Libanon steht die Regierung unter internationalem Druck, insbesondere bezüglich der Forderung, die Hisbollah zu entwaffnen.",
+    "Die Hisbollah, eine schiitische Miliz, stellt die Frage, wer im Land die tatsächliche Macht und das Gewaltmonopol besitzt.",
+    "Die Regierung betont, dass nur der Staat befugt ist, Frieden oder Krieg zu erklären, während Proteste andauern."
+  ],
+  "sections": [
+    {
+      "heading": "Der Machtkampf im Libanon",
+      "paragraphs": [
+        "Der Libanon befindet sich in einer angespannten politischen Lage. Die Regierung steht unter internationalem Druck, was unter anderem die Entwaffnung der Hisbollah, einer mächtigen schiitischen Miliz, betrifft. Doch die Anhänger dieser Miliz protestieren seit Wochen, was die Frage aufwirft: Wer hat im Libanon das Gewaltmonopol – der Staat oder die Extremisten?",
+        "In Beirut kann die Lage schnell umschlagen. Es besteht die Gefahr, dass Straßenblockaden und Zusammenstöße mit Demonstranten wiederkehren. Ein Abgeordneter, der für den politischen Arm der Hisbollah im Parlament sitzt, warnt davor, dass größere Demonstrationen folgen könnten, wenn die Forderungen der Protestierenden nicht erfüllt werden."
+      ]
+    },
+    {
+      "heading": "Staat vs. Miliz: Die Kernfrage",
+      "paragraphs": [
+        "Der Konflikt dreht sich im Kern um die staatliche Souveränität. Die schiitische Miliz wirft der Regierung Hochverrat vor, und sie stellt die Frage, wer im Land die Kontrolle ausübt. Die Regierung, vertreten durch Ministerpräsident Nawaf Salam, lehnt diese Vorwürfe ab. Salam betont, dass nur der Staat autorisiert ist, Krieg oder Frieden für ganz Libanon zu erklären, und dass die Entscheidungsgewalt bezüglich Sicherheit und Rechtsstaatlichkeit nicht an Dritte abgegeben werden dürfe.",
+        "Die Hisbollah ist in der Region ein wichtiger Faktor. Während Israel versucht, ihren Einfluss im Libanon zu begrenzen, gibt es weiterhin Spannungen an der Grenze. Zudem steht das Mandat der UNIFIL, der Blauhelmtruppe, kurz vor dem Ende. Diese Truppe überwachte und berichtete über die Lage, durfte aber keinen Frieden erzwingen."
+      ]
+    }
+  ],
+  "whyItMatters": "Politische Konflikte wie diese zeigen, wie wichtig die funktionierende Struktur eines Staates ist. Du lernst hier, dass staatliche Autorität und das Gewaltmonopol entscheidend sind, um Frieden zu sichern.",
+  "glossary": [
+    {
+      "term": "Gewaltmonopol",
+      "definition": "Das ausschließliche Recht eines Staates, Gewalt im Inland anzuwenden, also die Polizei und das Militär zu kontrollieren."
+    },
+    {
+      "term": "Souveränität",
+      "definition": "Die höchste und unabhängige staatliche Macht innerhalb eines Territoriums; die Fähigkeit, sich selbst zu regieren."
+    },
+    {
+      "term": "Miliz",
+      "definition": "Eine freiwillige, oft bewaffnete Gruppe, die nicht Teil der regulären Armee eines Staates ist und politische Ziele verfolgt."
+    }
+  ],
+  "quiz": {
+    "question": "Was betont Ministerpräsident Nawaf Salam bezüglich der staatlichen Macht?",
+    "options": [
+      "Internationale Organisationen müssen alle Entscheidungen treffen.",
+      "Die Hisbollah ist die einzige Instanz, die Frieden erklären kann.",
+      "Allein der Staat ist befugt, Krieg oder Frieden zu erklären."
+    ],
+    "answerIndex": 2,
+    "explanation": "Ministerpräsident Nawaf Salam sagte: „Allein der Staat ist befugt, Krieg oder Frieden zu erklären, und zwar in ganz Libanon mittels der Streitkräfte des Landes.“"
+  },
+  "discussion": [
+    "Welche Rolle spielen nicht-staatliche bewaffnete Gruppen in modernen politischen Systemen? Wann kann ihr Einfluss legitim sein und wann stellt er eine Gefahr dar?",
+    "Was bedeutet es für die Stabilität eines Landes, wenn das Gewaltmonopol nicht eindeutig beim Staat liegt?"
+  ],
+  "publishedAt": "2026-12-30T09:41:53.737Z",
+  "sources": [
+    {
+      "title": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/wer-regiert-den-libanon-kampf-um-macht-und-staatliche-souver.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Politiker und politische Szene im Libanon, die den Machtkampf illustriert.",
+    "credit": {
+      "title": "Lebanon politics.jpg",
+      "author": "Sabrina Schneider and Can D Kissling",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lebanon_politics.jpg"
+    }
+  }
+}

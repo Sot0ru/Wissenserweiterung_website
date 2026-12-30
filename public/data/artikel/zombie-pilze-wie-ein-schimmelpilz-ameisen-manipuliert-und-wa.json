@@ -1,0 +1,85 @@
+{
+  "id": "zombie-pilze-wie-ein-schimmelpilz-ameisen-manipuliert-und-wa",
+  "category": "wissenschaft",
+  "title": "Zombie-Pilze: Wie ein Schimmelpilz Ameisen manipuliert und was das bedeutet",
+  "teaser": "Der Pilz, der in der Serie „The Last of Us“ vorkommt, hat ein überraschendes Geheimnis. Seine Sporen bleiben viel länger sichtbar, als man denkt.",
+  "tags": [
+    "Biologie",
+    "Insekten",
+    "Pilze",
+    "Ökologie",
+    "Natur"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Forscher fanden in Borneo heraus, dass der Zombie-Pilz *Ophiocordyceps unilateralis* tote Ameisen über bis zu zehn Monate an Pflanzen festhalten lässt.",
+    "Diese anhaltenden Kadaver bilden sogenannte „Friedhöfe“, was die tatsächliche Häufigkeit von Pilzinfektionen in Wäldern verzerren kann.",
+    "Die Forschung zeigt, dass diese Pilze zwar einzelne Insekten befallen, aber auch zur Regulierung der Artenvielfalt in tropischen Wäldern beitragen."
+  ],
+  "sections": [
+    {
+      "heading": "Von der Serie zur Wissenschaft: Die Zombie-Pilze",
+      "paragraphs": [
+        "Du kennst wahrscheinlich den Pilz aus der Serie „The Last of Us“. In der Realität ist dieser Pilz, genauer gesagt der Gattung *Ophiocordyceps*, ein echtes Beispiel dafür, wie Natur unglaublich clever sein kann. Dieser Pilz befällt Arbeiterameisen und übernimmt deren Verhalten. Er zwingt die Ameise, sich an einer Pflanze festzuklammern und dort zu sterben.",
+        "Was danach passiert, ist faszinierend und ein bisschen makaber. Aus dem Kopf der toten Ameise wächst ein Pilzstiel, der Sporen in die Umgebung freisetzt. Das ist der nächste Schritt im Lebenszyklus des Pilzes: Neue Opfer finden.",
+        "Die Forscher haben ihre Untersuchung in den tropischen Wäldern von Borneo, Malaysia, vertieft. Sie wollten herausfinden, wie lange diese infizierten Körper an den Pflanzen haften bleiben und ob sie sich an bestimmten Orten ansammeln."
+      ]
+    },
+    {
+      "heading": "Der zehnmonatige „Todgriff“",
+      "paragraphs": [
+        "Die Ergebnisse der internationalen Studie sind überraschend. Die Ameisen, die von *Ophiocordyceps unilateralis* befallen wurden, bleiben nicht nur lange haften – sie bleiben über bis zu zehn Monate an der Vegetation. Das ist deutlich länger, als es bei anderen kleinen Kreaturen passiert.",
+        "Die Forscher führten über zehn Monate hinweg sieben Erhebungen in drei Waldabschnitten durch. Dabei stellten sie fest, dass Ameisen mehr als 60 % der infizierten Tiere ausmachten. Interessanterweise sammelten sich die Kadaver oft in dichten Gruppen, die die Wissenschaftler als „Friedhöfe“ bezeichnen.",
+        "Die Forscher vermuten, dass die Pilze die Ameisen durch einen sogenannten „Death Grip“ (Todesgriff) dazu bringen, sich fest zu klettern und zu beißen, bevor sie sterben. Auch die Höhe, in der das Tier starb, scheint eine Rolle zu spielen: Körper, die höher am Baum waren, blieben länger an Ort und Stelle.",
+        "Ein weiterer wichtiger Punkt ist die Interpretation dieser „Friedhöfe“. Bisher dachte man vielleicht, dass viele tote Insekten eine hohe Infektionsrate bedeuten. Die Forschung zeigt aber, dass diese Kadaver so lange sichtbar bleiben, dass sie ein „Snapshot“ (momentaufgenommenes Bild) des Ökosystems nicht korrekt darstellen. Viele Tote können sich über Monate hinweg ansammeln, auch wenn die aktuelle Infektionsrate niedrig ist."
+      ]
+    },
+    {
+      "heading": "Mehr als nur ein Problem für Insekten",
+      "paragraphs": [
+        "Obwohl diese Pilze einzelne Insekten befallen, spielen sie in der Gesamtökologie eine Rolle. Die Forschenden vermuten, dass diese Pilze verhindern, dass eine einzige Insektenart in einem tropischen Wald dominiert. Das hilft dabei, die Artenvielfalt zu erhalten, indem sie die Populationen bestimmter Arten kontrollieren.",
+        "Die Studie wirft auch Fragen auf, wie sich menschliche Eingriffe wie Abholzung auf diese komplexen Beziehungen auswirken. Auch die Frage, ob die Pilze während dieser langen Zeit aktiv bleiben und weiter Sporen freisetzen, ist noch offen."
+      ]
+    }
+  ],
+  "whyItMatters": "Dieses Thema ist wichtig, weil es zeigt, wie eng das Leben in der Natur miteinander verbunden ist. Es lehrt dich, dass selbst scheinbar kleine Organismen wie Ameisen wichtige Funktionen in riesigen Ökosystemen erfüllen. Außerdem hilft es zu verstehen, wie wir Daten über die Natur richtig interpretieren müssen.",
+  "glossary": [
+    {
+      "term": "Ophiocordyceps unilateralis",
+      "definition": "Der wissenschaftliche Name des Pilzes, der Ameisen befällt und deren Verhalten kontrolliert."
+    },
+    {
+      "term": "Entomopathogener Pilz",
+      "definition": "Ein Pilz, der Insekten infiziert und tötet."
+    },
+    {
+      "term": "Ökosystem",
+      "definition": "Die Gesamtheit aller Lebewesen und ihrer Umwelt in einem bestimmten Gebiet."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist laut den Forschern eine mögliche Ursache dafür, dass sich die Kadaver der infizierten Ameisen in dichten Gruppen ansammeln?",
+    "options": [
+      "Die Ameisen werden von anderen Tieren in diese Bereiche getrieben.",
+      "Die Pilze manipulieren die Ameisen dazu, Orte mit optimaler Temperatur und Luftfeuchtigkeit aufzusuchen.",
+      "Die Ameisen sterben zufällig an denselben Stellen, weil dort viel Nahrung ist."
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Forscher schlugen vor, dass die Pilze das Verhalten der Insekten manipulieren, damit diese Orte mit den besten Bedingungen für den Pilz erreichen."
+  },
+  "discussion": [
+    "Welche ethischen Überlegungen ergeben sich daraus, dass biologische Prozesse, wie die von diesem Pilz, so extrem und manipulierend sein können?",
+    "Wie beeinflusst die Erkenntnis, dass sichtbare Kadaver nicht immer eine hohe aktuelle Infektionsrate zeigen, unsere Sichtweise auf Naturschutzstudien?"
+  ],
+  "publishedAt": "2026-12-30T09:26:45.066Z",
+  "sources": [
+    {
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

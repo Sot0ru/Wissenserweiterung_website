@@ -1,0 +1,82 @@
+{
+  "id": "nabu-gibt-negativpreis-fuer-energiepolitik-der-bundesregieru",
+  "category": "politik",
+  "title": "NABU gibt Negativpreis für Energiepolitik der Bundesregierung",
+  "teaser": "Ein Umweltverband kritisiert die aktuelle Energiepolitik der Bundesregierung scharf. Was sind die Hauptprobleme aus Sicht der Umweltorganisation?",
+  "tags": [
+    "Klimawandel",
+    "Energie",
+    "Umweltschutz",
+    "Regierung",
+    "Industrie"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der NABU vergibt seinen Negativpreis für Umweltschutz an die Bundesregierung, da er eine „Rückwärtsrolle“ in der Energiepolitik sieht.",
+    "Ein zentraler Kritikpunkt ist der geplante Ausbau von Gaskraftwerken, der laut NABU eine fossile Abhängigkeit schafft.",
+    "Zudem kritisiert der NABU die fehlende Konsequenz bei Gesetzen wie dem Gebäudeenergiegesetz, was die Klimaziele gefährde."
+  ],
+  "sections": [
+    {
+      "heading": "Warum der NABU einen Negativpreis vergibt",
+      "paragraphs": [
+        "Seit 1993 verleiht der NABU einen Preis für „rückschrittliches Engagement“ beim Umweltschutz. In diesem Jahr geht dieser Preis an die Wirtschaftsministerin, stellvertretend für die Energiepolitik der Bundesregierung. Der NABU-Präsident Jörg-Andreas Krüger bezeichnet die aktuelle Politik der schwarz-roten Koalition als eine „Rückwärtsrolle in der Energiepolitik“.",
+        "Das größte Problem, das der NABU sieht, ist der geplante Ausbau von Gaskraftwerken. Die Bundeswirtschaftsministerin Katharina Reiche hat mit Unterstützung des Kanzlers durchgesetzt, dass bis zum Jahr 2031 elf neue Gaskraftwerke in Deutschland ans Netz gehen sollen. Weitere sollen folgen."
+      ]
+    },
+    {
+      "heading": "Fossile Abhängigkeit statt sauberer Alternativen",
+      "paragraphs": [
+        "Obwohl Gaskraftwerke helfen können, Stromengpässe bei Dunkelflauten auszugleichen, halten der NABU und Experten wie vom Wuppertal Institut diesen Zubau für überdimensioniert. Krüger kritisiert, dass die Genehmigung ohne Prüfung tatsächlicher Bedarfe oder alternativer Lösungen wie Pumpspeicherwerke oder Batteriespeicher erfolgt.",
+        "Ein weiteres Problem sei, dass nicht zwingend vorgeschrieben sei, dass diese neuen Gaskraftwerke später klimafreundlich umgerüstet werden können. Das führt laut NABU zu einer „fossilen Sackgasse“ und einer Abhängigkeit von Erdgas. Diese Politik gefährde zudem die deutschen Klimaschutzziele, da die Ausbauziele bei Windkraft nicht erreicht werden."
+      ]
+    },
+    {
+      "heading": "Weitere Kritikpunkte: Industrie und Gebäudewärme",
+      "paragraphs": [
+        "Der NABU kritisiert auch das Gebäudeenergiegesetz, das den Einbau von Gas- und Ölheizungen weiterhin erlaubt. Krüger fordert mehr Mut und Konsequenz bei der Klima- und Energiepolitik.",
+        "Auch die Industrie leidet unter der Unsicherheit. 38 Prozent der Industrieunternehmen geben an, dass ihnen durch die vielen Änderungen und das Hin und Her die langfristige Planbarkeit fehlt, um Investitionsentscheidungen treffen zu können. Dies bremse laut NABU nicht nur den Klimaschutz, sondern auch den Wirtschaftsstandort Deutschland."
+      ]
+    }
+  ],
+  "whyItMatters": "Energiepolitik beeinflusst direkt, wie unser Klima sich verändert und wie stabil die Stromversorgung ist. Für deine Zukunft ist es wichtig zu verstehen, welche Entscheidungen heute getroffen werden, die langfristige Auswirkungen auf Umwelt und Wirtschaft haben.",
+  "glossary": [
+    {
+      "term": "Gaskraftwerk",
+      "definition": "Eine Kraftwerksanlage, die Strom erzeugt, indem sie Erdgas verbrennt."
+    },
+    {
+      "term": "Fossile Sackgasse",
+      "definition": "Eine Situation, in der eine Technologie oder Entscheidung nur schwer oder gar nicht auf eine sauberere Alternative umgestellt werden kann."
+    },
+    {
+      "term": "Regenerativ",
+      "definition": "Bezieht sich auf Energiequellen, die sich natürlich erneuern, wie Wind- oder Sonnenenergie."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Zahl nennt der NABU im Kontext des Ausbaus von Gaskraftwerken, die bis zum Jahr 2031 ans Netz gehen sollen?",
+    "options": [
+      "20 neue Kraftwerke",
+      "elf neue Kraftwerke",
+      "38 Prozent der Industrieunternehmen"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut der Quelle sollen bis zum Jahr 2031 elf neue Gaskraftwerke ans Netz gehen."
+  },
+  "discussion": [
+    "Wie balancierst du den Bedarf an Versorgungssicherheit (z.B. bei Dunkelflauten) mit dem Ziel, möglichst schnell auf erneuerbare Energien umzustellen?",
+    "Welche Rolle sollte die langfristige Planbarkeit für Unternehmen spielen, wenn staatliche Rahmenbedingungen sich häufig ändern?"
+  ],
+  "publishedAt": "2026-12-30T09:30:07.075Z",
+  "sources": [
+    {
+      "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+      "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

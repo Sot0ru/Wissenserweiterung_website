@@ -1,0 +1,81 @@
+{
+  "id": "artemis-iii-so-bereitet-sich-die-mondrakete-auf-den-start-vo",
+  "category": "astronomie",
+  "title": "Artemis III: So bereitet sich die Mondrakete auf den Start vor",
+  "teaser": "Die NASA testet die riesige Artemis III Rakete intensiv vor dem Mondflug. Was steckt hinter den komplexen Vorbereitungen?",
+  "tags": [
+    "Weltraum",
+    "Mond",
+    "Raumfahrt",
+    "NASA",
+    "Rakete"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die Artemis III Rakete der NASA wurde für einen Betankungstest auf der Startrampe SLC-39B in Florida positioniert.",
+    "Ein wichtiger Fokus liegt auf der Überprüfung neuer Schnellkupplungen für die Flüssigwasserstoff-Versorgung, um frühere Probleme zu vermeiden.",
+    "Diese Tests sind entscheidend, um die Funktionsfähigkeit der Rakete für die zukünftige Mondmission zu gewährleisten."
+  ],
+  "sections": [
+    {
+      "heading": "Vom Bau zur Startrampe: Die Reise des „Short Stack“",
+      "paragraphs": [
+        "Die Artemis III Rakete, die für eine Mission zum Mond entwickelt wurde, hat einen langen Weg hinter sich. Der sogenannte „Short Stack“ – also eine bestimmte Konfiguration der Rakete – wurde vom Vehicle Assembly Building (VAB) des Kennedy Space Centers in Florida transportiert.",
+        "Dieser Transport ist kein einfacher Spaziergang. Ein spezieller Crawler-Transporter der NASA hat die riesige Raketenstufe über eine Strecke von 6,4 Kilometern befördert. Die Fahrt begann früh am Morgen und erfolgte mit einer Höchstgeschwindigkeit von nur 1,32 Kilometer pro Stunde. Das zeigt, wie präzise und vorsichtig solch ein riesiges Objekt bewegt werden muss."
+      ]
+    },
+    {
+      "heading": "Der Test vor dem Flug: Warum die Vorbereitung so wichtig ist",
+      "paragraphs": [
+        "Sobald die Rakete auf der Startrampe SLC-39B steht, beginnt die intensive Testphase. Ein zentraler Punkt dieser Vorbereitungen ist der Betankungstest. Dabei geht es darum, die Funktionsfähigkeit neuer Komponenten zu prüfen.",
+        "Besonders im Fokus stehen die neu entwickelten Schnellkupplungen, die für die Versorgung mit Flüssigwasserstoff notwendig sind. Frühere Missionen, wie Artemis I und II, hatten bei solchen Betankungsvorgängen Undichtigkeiten gezeigt. Deshalb sind diese Tests so kritisch: Sie sollen sicherstellen, dass die Verbindung zwischen den Tanks und der Rakete absolut dicht ist."
+      ]
+    },
+    {
+      "heading": "Was kommt als Nächstes?",
+      "paragraphs": [
+        "Neben dem Test der Schnellkupplungen wird das Startteam am Kennedy Space Center auch die Verfahren zum Einfüllen des Treibstoffs in die Kernstufe der Rakete üben. Diese Übungen sind Teil der allgemeinen Countdown-Verfahren, die sicherstellen, dass alle Systeme perfekt zusammenarbeiten, bevor die eigentliche Reise beginnt. Die gesamte Vorbereitung ist darauf ausgerichtet, die Sicherheit und den Erfolg der zukünftigen Mondmission zu garantieren."
+      ]
+    }
+  ],
+  "whyItMatters": "Die Raumfahrt ist ein riesiges, komplexes technisches Unterfangen. Wenn du dich für Technik, Ingenieurwesen oder Wissenschaft interessierst, zeigt diese Vorbereitung, wie viel Präzision und Planung nötig ist, um in den Weltraum zu gelangen.",
+  "glossary": [
+    {
+      "term": "SLS",
+      "definition": "Steht für Space Launch System, die Hauptrakete, die die Nutzlast (wie die Mondkapsel) in den Weltraum bringt."
+    },
+    {
+      "term": "Crawler-Transporter",
+      "definition": "Ein spezielles, langsames Fahrzeug, das extrem schwere Objekte, wie Raketenstufen, über Land transportiert."
+    },
+    {
+      "term": "Schnellkupplung",
+      "definition": "Ein spezielles Verbindungselement, das schnell und sicher angeschlossen werden kann, oft für Flüssigkeiten oder Gase."
+    }
+  ],
+  "quiz": {
+    "question": "Was war das Hauptproblem bei früheren Betankungsvorgängen für die Artemis-Missionen, das mit den neuen Schnellkupplungen behoben werden soll?",
+    "options": [
+      "Es kam zu Undichtigkeiten bei der Flüssigwasserstoff-Versorgung.",
+      "Die Startrampe war nicht stabil genug.",
+      "Die Rakete erreichte nicht die nötige Geschwindigkeit."
+    ],
+    "answerIndex": 0,
+    "explanation": "Laut der Quelle gab es bei früheren Betankungsvorgängen für Artemis I und II Undichtigkeiten bei der Flüssigwasserstoff-Versorgungsleitung."
+  },
+  "discussion": [
+    "Welche Rolle spielt die Redundanz (also das Vorhandensein von Ersatzsystemen) in komplexen Systemen wie Raketen, um Fehler zu vermeiden?",
+    "Wie beeinflusst die Notwendigkeit extrem präziser Vorbereitungen und Tests die Kosten und den Zeitplan großer wissenschaftlicher Projekte?"
+  ],
+  "publishedAt": "2026-12-30T09:32:40.540Z",
+  "sources": [
+    {
+      "title": "Artemis-3 SLS „Short Stack“ traf am Startplatz für den Betankungstest ein",
+      "url": "https://www.raumfahrer.net/artemis-3-sls-short-stack-traf-am-startplatz-fuer-den-betankungstest-ein/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
