@@ -1,0 +1,86 @@
+{
+  "id": "herzinfarkt-und-schlaganfall-risikofaktoren-zeigen-sich-oft-",
+  "category": "medizin",
+  "title": "Herzinfarkt und Schlaganfall: Risikofaktoren zeigen sich oft schon Jahrzehnte vorher",
+  "teaser": "Herz-Kreislauf-Erkrankungen sind nicht immer ein plötzlicher Schock. Die Forschung zeigt, dass sich die Gefahr oft über viele Jahre anbahnt.",
+  "tags": [
+    "Herzgesundheit",
+    "Kreislauf",
+    "Risikofaktoren",
+    "Prävention"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Herzinfarkt und Schlaganfall entstehen meist durch Atherosklerose, eine langsame Verhärtung der Blutgefäße.",
+    "Eine Kohortenstudie zeigt, dass Menschen, die später diese Ereignisse erleiden, bereits Jahrzehnte vorher Risikofaktoren aufwiesen.",
+    "Das frühzeitige Erkennen und Behandeln dieser Faktoren kann helfen, schwerwiegende Herz-Kreislauf-Ereignisse zu verhindern."
+  ],
+  "sections": [
+    {
+      "heading": "Es ist nicht nur der plötzliche Schock",
+      "paragraphs": [
+        "Herzinfarkte und Schlaganfälle klingen oft nach einem plötzlichen medizinischen Notfall. Doch die Wissenschaft zeigt: Die meisten dieser Ereignisse sind das Ergebnis eines langen, schleichenden Prozesses. Dieser Prozess nennt sich Atherosklerose.",
+        "Atherosklerose bedeutet im Grunde, dass sich Ablagerungen (Plaques) in den Blutgefäßen bilden und diese verhärten. Erst wenn diese Plaques reißen oder ein Gefäß plötzlich verstopft, kommt es zum Herzinfarkt oder Schlaganfall. Das ist ein akutes Ereignis, das aber auf einer chronischen Entwicklung beruht."
+      ]
+    },
+    {
+      "heading": "Der lange Vorlauf: Jahrzehnte Risikofaktoren",
+      "paragraphs": [
+        "Forschungsergebnisse aus einer Kohortenstudie belegen, dass die Menschen, die im späteren Erwachsenenalter diese schweren Erkrankungen erleiden, schon lange vorher Anzeichen zeigen. Es geht hier um einen Zeitrahmen von mehreren Jahrzehnten.",
+        "In diesen frühen Jahren lassen sich bei den Betroffenen bestimmte Risikofaktoren nachweisen. Das Wichtigste dabei ist: Diese Faktoren sind oft vermeidbar oder behandelbar. Wenn man sie frühzeitig erkennt und angeht, kann man das Risiko eines späteren Herz-Kreislauf-Ereignisses deutlich senken."
+      ]
+    }
+  ],
+  "whyItMatters": "Für dich bedeutet das, dass du nicht warten musst, bis du krank bist, um etwas zu tun. Die Erkenntnis, dass Risikofaktoren Jahre oder Jahrzehnte vorher sichtbar werden, ist der Schlüssel zur Gesundheitsvorsorge.",
+  "glossary": [
+    {
+      "term": "Atherosklerose",
+      "definition": "Ein Prozess, bei dem sich Ablagerungen (Plaques) in den Blutgefäßen bilden und diese dadurch verhärten und verengen."
+    },
+    {
+      "term": "Kohortenstudie",
+      "definition": "Eine Beobachtungsstudie, bei der eine Gruppe von Menschen (die Kohorte) über einen langen Zeitraum beobachtet wird, um Zusammenhänge zwischen Risikofaktoren und Krankheiten zu untersuchen."
+    },
+    {
+      "term": "Risikofaktoren",
+      "definition": "Bestimmte Verhaltensweisen oder gesundheitliche Zustände (wie Bluthochdruck oder Rauchen), die die Wahrscheinlichkeit einer Krankheit erhöhen."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die Ursache für die meisten Herz-Kreislauf-Ereignisse, die laut Quelle auftritt?",
+    "options": [
+      "Ein plötzlicher Blutdruckanstieg",
+      "Atherosklerose",
+      "Eine akute Infektion"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Quelle besagt, dass die meisten Herz-Kreislauf-Ereignisse die Folge einer Atherosklerose sind."
+  },
+  "discussion": [
+    "Welche Rolle spielen gesellschaftliche Faktoren (wie Ernährung oder Stress) bei der Entstehung dieser langfristigen Risikofaktoren?",
+    "Wenn Prävention so wichtig ist: Welche Maßnahmen hältst du für am effektivsten, um die Bevölkerung langfristig zu schützen?"
+  ],
+  "publishedAt": "2026-12-31T09:27:25.588Z",
+  "sources": [
+    {
+      "title": "Herzinfarkt und Schlaganfall kündigen sich oft Jahrzehnte vorher an",
+      "url": "https://www.aerzteblatt.de/news/herzinfarkt-und-schlaganfall-kundigen-sich-oft-jahrzehnte-vorher-an-7de59cd8-7d5d-4b7e-8308-2851f241f459",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/herzinfarkt-und-schlaganfall-risikofaktoren-zeigen-sich-oft-.jpg",
+    "width": 960,
+    "height": 473,
+    "alt": "Diagramm zeigt verschiedene Grade der atherosklerotischen Stenose in Koronararterien.",
+    "credit": {
+      "title": "Plaque at different degrees of atherosclerotic stenosis.jpg",
+      "author": "Katarzyna Michaud, Cristina Basso, Giulia d’Amati, Carla Giordano, Ivana Kholová, Stephen D. Preston, Stefania Rizzo, Sa",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_at_different_degrees_of_atherosclerotic_stenosis.jpg"
+    }
+  }
+}

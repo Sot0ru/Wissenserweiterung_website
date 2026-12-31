@@ -1,0 +1,82 @@
+{
+  "id": "importverbot-fuer-chinesische-autos-was-steckt-hinter-dem-ha",
+  "category": "politik",
+  "title": "Importverbot für chinesische Autos: Was steckt hinter dem Handelsstreit?",
+  "teaser": "Ein neues Importverbot zwingt die USA und China, ihre Handelsbeziehungen neu zu ordnen. Was bedeutet das für die globale Wirtschaft?",
+  "tags": [
+    "Handel",
+    "USA",
+    "China",
+    "Wirtschaft",
+    "Protektionismus"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Die USA haben ein Importverbot für chinesische Autos in Kraft gesetzt, das die Einfuhr, Herstellung und den Verkauf chinesischer Fahrzeuge für mindestens 15 Jahre verbietet.",
+    "China reagiert scharf und bezeichnet die Maßnahme als Protektionismus, der die Weltwirtschaft gefährdet.",
+    "Das Gesetz soll die nationale und wirtschaftliche Sicherheit der USA schützen, unter anderem durch den Schutz sensibler Daten in vernetzten Fahrzeugen."
+  ],
+  "sections": [
+    {
+      "heading": "Handelskrieg oder Sicherheitsmaßnahme?",
+      "paragraphs": [
+        "Mit der Unterschrift von US-Präsident Donald Trump tritt ein Importverbot für chinesische Autos in Kraft. Dieses Gesetz, das den sogenannten „Connected Vehicle Security Act of 2026“ heißt, verbietet die Einfuhr, Herstellung und den Verkauf von Autos mit chinesischem Bezug für mindestens 15 Jahre. Es untersagt auch den Einsatz von Fahrzeugtechnologien, die mit China in Verbindung stehen.",
+        "Befürworter des Gesetzes, wie der Republikaner Bernie Moreno, sehen darin das Ende der Zeit, in der die amerikanische Industrie von „billigen chinesischen Waren verramscht“ wurde. Auch die Demokratin Elissa Slotkin betont, dass das Gesetz die „wirtschaftliche Sicherheit“ und die „nationale Sicherheit“ der USA schützt."
+      ]
+    },
+    {
+      "heading": "Die Reaktion aus Peking",
+      "paragraphs": [
+        "China hat die Maßnahme entschieden abgelehnt. Die Sprecherin des chinesischen Außenministeriums, Mao Ning, kritisierte, dass die USA den Begriff der nationalen Sicherheit zu weit auslegten und Wirtschaftsfragen zu einer politischen Waffe machten. Peking argumentiert, dass eine solche protektionistische Maßnahme amerikanischen Verbrauchern schadet, der US-Industrie nicht hilft und die Stabilität der globalen Lieferketten gefährdet.",
+        "Aktuell gibt es eine Pause im Zoll- und Handelsstreit zwischen den beiden Ländern, die bis zum 10. Juli 2027 verlängert wurde. Trotz dieser Pause zeigt das neue Importverbot, wie tief die Spannungen zwischen den beiden Wirtschaftsgroßen sind."
+      ]
+    },
+    {
+      "heading": "Mehr als nur Autos: Daten und Arbeitsplätze",
+      "paragraphs": [
+        "Hinter dem Verbot stecken auch Sorgen um Technologie und Arbeitsplätze. In Washington gibt es Bedenken, dass vernetzte Fahrzeuge sensible Daten amerikanischer Autofahrer nach China übermitteln könnten. Das Gesetz soll daher auch Arbeitsplätze in der heimischen Autoindustrie schützen.",
+        "Das Gesetz wurde Mitte Dezember mit Unterstützung beider Parteien verabschiedet. Es baut auf bereits bestehenden strengen Einfuhrbeschränkungen und hohen Zöllen für Autos aus China auf."
+      ]
+    }
+  ],
+  "whyItMatters": "Handelsstreitigkeiten zwischen großen Mächten beeinflussen globale Preise und die Verfügbarkeit von Gütern. Für dich bedeutet das, dass sich die Kosten für Elektronik, Autos und andere Produkte ändern können. Dieses Thema zeigt, wie wichtig es ist, die geopolitischen Machtverhältnisse zu verstehen.",
+  "glossary": [
+    {
+      "term": "Protektionismus",
+      "definition": "Eine Wirtschaftspolitik, bei der ein Staat durch Zölle oder andere Handelshemmnisse den Schutz und die Förderung seiner heimischen Industrie vor ausländischer Konkurrenz versucht."
+    },
+    {
+      "term": "Zollstreit",
+      "definition": "Ein Streit zwischen Ländern über den Handel, bei dem sie gegenseitig höhere Einfuhrabgaben (Zölle) auf Produkte des jeweils anderen Landes erheben."
+    },
+    {
+      "term": "Vernetzte Fahrzeuge",
+      "definition": "Autos, die über Internetverbindungen mit anderen Systemen (z. B. mit dem Hersteller oder anderen Fahrzeugen) kommunizieren und Daten austauschen können."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Hauptsorge führt das Gesetz für die USA, neben dem Schutz der Industrie, zu?",
+    "options": [
+      "Die Verlangsamung der globalen Lieferketten",
+      "Die Gefahr von Umweltverschmutzung durch chinesische Fabriken",
+      "Die Übermittlung sensibler Daten amerikanischer Autofahrer nach China"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Quelle nennt explizit die Sorge, dass vernetzte Fahrzeuge sensible Daten nach China übermitteln könnten."
+  },
+  "discussion": [
+    "Bis zu welchem Grad kann ein Staat seine wirtschaftliche Souveränität verteidigen, wenn er Handelspartner aufgrund von Sicherheitsbedenken ausschließt?",
+    "Wie beeinflusst die Abhängigkeit von ausländischen Technologien (wie z. B. aus China) die langfristige wirtschaftliche Sicherheit eines Landes?"
+  ],
+  "publishedAt": "2026-12-31T09:45:11.796Z",
+  "sources": [
+    {
+      "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

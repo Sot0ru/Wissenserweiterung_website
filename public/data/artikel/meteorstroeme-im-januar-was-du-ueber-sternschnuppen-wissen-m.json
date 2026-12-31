@@ -1,0 +1,83 @@
+{
+  "id": "meteorstroeme-im-januar-was-du-ueber-sternschnuppen-wissen-m",
+  "category": "astronomie",
+  "title": "Meteorströme im Januar: Was du über Sternschnuppen wissen musst",
+  "teaser": "Du willst wissen, wann und wo du die schönsten Sternschnuppen sehen kannst? Wir erklären dir die wichtigsten Meteorströme des Jahres.",
+  "tags": [
+    "Himmel",
+    "Weltraum",
+    "Sternschnuppen",
+    "Planeten"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Im Januar 2027 gibt es mehrere Meteorströme, darunter die Quadrantiden, die am 4. Januar ihr Maximum erreichen.",
+    "Diese Ströme entstehen durch Trümmer von Asteroiden oder Kometen und lassen sich am Himmel beobachten.",
+    "Die Beobachtungsbedingungen variieren stark; helles Mondlicht kann die Sichtbarkeit stark einschränken."
+  ],
+  "sections": [
+    {
+      "heading": "Was sind Meteorströme und warum sehen wir sie?",
+      "paragraphs": [
+        "Wenn du am Nachthimmel helle Streifen siehst, die wie Sterne vorbeiziehen, handelt es sich wahrscheinlich um Meteore. Meteore sind eigentlich nicht die Sterne selbst, sondern kleine Partikel – oft Staub oder Trümmer – die mit sehr hoher Geschwindigkeit in unsere Erdatmosphäre eindringen.",
+        "Diese Partikel erhitzen sich durch den Luftwiderstand extrem stark und leuchten dabei auf. Ein Meteorstrom entsteht, wenn die Erde durch die Bahn eines Kometen oder eines Asteroiden fliegt, der Millionen von solcher Trümmerpartikel hinterlassen hat. Diese Partikel werden dann über einen bestimmten Zeitraum sichtbar.",
+        "Ein Meteorstrom hat einen scheinbaren Ursprungsort, den sogenannten Radiant. Dieser Radiant ist ein Punkt am Himmel, von dem die Meteore zu kommen scheinen. Das ist nur eine optische Täuschung, da die Partikel eigentlich von überall in der Bahn kommen."
+      ]
+    },
+    {
+      "heading": "Die wichtigsten Ereignisse im Januar 2027",
+      "paragraphs": [
+        "Der Januar 2027 verspricht spannende Beobachtungen. Die Quadrantiden sind einer der ersten interessanten Ströme des Jahres. Ihr Maximum ist für den 4. Januar um 04:00 Uhr MEZ angesetzt. Unter optimalen Bedingungen könnten wir bis zu 80 Meteore pro Stunde sehen, obwohl in früheren Jahren Fallraten zwischen 60 und 200 Meteoren pro Stunde gemessen wurden.",
+        "Später im Monat gibt es die Gamma-Ursa-Minoriden. Diese sind nur für einen kurzen Zeitraum aktiv und ihr Maximum wird um den 18. Januar erwartet. Hier sind unter idealen Bedingungen etwa drei Meteore pro Stunde zu erwarten. Allerdings wird die Beobachtung dieses Stroms durch das helle Mondlicht stark beeinflusst.",
+        "Auch die Coma-Bereniciden sind noch aktiv und zeigen geringe Raten von etwa drei Meteoren pro Stunde bis Mitte Februar. Ihr scheinbarer Ursprung liegt im Sternbild Haar der Berenike."
+      ]
+    },
+    {
+      "heading": "Wann ist die beste Zeit zum Beobachten?",
+      "paragraphs": [
+        "Die Sichtbarkeit von Meteorströmen hängt stark von den Bedingungen ab. Neben der Aktivität des Stroms ist der Mond ein wichtiger Faktor. Ein heller Mond kann die schwächeren Meteore überstrahlen und die Beobachtung stark beeinträchtigen.",
+        "Generell gilt: Je dunkler der Himmel und je weiter vom Mond entfernt du beobachtest, desto besser sind die Chancen, ein Meteor zu sehen. Die genauen Daten zu Aktivitätsperioden können sich ändern, daher ist es immer ratsam, aktuelle Himmelsbeobachtungsberichte zu prüfen."
+      ]
+    }
+  ],
+  "whyItMatters": "Astronomie hilft uns zu verstehen, wie unser Sonnensystem funktioniert und was jenseits unserer Atmosphäre passiert. Meteorströme sind ein direktes Fenster zu den Trümmern von Kometen und Asteroiden, die uns mehr über diese Objekte erzählen.",
+  "glossary": [
+    {
+      "term": "Meteor",
+      "definition": "Ein kleiner Trümmerpartikel, der beim Eintritt in die Erdatmosphäre durch Reibung extrem heiß wird und als Lichtstreifen erscheint."
+    },
+    {
+      "term": "Radiant",
+      "definition": "Der scheinbare Punkt am Himmel, von dem die Meteore zu kommen scheinen. Dies ist eine optische Täuschung."
+    },
+    {
+      "term": "Ekliptik",
+      "definition": "Die scheinbare Ebene am Himmel, entlang der die Erde ihre Umlaufbahn um die Sonne zieht."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Meteorstrom erreicht laut Quelle am 4. Januar 2027 sein Maximum?",
+    "options": [
+      "Die Gamma-Ursa-Minoriden",
+      "Die Quadrantiden",
+      "Die Anthelionquelle"
+    ],
+    "answerIndex": 1,
+    "explanation": "Die Quadrantiden erreichen ihr Maximum am 4. Januar."
+  },
+  "discussion": [
+    "Wie beeinflussen wissenschaftliche Beobachtungen von Himmelskörpern unser Verständnis von unserem eigenen Planeten?",
+    "Welche Rolle spielt die öffentliche Aufklärung bei der Vermittlung komplexer wissenschaftlicher Themen wie Meteorströmen?"
+  ],
+  "publishedAt": "2026-12-31T09:39:44.751Z",
+  "sources": [
+    {
+      "title": "Meteore im Januar 2027: Die Quadrantiden eröffnen das neue Jahr!",
+      "url": "https://www.spektrum.de/news/beobachtungstipps-sternschnuppen-januar-2027/2343131",
+      "publisher": "Sterne und Weltraum"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
