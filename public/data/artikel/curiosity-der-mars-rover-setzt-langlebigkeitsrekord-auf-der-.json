@@ -1,0 +1,82 @@
+{
+  "id": "curiosity-der-mars-rover-setzt-langlebigkeitsrekord-auf-der-",
+  "category": "astronomie",
+  "title": "Curiosity: Der Mars-Rover setzt Langlebigkeitsrekord auf der roten Planetenoberfläche",
+  "teaser": "Der NASA-Rover Curiosity hat einen neuen Rekord auf dem Mars aufgestellt. Er ist nun die am längsten aktive Oberflächenmission!",
+  "tags": [
+    "Mars",
+    "Raumfahrt",
+    "Weltraum",
+    "NASA",
+    "Robotik"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Mars-Rover Curiosity hält nun den Rekord für die am längsten aktive Oberflächenmission auf dem Mars.",
+    "Seit seiner Landung im Gale-Krater im Jahr 2012 sammelt der Rover wichtige wissenschaftliche Daten über die Geschichte des Planeten.",
+    "Die Aufnahme eines Selfies ist ein komplexer Vorgang, der mithilfe eines Roboterarms durchgeführt wird."
+  ],
+  "sections": [
+    {
+      "heading": "Ein Meilenstein auf dem Mars",
+      "paragraphs": [
+        "Der NASA-Rover Curiosity hat einen beeindruckenden Meilenstein erreicht. Er ist nun die am längsten aktive Oberflächenmission auf dem Mars. Seit seiner Landung im Gale-Krater im Jahr 2012 arbeitet der Rover unermüdlich an der Oberfläche des roten Planeten.",
+        "Curiosity ist nicht nur ein Beobachter; er ist ein aktiver Forscher. Er hat bereits Gesteinsproben entnommen. Dabei entdeckten Wissenschaftler beispielsweise reiskorngroße Splitter aus kristallisiertem Sediment. Diese Proben helfen dabei, mehr über die frühere Umgebung des Mars zu erfahren."
+      ]
+    },
+    {
+      "heading": "Mehr als nur ein Foto: Die Technik dahinter",
+      "paragraphs": [
+        "Obwohl der Rover kürzlich ein Selfie aufgenommen hat, ist dieser Vorgang technisch sehr anspruchsvoll. Die Bilder entstehen nicht einfach so. Sie werden mithilfe der „Mars Hand Lens Imager“ (MAHLI) aufgenommen. Diese Kamera ist am Ende eines 2,5 Meter langen Roboterarms montiert – man kann es sich wie einen sehr komplizierten Selfie-Stick vorstellen.",
+        "Das neue Selfie besteht aus ursprünglich 57 Einzelaufnahmen. Für jede dieser Aufnahmen musste der Roboterarm eine bestimmte Bewegung ausführen. Die Aufnahmen wurden durch eine Kombination aus der MAHLI und der „Mastcam“ (Mast Camera) gemacht und dann auf der Erde zu einem einzigen Bild zusammengefügt. Ingenieure achten dabei sehr darauf, dass die Farben den Lichtverhältnissen auf der Erde ähneln."
+      ]
+    },
+    {
+      "heading": "Langfristige Mission und wissenschaftlicher Wert",
+      "paragraphs": [
+        "Die Ingenieure des Jet Propulsion Laboratory (JPL) achten darauf, dass der Roboterarm nicht zu stark beansprucht wird. Sie beschränken die Bewegungen weitgehend auf wissenschaftliche Aufgaben, um den Verschleiß zu minimieren. Der Rover ist ein Beweis für die Ausdauer und die großartige Arbeit der Menschen, die ihn gebaut und betreiben.",
+        "Curiosity fährt aktiv in das Gelände hinein. Er ist beispielsweise in die Ausläufer des Mount Sharp gestiegen, der 5 Kilometer vom Boden des Gale-Kraters hochragt. Diese Erkundungen liefern wertvolle Daten, wie sie die frühere Geologie des Mars beeinflusst hat."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Mission zeigt, wie weit wir durch Technologie in der Erforschung unseres Sonnensystems kommen. Du lernst dabei, dass wissenschaftliche Entdeckungen oft jahrelangen, extrem präzisen Ingenieursarbeit erfordern. Das Verständnis für solche komplexen Systeme ist wichtig, egal welchen Beruf du später wählst.",
+  "glossary": [
+    {
+      "term": "Oberflächenmission",
+      "definition": "Eine wissenschaftliche Mission, bei der ein Raumfahrzeug direkt auf die Oberfläche eines anderen Himmelskörpers landet und dort arbeitet."
+    },
+    {
+      "term": "Gale-Krater",
+      "definition": "Ein großer Krater auf dem Mars, der der Lande- und Forschungsbasis des Curiosity-Rovers dient."
+    },
+    {
+      "term": "MAHLI",
+      "definition": "Die Abkürzung für Mars Hand Lens Imager, die Kamera, die am Roboterarm des Rovers angebracht ist und Fotos macht."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Organisation ist für den Bau und die Leitung der Curiosity-Mission verantwortlich?",
+    "options": [
+      "Jet Propulsion Laboratory (JPL)",
+      "Malin Space Science Systems",
+      "National Aeronautics and Space Administration (NASA)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Die NASA ist die Behörde, die die Mission im Rahmen des Mars-Erkundungsprogramms leitet, obwohl das JPL sie baut und steuert."
+  },
+  "discussion": [
+    "Welche ethischen Überlegungen gibt es, wenn wir hochentwickelte Roboter wie Curiosity auf fremden Planeten entsenden, die potenziell Leben oder Spuren davon finden könnten?",
+    "Wie beeinflusst die Notwendigkeit, extrem komplexe Maschinen wie Rover zu bauen, die zukünftige Entwicklung von Robotik und KI auf der Erde?"
+  ],
+  "publishedAt": "2027-01-01T09:58:00.680Z",
+  "sources": [
+    {
+      "title": "NASAs Mars-Rover „Curiosity“ ist nun die am längsten aktive Oberflächenmission",
+      "url": "https://www.raumfahrer.net/nasas-mars-rover-curiosity-ist-nun-die-am-laengsten-aktive-oberflaechenmission/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}
