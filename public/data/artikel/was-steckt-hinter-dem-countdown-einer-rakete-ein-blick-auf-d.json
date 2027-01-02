@@ -1,0 +1,86 @@
+{
+  "id": "was-steckt-hinter-dem-countdown-einer-rakete-ein-blick-auf-d",
+  "category": "wissenschaft",
+  "title": "Was steckt hinter dem Countdown einer Rakete? Ein Blick auf den Test zur Artemis III",
+  "teaser": "Bevor Astronauten zum Mond fliegen, müssen riesige Raketen perfekt funktionieren. Wir erklären dir, was genau bei einem Betankungstest passiert.",
+  "tags": [
+    "Raumfahrt",
+    "Technik",
+    "NASA",
+    "Rakete",
+    "Weltraum"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Der Betankungstest der SLS-Rakete für die Mission Artemis III dient dazu, die Systeme unter realistischen Bedingungen zu prüfen, bevor der eigentliche Start stattfindet.",
+    "Dabei werden kritische Abläufe wie das Einbringen von tiefkaltem Wasserstoff und Sauerstoff simuliert und die neuen Schnellkupplungen getestet.",
+    "Der Countdown selbst ist komplex und nutzt verschiedene Zeitangaben wie „L-minus“ und „T-minus“, um den Prozess präzise zu steuern."
+  ],
+  "sections": [
+    {
+      "heading": "Warum wird die Rakete vorher getestet?",
+      "paragraphs": [
+        "Bevor Astronauten wie Randy Bresnik oder Luca Parmitano in den Weltraum fliegen, muss die riesige Rakete – das Space Launch System (SLS) – absolut zuverlässig sein. Deshalb gibt es den Betankungstest. Dieser Test findet mit einer sogenannten „Short Stack“-Konfiguration statt, was bedeutet, dass nur ein Teil der kompletten Rakete benutzt wird.",
+        "Ziel ist es, die Rakete und alle Bodensysteme zu überprüfen und die Abläufe zu perfektionieren. Die NASA nutzt diesen Test, um sicherzustellen, dass alles funktioniert, bevor der eigentliche Start erfolgt. Die Teams müssen dabei hochqualifizierte Verfahren anwenden, um einen sicheren Start zu garantieren."
+      ]
+    },
+    {
+      "heading": "Was passiert beim Betanken?",
+      "paragraphs": [
+        "Beim Test wird die Hauptstufe der Rakete mit tiefkaltem flüssigem Wasserstoff (LH2) und flüssigem Sauerstoff (LOX) befüllt. Dabei stehen neue Schnellkupplungen im Mittelpunkt. Die Ingenieure setzen diese Kupplungen starken Drücken und Belastungen aus, wie sie beim echten Start auftreten würden.",
+        "Ein wichtiger Moment ist das Durchspielen des „Terminal Count“, also der letzten zehn Minuten des Countdowns. Hier wird geprüft, ob es Leckagen gibt. Wenn die Systeme stabil laufen, übergibt das bodengestützte Startsequenzierungssystem die Kontrolle an das automatisierte System. Nach diesem Test wird die Uhr zurückgesetzt, um weitere Drucktests an den Versorgungsleitungen durchzuführen, die dazu dienen, Verunreinigungen fernzuhalten."
+      ]
+    },
+    {
+      "heading": "Die Sprache des Countdowns: L-minus und T-minus",
+      "paragraphs": [
+        "Der Countdown ist ein hochpräziser Ablauf, der spezielle Zeitangaben nutzt. „L-minus“ gibt an, wie viel Zeit (in Stunden und Minuten) noch bis zum Start verbleibt. „T-minus“ bezeichnet dagegen eine spezifische Abfolge von Ereignissen, die in den Countdown integriert sind.",
+        "Manchmal gibt es geplante Unterbrechungen, sogenannte „Holds“. Während eines „Hold“ wird die „T-minus“-Zeit gezielt angehalten, um dem Startteam Zeit für wichtige Aufgaben zu geben, ohne den gesamten Zeitplan zu durcheinanderbringen. Die „L-minus“-Zeit läuft währenddessen weiter."
+      ]
+    }
+  ],
+  "whyItMatters": "Die Raumfahrt ist extrem technisch. Wenn du verstehst, wie komplexe Systeme wie Raketen getestet werden, lernst du, dass Präzision und sorgfältige Planung in der Technik alles bestimmen. Das zeigt, wie Wissenschaft und Ingenieurwesen zusammenarbeiten, um große Ziele zu erreichen.",
+  "glossary": [
+    {
+      "term": "SLS",
+      "definition": "Steht für Space Launch System, die riesige Rakete der NASA, die für Mondmissionen entwickelt wurde."
+    },
+    {
+      "term": "LH2 / LOX",
+      "definition": "Dies sind die Treibstoffe: LH2 ist flüssiger Wasserstoff und LOX ist flüssiger Sauerstoff, die sehr kalt sind und für Raketenantriebe genutzt werden."
+    },
+    {
+      "term": "Short Stack",
+      "definition": "Eine Teilkonfiguration der Rakete, die für Tests verwendet wird, bevor die vollständige Rakete zum Einsatz kommt."
+    },
+    {
+      "term": "Countdown",
+      "definition": "Die zeitlich festgelegte Abfolge aller Ereignisse, die zu einem Start führen, und die mit speziellen Zeitangaben gesteuert wird."
+    }
+  ],
+  "quiz": {
+    "question": "Was passiert während des „Terminal Count“ bei dem Betankungstest?",
+    "options": [
+      "Die Rakete wird komplett in den Orbit gebracht.",
+      "Das gesamte Startteam verlässt den Startkomplex.",
+      "Die Tanks der Hauptstufe werden auf Flugdruck gebracht und die Schnellkupplungen werden geprüft."
+    ],
+    "answerIndex": 2,
+    "explanation": "Während des Terminal Count werden die Tanks auf Flugdruck gebracht, um Leckagen an den Schnellkupplungen zu überprüfen."
+  },
+  "discussion": [
+    "Welche Sicherheitsvorkehrungen hältst du für am wichtigsten, wenn riesige, komplexe Maschinen wie Raketen gebaut und getestet werden?",
+    "Wie wichtig ist es, dass wissenschaftliche Prozesse (wie dieser Test) so detailliert dokumentiert werden, bevor ein großes Projekt gestartet wird?"
+  ],
+  "publishedAt": "2027-01-02T09:34:19.759Z",
+  "sources": [
+    {
+      "title": "Erläuterung des Countdowns für den „Short Stack“-Betankungstest der NASA-Mission „Artemis III“",
+      "url": "https://www.raumfahrer.net/erlaeuterung-des-countdowns-fuer-den-short-stack-betankungstest-der-nasa-mission-artemis-iii/",
+      "publisher": "Raumfahrer.net"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

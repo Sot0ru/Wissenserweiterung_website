@@ -1,0 +1,76 @@
+{
+  "id": "klimawandel-bedroht-den-geschmack-deines-morgenkaffees",
+  "category": "wissenschaft",
+  "title": "Klimawandel bedroht den Geschmack deines Morgenkaffees",
+  "teaser": "Klimawandel ist nicht nur eine Frage des Wetters. Forscher zeigen, wie steigende Temperaturen die Qualität und damit den Wert deines Lieblingskaffees beeinflussen können.",
+  "tags": [
+    "Klima",
+    "Landwirtschaft",
+    "Ernährung",
+    "Nachhaltigkeit"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Steigende globale Temperaturen, insbesondere höhere Nachttemperaturen und Dürrestress, können die sensorische Qualität von Spezialitätenkaffee mindern.",
+    "Modelle prognostizieren, dass die Preise für Kaffee unter einem Szenario von +4°C um bis zu 15,6 % sinken könnten.",
+    "Einige Kaffee-Sorten, wie bestimmte äthiopische Landrassen, zeigen dabei eine überraschende Widerstandsfähigkeit."
+  ],
+  "sections": [
+    {
+      "heading": "Warum dein Kaffee geschmacklich leiden könnte",
+      "paragraphs": [
+        "Du liebst den ersten Schluck am Morgen. Doch was wäre, wenn der Geschmack deines Lieblingskaffees durch den Klimawandel gefährdet wäre? Wissenschaftliche Forschung zeigt: Die Qualität von Kaffee hängt stark von seinen sensorischen Eigenschaften ab – also von Aroma und Geschmack, nicht nur davon, wie viel produziert wird.",
+        "Forscher haben sich die Auswirkungen des Klimawandels auf Kaffee in der Region Antigua in Guatemala angeschaut. Sie untersuchten Daten von 17 Farmen zwischen 2015 und 2021. Die Analyse zeigte bereits einen Trend: Der durchschnittliche sensorische Bewertungsscore sank von 85,1 auf 84,2.",
+        "Diese leichte Qualitätsminderung korrelierte laut den historischen Marktdaten mit einem geschätzten Preisrückgang von 13,6 % – von 2,50 $ auf 2,16 $ pro Pfund. Das zeigt, wie eng Qualität und Wert verbunden sind."
+      ]
+    },
+    {
+      "heading": "Die tödliche Kombination: Hitze und Trockenheit",
+      "paragraphs": [
+        "Die Forscher stellten fest, dass die Kaffeequalität besonders empfindlich auf steigende Nachttemperaturen und Dürrestress reagiert. Es geht dabei nicht nur um die allgemeine Erwärmung, sondern auch um den Zeitpunkt dieser Belastungen. Ein Stressereignis kann je nach Entwicklungsphase der Kaffeekirsche entweder helfen oder schaden.",
+        "Um zukünftige Szenarien zu testen, nutzten die Wissenschaftler Modelle für zwei Klimaszenarien: eines mit einer Erwärmung von +2°C und eines mit +4°C. Die Prognosen sind düster: Unter dem Szenario +4°C sinkt die durchschnittliche Kaffeequalität auf 83,6, was einem geschätzten Preisverlust von 15,6 % entspricht.",
+        "Die Studie betont dabei, dass die Gefahr nicht nur in geringeren Erträgen liegt, sondern auch darin, dass der besondere Geschmack – und damit der Premium-Preis – verloren geht. Allerdings gab die Forschung auch Hoffnung: Bestimmte äthiopische Kaffee-Sorten, sogenannte Landrassen, zeigten sich überraschend widerstandsfähig."
+      ]
+    }
+  ],
+  "whyItMatters": "Da Kaffee für viele Menschen ein wichtiger Teil des Alltags ist, zeigt diese Forschung, wie global Umweltveränderungen unsere täglichen Gewohnheiten direkt beeinflussen können. Es ist ein Beispiel dafür, wie Klimawandel nicht nur über das Wetter, sondern auch über unsere Wirtschaft und unsere Lieblingsprodukte geht.",
+  "glossary": [
+    {
+      "term": "Sensorische Qualität",
+      "definition": "Die wahrnehmbare Qualität eines Produkts, wie Geschmack, Aroma oder Textur. Bei Kaffee ist das der entscheidende Faktor für den Premium-Preis."
+    },
+    {
+      "term": "Dürrestress",
+      "definition": "Die Belastung einer Pflanze durch Wassermangel, was zu einer Beeinträchtigung des Wachstums und der Qualität führen kann."
+    },
+    {
+      "term": "Landrassen",
+      "definition": "Natürlich vorkommende, lokale Pflanzen- oder Tierpopulationen, die an bestimmte Umweltbedingungen angepasst sind und oft widerstandsfähiger sind."
+    }
+  ],
+  "quiz": {
+    "question": "Welche Prognose des Modells ergab den größten geschätzten Preisverlust für Kaffee?",
+    "options": [
+      "Ein Rückgang von 13,6 % unter dem Szenario +2°C.",
+      "Ein Rückgang von 3,6 % unter dem Szenario +2°C.",
+      "Ein Rückgang von 15,6 % unter dem Szenario +4°C."
+    ],
+    "answerIndex": 2,
+    "explanation": "Die Prognose für das Szenario +4°C ergab den größten geschätzten Preisverlust von 15,6 %."
+  },
+  "discussion": [
+    "Wie könnte die Landwirtschaft durch gezielte Züchtung oder den Einsatz widerstandsfähiger Sorten besser auf die Folgen des Klimawandels reagieren?",
+    "Welche Rolle spielen Zertifizierungen und direkte Handelsbeziehungen für die Erhaltung des Wertes von hochwertigen Agrarprodukten wie Kaffee?"
+  ],
+  "publishedAt": "2027-01-02T09:27:51.246Z",
+  "sources": [
+    {
+      "title": "Why the world’s best coffee could taste worse in the future",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+      "publisher": "ScienceDaily"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": null
+}

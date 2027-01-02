@@ -1,0 +1,85 @@
+{
+  "id": "uebergewicht-und-magenkrebs-auch-der-untere-magen-ist-betrof",
+  "category": "medizin",
+  "title": "Übergewicht und Magenkrebs: Auch der untere Magen ist betroffen",
+  "teaser": "Adipositas (Übergewicht) wird mit einem erhöhten Krebsrisiko in Verbindung gebracht. Forscher fanden nun heraus, dass dieses Risiko nicht nur im oberen Magen steigt, sondern auch bei Tumoren im unteren Magenabschnitt.",
+  "tags": [
+    "Ernährung",
+    "Krebs",
+    "Gesundheit",
+    "Adipositas"
+  ],
+  "readingMinutes": 3,
+  "tldr": [
+    "Eine Analyse von 21 Kohortenstudien zeigt, dass Menschen mit Adipositas ein erhöhtes Risiko für Magenkrebs haben.",
+    "Während das Risiko für Tumore in der Cardia (oberer Magen) am deutlichsten steigt, wurde auch eine Verbindung zu Tumoren im unteren Magenabschnitt nachgewiesen.",
+    "Weltweit ist Magenkrebs eine häufige Todesursache, und die Prognose ist oft ungünstig."
+  ],
+  "sections": [
+    {
+      "heading": "Mehr als nur der obere Magen",
+      "paragraphs": [
+        "Adipositas, also Übergewicht oder Fettleibigkeit, ist mit einem gesteigerten Risiko für bestimmte Krebsarten verbunden. Die Forschung hat diesen Zusammenhang lange untersucht. Bisher lag der Fokus oft auf Tumoren im oberen Teil des Magens, bekannt als Cardia. Hier steigt das Risiko bei adipösen Menschen am deutlichsten.",
+        "Eine aktuelle Zusammenfassung, die 21 verschiedene Kohortenstudien analysiert hat, beleuchtet jedoch ein breiteres Spektrum. Die Ergebnisse zeigen, dass auch für Tumore in den unteren Abschnitten des Magens eine Verbindung zu Adipositas nachweisbar ist."
+      ]
+    },
+    {
+      "heading": "Die Zahlen zu Magenkrebs",
+      "paragraphs": [
+        "Magenkrebs ist weltweit ein ernstes Gesundheitsproblem. Jedes Jahr erkranken schätzungsweise etwa eine Million Menschen an dieser Krankheit. Die Prognose ist dabei oft düster: Etwa zwei Drittel der Betroffenen sterben innerhalb von fünf Jahren nach der Diagnose. Das macht Magenkrebs zu einer der fünf häufigsten Todesursachen durch Krebs weltweit."
+      ]
+    }
+  ],
+  "whyItMatters": "Da Magenkrebs eine häufige und schwerwiegende Krebsart ist, hilft es jungen Menschen, die Zusammenhänge zwischen Lebensstilfaktoren wie Übergewicht und Krankheitsrisiko besser zu verstehen. Dieses Wissen kann dazu beitragen, gesündere Entscheidungen für die eigene Zukunft zu treffen.",
+  "glossary": [
+    {
+      "term": "Adipositas",
+      "definition": "Ein medizinischer Fachbegriff für Fettleibigkeit oder Übergewicht, das gesundheitliche Risiken birgt."
+    },
+    {
+      "term": "Kohortenstudien",
+      "definition": "Eine Art von Beobachtungsstudie, bei der eine Gruppe von Menschen (Kohorte) über einen längeren Zeitraum untersucht wird, um Zusammenhänge zwischen Risikofaktoren und Krankheiten zu finden."
+    },
+    {
+      "term": "Cardia",
+      "definition": "Der obere Teil des Magens, der direkt an die Speiseröhre anschließt."
+    }
+  ],
+  "quiz": {
+    "question": "Welcher Teil des Magens zeigt laut der Analyse am deutlichsten ein erhöhtes Krebsrisiko bei adipösen Menschen?",
+    "options": [
+      "Der untere Magenabschnitt",
+      "Der Zwölffingerdarm",
+      "Die Cardia"
+    ],
+    "answerIndex": 2,
+    "explanation": "Laut der Quelle steigt das Risiko für Krebserkrankungen in der Cardia am deutlichsten."
+  },
+  "discussion": [
+    "Welche Rolle spielen Ernährungsgewohnheiten und körperliche Aktivität bei der Prävention von Krebs, und welche Maßnahmen sind hier am effektivsten?",
+    "Wie kann das Gesundheitswesen besser darauf reagieren, um Risikofaktoren wie Adipositas frühzeitig zu erkennen und zu adressieren?"
+  ],
+  "publishedAt": "2027-01-02T09:14:56.225Z",
+  "sources": [
+    {
+      "title": "Adipositas erhöht Risiko auch für unteren Magenkrebs",
+      "url": "https://www.aerzteblatt.de/news/adipositas-erhoht-risiko-auch-fur-unteren-magenkrebs-16ea7ead-ce3a-419d-b28a-096288e100e1",
+      "publisher": "Deutsches Ärzteblatt"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/uebergewicht-und-magenkrebs-auch-der-untere-magen-ist-betrof.jpg",
+    "width": 960,
+    "height": 720,
+    "alt": "Mikrograph eines Magenkarzinoms, das in die Muskelschicht eindringt.",
+    "credit": {
+      "title": "Carcinoma stomach 20X.jpg",
+      "author": "Calicut Medical College",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carcinoma_stomach_20X.jpg"
+    }
+  }
+}

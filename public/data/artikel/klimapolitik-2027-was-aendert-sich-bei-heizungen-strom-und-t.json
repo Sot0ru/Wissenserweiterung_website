@@ -1,0 +1,89 @@
+{
+  "id": "klimapolitik-2027-was-aendert-sich-bei-heizungen-strom-und-t",
+  "category": "wissenschaft",
+  "title": "Klimapolitik 2027: Was ändert sich bei Heizungen, Strom und Technik?",
+  "teaser": "Die Energiewende bringt viele neue Regeln mit sich. Wir erklären dir, was ab 2027 bei Strompreisen, Heizungen und Elektrogeräten passiert.",
+  "tags": [
+    "Energiewende",
+    "Klimaschutz",
+    "Nachhaltigkeit",
+    "Energiepreise",
+    "Technik"
+  ],
+  "readingMinutes": 4,
+  "tldr": [
+    "Ab Januar 2027 sinkt die Stromsteuer in Deutschland auf das EU-Minimum, was Haushalte und Unternehmen entlasten soll.",
+    "Förderungen für klimafreundliche Heizungen bleiben bestehen, wobei europäische Modelle stärker unterstützt werden.",
+    "Neue EU-Vorgaben zwingen Hersteller ab 2027 dazu, Akkus in Geräten leichter austauschbar zu machen und erhöhen die Energieeffizienzstandards."
+  ],
+  "sections": [
+    {
+      "heading": "Weniger Stromsteuer, mehr Fokus auf Klima",
+      "paragraphs": [
+        "Deutschland strebt an, bis 2045 klimaneutral zu werden. Doch die Energiewende und hohe Energiepreise setzen die Politik unter Druck. Deshalb gibt es für 2027 neue Regeln, die vor allem die Energieversorgung betreffen.",
+        "Eine wichtige Änderung ist die Senkung der Stromsteuer. Nach monatelangen Diskussionen beschloss der Bundestag, dass die Stromsteuer ab Januar 2027 von 2,05 auf 0,1 Cent pro Kilowattstunde sinken soll. Das ist das EU-Minimum.",
+        "Diese Senkung soll sowohl Haushalte als auch Unternehmen entlasten. Experten sehen in einer niedrigeren Stromsteuer einen Weg, die Elektrifizierung und damit die Energiewende voranzutreiben, da heute rund 60 Prozent des Stroms aus erneuerbaren Energien stammen."
+      ]
+    },
+    {
+      "heading": "Heizungen und Technik: Was du wissen musst",
+      "paragraphs": [
+        "Wer eine alte Gasheizung gegen eine Wärmepumpe tauschen möchte, kann sich auch 2027 Zuschüsse holen. Die Grundförderung bleibt bestehen, aber ab 2027 sollen europäische Modelle stärker gefördert werden als andere.",
+        "Parallel dazu gibt es neue Vorgaben für Gebäude. Neue, große und öffentliche Gebäude müssen ab 2027 Solaranlagen installieren. Auch private Häuser sollen in den kommenden Jahren höhere Energie-Standards erfüllen.",
+        "In der Technik gibt es einen großen Wandel: Eine EU-Verordnung schreibt vor, dass Akkus in neuen Smartphones, Laptops und Spielkonsolen ab dem 18. Februar leichter austauschbar sein müssen. Nutzer sollen die Akkus mit handelsüblichen Werkzeugen entfernen können. Ziel ist es, die Geräte nachhaltiger zu gestalten."
+      ]
+    }
+  ],
+  "whyItMatters": "Diese Regeln betreffen deinen Alltag direkt, egal ob du Strom rechnest, eine Heizung planst oder ein neues Handy kaufst. Sie zeigen, wie Technologie und Politik zusammenarbeiten, um das Klima zu schützen.",
+  "glossary": [
+    {
+      "term": "Klimaneutral",
+      "definition": "Ein Zustand, bei dem die Menge der von Menschen verursachten Treibhausgase ausgeglichen wird, also so viele Emissionen wie möglich vermieden werden."
+    },
+    {
+      "term": "Wärmepumpe",
+      "definition": "Ein Gerät, das Wärmeenergie aus der Umgebung (z. B. aus der Luft) aufnimmt und in das Heizsystem überträgt, oft als Alternative zu fossilen Brennstoffen."
+    },
+    {
+      "term": "EEG (Erneuerbare-Energien-Gesetz)",
+      "definition": "Ein Gesetz, das in Deutschland die Nutzung erneuerbarer Energien fördert und dafür Vergütungen festlegt."
+    }
+  ],
+  "quiz": {
+    "question": "Was ist die geplante neue Höhe der Stromsteuer pro Kilowattstunde ab Januar 2027?",
+    "options": [
+      "2,05 Cent",
+      "0,1 Cent",
+      "1,0 Cent"
+    ],
+    "answerIndex": 1,
+    "explanation": "Laut Quelle soll die Stromsteuer auf das EU-Minimum von 0,1 Cent sinken."
+  },
+  "discussion": [
+    "Wie wichtig ist es, dass technische Standards (wie austauschbare Akkus) auf europäischer Ebene festgelegt werden, um Nachhaltigkeit zu fördern?",
+    "Welche Vor- und Nachteile siehst du bei staatlichen Förderprogrammen für klimafreundliche Technologien wie Wärmepumpen?"
+  ],
+  "publishedAt": "2027-01-02T09:58:46.985Z",
+  "sources": [
+    {
+      "title": "Das ändert sich 2027 in der Klimapolitik",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+      "publisher": "tagesschau.de"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemma4:e4b",
+  "image": {
+    "src": "data/bilder/klimapolitik-2027-was-aendert-sich-bei-heizungen-strom-und-t.jpg",
+    "width": 960,
+    "height": 432,
+    "alt": "Landschaft mit Windkraftanlagen und Solarpaneelen, die die Energiewende symbolisieren.",
+    "credit": {
+      "title": "Renewable energy projects (53649246964).jpg",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renewable_energy_projects_(53649246964).jpg"
+    }
+  }
+}
